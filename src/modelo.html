@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel ProUni 2016–2020</title>
+<style>
+  :root {
+    --tinta: #10243a; --fraca: #55677c; --linha: #d9e0e8; --fundo: #eef1f5; --papel: #fff;
+    --presencial: #2a78d6; --ead: #eb6834; --integral: #4a3aa7; --parcial: #1baf7a;
+    --titulo: "Bahnschrift", "DIN Alternate", "Roboto Condensed", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.45 "Segoe UI", system-ui, sans-serif; color: var(--tinta); background: var(--fundo); }
+  header { background: var(--tinta); color: #fff; }
+  .largura { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+  header .largura { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-block: 14px; }
+  h1 { margin: 0; font: 600 21px var(--titulo); }
+  .filtros { display: flex; flex-wrap: wrap; gap: 12px; }
+  fieldset { display: flex; border: 1px solid #3d5470; border-radius: 6px; margin: 0; padding: 2px; }
+  legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  fieldset label { cursor: pointer; }
+  fieldset input { position: absolute; opacity: 0; }
+  fieldset span { display: block; padding: 5px 12px; border-radius: 4px; color: #c5d2e2; }
+  fieldset input:checked + span { background: #fff; color: var(--tinta); font-weight: 600; }
+  fieldset input:focus-visible + span { outline: 3px solid #7fb0f0; }
+  .abertura { background: var(--papel); border-bottom: 1px solid var(--linha); }
+  .frase { margin: 0; padding: 28px 0 22px; max-width: 30ch; font: 600 clamp(26px, 3.6vw, 40px)/1.15 var(--titulo); }
+  .indicadores { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--linha); }
+  .indicadores div { padding: 14px 20px 18px; border-left: 1px solid var(--linha); }
+  .indicadores div:first-child { border-left: 0; padding-left: 0; }
+  .indicadores p { margin: 0; color: var(--fraca); }
+  .indicadores strong { display: block; font: 600 clamp(28px, 4vw, 44px)/1.15 var(--titulo); }
+  main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding-block: 18px 28px; }
+  section { background: var(--papel); border: 1px solid var(--linha); border-radius: 6px; padding: 16px 18px; }
+  h2 { margin: 0 0 4px; font: 600 18px var(--titulo); }
+  .legenda { display: flex; gap: 16px; margin: 0 0 6px; color: var(--fraca); font-size: 13px; }
+  .legenda i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px; }
+  svg { display: block; width: 100%; height: auto; font-size: 13px; fill: var(--tinta); }
+  svg [data-ano] { cursor: pointer; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { padding: 8px; border-bottom: 1px solid var(--linha); text-align: right; }
+  th { color: var(--fraca); font-weight: 600; font-size: 13px; }
+  tr > :first-child { text-align: left; }
+  #cruzamento td:not(:first-child) { font: 600 20px var(--titulo); }
+  #cruzamento small { display: block; font: 13px "Segoe UI", system-ui, sans-serif; color: var(--fraca); }
+  #cruzamento td.cor { background: color-mix(in srgb, var(--presencial) var(--peso), white); }
+  details, footer { grid-column: 1 / -1; }
+  details { background: var(--papel); border: 1px solid var(--linha); border-radius: 6px; padding: 12px 18px; overflow-x: auto; }
+  summary { cursor: pointer; font-weight: 600; }
+  footer { color: var(--fraca); font-size: 13px; }
+  a { color: #1b62b5; }
+  @media (max-width: 760px) {
+    main { grid-template-columns: minmax(0, 1fr); }
+    .indicadores { grid-template-columns: 1fr; }
+    .indicadores div { border-left: 0; border-top: 1px solid var(--linha); padding-inline: 0; }
+    .indicadores div:first-child { border-top: 0; }
+    fieldset span { padding: 5px 9px; }
+  }
+</style>
+
+<header>
+  <div class="largura">
+    <h1>Painel ProUni, bolsas concedidas de 2016 a 2020</h1>
+    <form class="filtros">
+      <fieldset><legend>Lugar</legend>
+        <label><input type="radio" name="lugar" value="Brasil" checked><span>Brasil</span></label>
+        <label><input type="radio" name="lugar" value="Minas Gerais"><span>Minas Gerais</span></label>
+        <label><input type="radio" name="lugar" value="Belo Horizonte"><span>Belo Horizonte</span></label>
+      </fieldset>
+      <fieldset><legend>Ano</legend>
+        <label><input type="radio" name="ano" value="2016"><span>2016</span></label>
+        <label><input type="radio" name="ano" value="2017"><span>2017</span></label>
+        <label><input type="radio" name="ano" value="2018"><span>2018</span></label>
+        <label><input type="radio" name="ano" value="2019"><span>2019</span></label>
+        <label><input type="radio" name="ano" value="2020" checked><span>2020</span></label>
+      </fieldset>
+    </form>
+  </div>
+</header>
+
+<div class="abertura">
+  <div class="largura">
+    <p class="frase" id="frase" aria-live="polite"></p>
+    <div class="indicadores" id="indicadores"></div>
+  </div>
+</div>
+
+<main class="largura">
+  <section>
+    <h2>Presencial e EAD</h2>
+    <p class="legenda"><span><i style="background:var(--presencial)"></i>Presencial</span><span><i style="background:var(--ead)"></i>EAD</span></p>
+    <svg id="modalidade" viewBox="0 0 520 260" role="img"></svg>
+  </section>
+  <section>
+    <h2>Integral e parcial</h2>
+    <p class="legenda"><span><i style="background:var(--integral)"></i>Integral</span><span><i style="background:var(--parcial)"></i>Parcial</span></p>
+    <svg id="tipo" viewBox="0 0 520 260" role="img"></svg>
+  </section>
+  <section>
+    <h2>EAD nos três lugares</h2>
+    <p class="legenda">Participação do EAD. A linha escura é o lugar escolhido.</p>
+    <svg id="comparacao" viewBox="0 0 520 260" role="img"></svg>
+  </section>
+  <section>
+    <h2 id="tituloCruzamento"></h2>
+    <p class="legenda">Quantidade de bolsas e parte do total do ano.</p>
+    <table id="cruzamento"></table>
+  </section>
+  <details><summary>Ver todos os números em tabela</summary><table id="tabela"></table></details>
+  <footer>
+    Fonte: MEC, <a href="https://dados.gov.br/dados/conjuntos-dados/mec-prouni">Bolsas concedidas e perfil dos beneficiários do ProUni</a>, licença ODbL.
+    Minas Gerais e Belo Horizonte indicam onde o beneficiário mora, não onde fica a instituição. São bolsas concedidas, não ofertadas nem candidatos.
+    O painel é descritivo e não explica as causas das mudanças. Totais ainda não comparados com outra fonte.
+  </footer>
+</main>
+
+<script>
+const DADOS = __DADOS__;
+const ANOS = [2016, 2017, 2018, 2019, 2020];
+const $ = id => document.getElementById(id);
+const escolha = nome => document.querySelector(`input[name=${nome}]:checked`).value;
+const num = v => v.toLocaleString('pt-BR');
+const dec = v => v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const sinal = v => (v > 0 ? '+' : v < 0 ? '−' : '') + dec(Math.abs(v));
+
+function resumo(lugar, ano) {
+  const r = { total: 0, Presencial: 0, EAD: 0, Integral: 0, Parcial: 0, cruz: DADOS[lugar][ano] };
+  for (const [chave, n] of Object.entries(r.cruz)) {
+    const [modalidade, tipo] = chave.split('|');
+    r.total += n; r[modalidade] += n; r[tipo] += n;
+  }
+  r.pEAD = 100 * r.EAD / r.total;
+  r.pIntegral = 100 * r.Integral / r.total;
+  return r;
+}
+
+function empilhado(svg, serie, baixo, cima, corBaixo, corCima, ano) {
+  const maximo = Math.max(...serie.map(r => r.total));
+  svg.innerHTML = serie.map((r, i) => {
+    const x = 14 + i * 101, hb = 200 * r[baixo] / maximo, hc = 200 * r[cima] / maximo;
+    const opacidade = ANOS[i] === ano ? 1 : 0.45;
+    return `<g data-ano="${ANOS[i]}"><title>${ANOS[i]}: ${num(r[baixo])} ${baixo}, ${num(r[cima])} ${cima}</title>
+      <g opacity="${opacidade}"><rect x="${x}" y="${230 - hb}" width="78" height="${hb}" fill="${corBaixo}"/>
+      <rect x="${x}" y="${228 - hb - hc}" width="78" height="${hc}" rx="3" fill="${corCima}"/></g>
+      <text x="${x + 39}" y="${220 - hb - hc}" text-anchor="middle">${num(r.total)}</text>
+      <text x="${x + 39}" y="250" text-anchor="middle" font-weight="${ANOS[i] === ano ? 700 : 400}">${ANOS[i]}</text></g>`;
+  }).join('');
+  svg.setAttribute('aria-label', serie.map((r, i) => `${ANOS[i]}: ${baixo} ${num(r[baixo])}, ${cima} ${num(r[cima])}`).join('; '));
+}
+
+function linhas(lugar, ano) {
+  const x = i => 46 + i * 108, y = v => 230 - v * 6;
+  const grade = [0, 10, 20, 30].map(v =>
+    `<line x1="30" x2="500" y1="${y(v)}" y2="${y(v)}" stroke="#d9e0e8"/><text x="24" y="${y(v) + 4}" text-anchor="end" fill="#55677c">${v}%</text>`).join('');
+  const lugares = Object.keys(DADOS).sort((a, b) => (a === lugar) - (b === lugar));
+  const tracos = lugares.map(l => {
+    const valores = ANOS.map(a => resumo(l, a).pEAD), ativo = l === lugar, cor = ativo ? '#10243a' : '#a9b6c6';
+    const pontos = valores.map((v, i) => `<circle cx="${x(i)}" cy="${y(v)}" r="${ativo && ANOS[i] === ano ? 6 : 3}" fill="${cor}"><title>${l}, ${ANOS[i]}: ${dec(v)}%</title></circle>`).join('');
+    const rotulo = ativo ? valores.map((v, i) => `<text x="${x(i)}" y="${y(v) - 11}" text-anchor="middle" font-weight="600">${dec(v)}%</text>`).join('') : '';
+    const sigla = { 'Brasil': 'BR', 'Minas Gerais': 'MG', 'Belo Horizonte': 'BH' }[l];
+    return `<polyline points="${valores.map((v, i) => x(i) + ',' + y(v)).join(' ')}" fill="none" stroke="${cor}" stroke-width="${ativo ? 3 : 2}"/>${pontos}${rotulo}
+      <text x="${x(4) + 10}" y="${y(valores[4]) + 4}" fill="${ativo ? '#10243a' : '#55677c'}">${sigla}</text>`;
+  }).join('');
+  $('comparacao').innerHTML = grade + tracos + ANOS.map((a, i) => `<text x="${x(i)}" y="252" text-anchor="middle">${a}</text>`).join('');
+  $('comparacao').setAttribute('aria-label', Object.keys(DADOS).map(l => `${l}: ${ANOS.map(a => a + ' ' + dec(resumo(l, a).pEAD) + '%').join(', ')}`).join('; '));
+}
+
+function desenhar() {
+  const lugar = escolha('lugar'), ano = Number(escolha('ano'));
+  const serie = ANOS.map(a => resumo(lugar, a));
+  const atual = serie[ANOS.indexOf(ano)], base = serie[0];
+  const em = lugar === 'Brasil' ? 'No Brasil' : lugar === 'Minas Gerais' ? 'Em Minas Gerais' : 'Em Belo Horizonte';
+
+  $('frase').textContent = ano === 2016
+    ? `${em}, em 2016 o EAD era ${dec(base.pEAD)}% das bolsas e as integrais, ${dec(base.pIntegral)}%.`
+    : `${em}, o EAD ${atual.pEAD >= base.pEAD ? 'subiu' : 'caiu'} de ${dec(base.pEAD)}% para ${dec(atual.pEAD)}% das bolsas entre 2016 e ${ano}.`;
+
+  const comparar = texto => ano === 2016 ? 'ano inicial da série' : texto;
+  $('indicadores').innerHTML = [
+    [`Bolsas em ${ano}`, num(atual.total), comparar(`${sinal(100 * (atual.total / base.total - 1))}% em relação a 2016`)],
+    [`Parte em EAD`, dec(atual.pEAD) + '%', comparar(`${sinal(atual.pEAD - base.pEAD)} pontos em relação a 2016`)],
+    [`Parte integral`, dec(atual.pIntegral) + '%', comparar(`${sinal(atual.pIntegral - base.pIntegral)} pontos em relação a 2016`)],
+  ].map(([nome, valor, nota]) => `<div><p>${nome}</p><strong>${valor}</strong><p>${nota}</p></div>`).join('');
+
+  empilhado($('modalidade'), serie, 'Presencial', 'EAD', 'var(--presencial)', 'var(--ead)', ano);
+  empilhado($('tipo'), serie, 'Integral', 'Parcial', 'var(--integral)', 'var(--parcial)', ano);
+  linhas(lugar, ano);
+
+  $('tituloCruzamento').textContent = `Modalidade por tipo em ${ano}`;
+  $('cruzamento').innerHTML = '<tr><th></th><th>Integral</th><th>Parcial</th></tr>' + ['Presencial', 'EAD'].map(m =>
+    `<tr><th>${m}</th>${['Integral', 'Parcial'].map(t => {
+      const n = atual.cruz[`${m}|${t}`] || 0, p = 100 * n / atual.total;
+      return `<td class="cor" style="--peso:${(p * 0.45).toFixed(0)}%">${num(n)}<small>${dec(p)}%</small></td>`;
+    }).join('')}</tr>`).join('');
+
+  $('tabela').innerHTML = '<tr><th>Ano</th><th>Bolsas</th><th>Presencial</th><th>EAD</th><th>Integral</th><th>Parcial</th></tr>' +
+    serie.map((r, i) => `<tr><td>${ANOS[i]}</td>${['total', 'Presencial', 'EAD', 'Integral', 'Parcial'].map(c => `<td>${num(r[c])}</td>`).join('')}</tr>`).join('');
+}
+
+document.querySelector('.filtros').addEventListener('change', desenhar);
+document.querySelector('main').addEventListener('click', e => {
+  const barra = e.target.closest('[data-ano]');
+  if (!barra) return;
+  document.querySelector(`input[name=ano][value="${barra.dataset.ano}"]`).checked = true;
+  desenhar();
+});
+desenhar();
+</script>
+</html>
