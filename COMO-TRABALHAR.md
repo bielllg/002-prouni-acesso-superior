@@ -1,0 +1,119 @@
+# Como trabalhar: ProUni — Acesso ao ensino superior
+
+Nível de documentação: **completo**. Tudo o que você precisa para este projeto está nesta pasta: o [PROPOSTA.md](PROPOSTA.md) diz **o que é**; este arquivo diz **como fazer**.
+
+## Passo a passo
+
+1. **Entender o projeto.** Leia o PROPOSTA.md inteiro e preencha a ficha abaixo antes de abrir qualquer ferramenta.
+2. **Conseguir os dados.** O PROPOSTA.md indica fontes possíveis. Abra cada uma e confirme licença, período e se existem os campos de que você precisa. Guarde o arquivo original em `dados/bruto` e não o edite.
+3. **Preparar os dados.** Trate em uma cópia (`dados/tratado`), monte o dicionário de dados e anote cada regra: o que foi removido, preenchido ou convertido, e por quê.
+4. **Fazer a primeira versão simples.** Siga a seção "Como aplicar na prática" do PROPOSTA.md. Comece pela versão mais simples que responde à pergunta e use-a como referência.
+5. **Completar a solução.** Acrescente o restante do método. A cada decisão, anote no diário a alternativa considerada e o motivo da escolha.
+6. **Validar.** Confira totais, casos conhecidos e casos de erro. Guarde as evidências dos testes.
+7. **Documentar.** Ajuste os dois fluxogramas para o que você realmente fez. Escreva a camada humana (para quem decide) e a técnica (para quem reproduz).
+8. **Publicar.** Siga a seção "Antes de publicar".
+
+## Ficha antes de começar
+
+- **Pergunta que quero responder:** Como a participação do EAD e das bolsas integrais e parciais concedidas pelo ProUni mudou no Brasil, em Minas Gerais e em Belo Horizonte entre 2016 e 2020?
+- **Para quem é o resultado:** público geral (estudantes e recrutadores), com uma camada técnica separada.
+- **Recorte (período, lugar, grupo):** 2016–2020; Brasil, MG e BH; bolsas concedidas, por modalidade e tipo. Curso, população e perfil ficam fora desta versão.
+- **Uma linha dos dados representa:** aparentemente uma bolsa concedida, com o perfil do beneficiário (visto em 2016; falta confirmar no dicionário). UF e município são os do beneficiário, não os da instituição.
+- **Fonte ou forma de geração dos dados (link):** MEC, "Bolsas concedidas e perfil dos beneficiários do Prouni": https://dados.gov.br/dados/conjuntos-dados/mec-prouni
+- **Data de acesso, versão e licença** (se os dados são seus, escreva "gerados por mim" e a data): página consultada em 25/12/2026 (arquivos de 2016–2020 baixados em 25/12/2026; dicionário não baixado); última alteração em arquivo 03/10/2022; licença ODbL.
+- **Como vou saber que deu certo:** os totais por ano batem entre o arquivo bruto e a base tratada; as participações somam 100%; o relatório responde à pergunta para os três lugares, com fonte e período em cada gráfico.
+
+## Pastas sugeridas
+
+Crie só as que for usar.
+
+```
+dados/bruto/       arquivo original, sem edição
+dados/tratado/     resultado do tratamento
+notebooks/         análise passo a passo
+src/               código reutilizado ou aplicação (se houver)
+imagens/           gráficos e telas do SEU resultado
+```
+
+## Regras que valem sempre
+
+- Nem toda fonte é oficial ou 100% confiável e os dados podem variar. Confira quem publica, a data e a licença, compare quando der e registre qual usou.
+- Nunca deixe faltar: objetivo, origem ou geração dos dados, método, resultado verificável, validação, limitações e transparência sobre o uso de IA.
+- Não invente resultados e não publique dados privados.
+- Os números de exemplo do PROPOSTA.md e a imagem de referência são fictícios. Eles não são o seu resultado.
+
+## Checklist de documentação
+
+- [ ] Objetivo, público, escopo e critério de sucesso: completo
+- [ ] Fluxograma geral: sim (4–6 etapas)
+- [ ] Fluxograma técnico ou de método: sim
+- [ ] Origem, período, versão, licença e granularidade dos dados: documentação completa
+- [ ] Tratamento e dicionário de dados: detalhado, quando aplicável
+- [ ] Metodologia e ferramentas: decisões e alternativas
+- [ ] Documentação humana e técnica: duas camadas completas
+- [ ] Validação e limitações: testes e evidências completos
+- [ ] Impacto e recomendações: conforme objetivo e público
+- [ ] Diário de erros e decisões: registrar durante o desenvolvimento
+- [ ] Uso de IA: registro de uso, decisões e validação
+- [ ] GitHub e execução: repositório organizado e instruções
+- [ ] Demonstração: relatório, aplicação, notebook ou simulação
+- [ ] Site, vídeo ou GIF: quando melhorar a demonstração
+- [ ] LinkedIn: recomendado
+- [ ] Conclusão e próximos passos: completa
+
+## Registro durante a execução
+
+Preencha com o que realmente foi feito.
+
+### Diário de decisões e erros
+
+| Data | O que aconteceu ou foi decidido | Por quê |
+| --- | --- | --- |
+| 25/12/2026 | Arquivos 2016–2020 baixados. Há diferenças entre anos: 2016 e 2020 em Latin-1, os demais em UTF-8; rótulos de modalidade, tipo e sexo mudam; 2020 tem 17 colunas e outros nomes; o CSV de 2019 termina com 15.477 linhas vazias. | Precisam ser padronizados no tratamento. |
+| 25/12/2026 | Tratamento em `src/tratar.py` gera `dados/tratado/bolsas.csv` (1.109.315 bolsas), sem dados pessoais. Regras em `dados/tratado/DICIONARIO.md`. | Responder à pergunta só com contagens agregadas. |
+| 25/12/2026 | Corrigida uma contagem: BH em 2020 são 3.064 bolsas, não 5.631 (esse número usava a coluna `MUNICIPIO`, e não a do beneficiário). | 2020 tem duas colunas de município. |
+
+### Resultado ou demonstração
+
+_A preencher._
+
+### Validação
+
+_A preencher._
+
+### Limitações
+
+_A preencher._
+
+### Uso de IA
+
+A proposta deste projeto foi elaborada e revisada com apoio de IA. Registre aqui o uso durante a execução e como cada sugestão foi verificada.
+
+## Antes de publicar
+
+O README.md atual é a **proposta**. No repositório publicado, ele deve contar o que você **fez**. Renomeie o atual para `PROPOSTA.md` e escreva um novo com:
+
+1. Título e a pergunta
+2. Dados: fonte, período, licença
+3. Método
+4. Resultado, com o seu gráfico ou demonstração
+5. Validação
+6. Limitações
+7. Como reproduzir
+8. Uso de IA
+
+Confira também:
+
+- [ ] Não há dado pessoal, senha ou chave em nenhum arquivo
+- [ ] Os links abrem
+- [ ] Os números do texto batem com os do gráfico ou notebook
+- [ ] A imagem de referência não aparece como se fosse o seu resultado
+
+## Se usar um assistente de IA nesta pasta
+
+Cole este pedido para começar:
+
+```
+Leia README.md e COMO-TRABALHAR.md. Estou no passo 1. Me ajude a preencher a ficha, uma pergunta por vez.
+Não invente dados, fontes nem resultados. Quando não souber, diga. Antes de avançar de passo, me peça para confirmar.
+```

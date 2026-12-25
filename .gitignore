@@ -1,0 +1,4 @@
+# arquivos originais: contêm dados pessoais
+dados/bruto/
+.env
+__pycache__/
