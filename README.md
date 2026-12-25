@@ -1,0 +1,85 @@
+# ProUni: modalidade e tipo de bolsa (2016–2020)
+
+## Pergunta
+
+Como a participação do EAD e das bolsas integrais e parciais concedidas pelo ProUni mudou no Brasil, em Minas Gerais e em Belo Horizonte entre 2016 e 2020?
+
+## Resultados
+
+Entre 2016 e 2020, nos três recortes, o total de bolsas caiu e a participação do EAD e das bolsas integrais subiu.
+
+| Lugar | Bolsas 2016 → 2020 | EAD 2016 → 2020 | Integrais 2016 → 2020 |
+| --- | --- | --- | --- |
+| Brasil | 239.262 → 166.830 | 20,0% → 32,3% | 65,8% → 78,4% |
+| Minas Gerais | 25.198 → 18.938 | 17,4% → 28,2% | 58,1% → 73,0% |
+| Belo Horizonte | 5.738 → 3.064 | 10,5% → 20,4% | 47,4% → 68,9% |
+
+![Participação do EAD por ano](imagens/participacao-ead.png)
+
+![Participação das bolsas integrais por ano](imagens/participacao-integral.png)
+
+![Bolsas concedidas por ano](imagens/bolsas-por-ano.png)
+
+Participação não é quantidade. No Brasil, as bolsas EAD foram de 47.865 para 53.825, enquanto as presenciais caíram de 191.397 para 113.005. As integrais também caíram em número (157.406 → 130.744); a participação delas subiu porque as parciais caíram mais (81.856 → 36.086).
+
+A série completa está em [`dados/tratado/indicadores.csv`](dados/tratado/indicadores.csv). O estudo é descritivo e não explica as causas dessas mudanças.
+
+## De onde vieram os dados
+
+- MEC, [Bolsas concedidas e perfil dos beneficiários do ProUni](https://dados.gov.br/dados/conjuntos-dados/mec-prouni), arquivos de 2016 a 2020.
+- Licença ODbL. Baixados em 25/12/2026.
+
+Os arquivos originais têm dados pessoais e **não** estão neste repositório.
+
+## Como rodar
+
+1. Baixe os cinco arquivos (CSV ou ZIP+CSV) pela página acima e coloque em `dados/bruto/`, sem renomear. O portal recusou o download automatizado, então o download é feito pelo navegador.
+2. Com Python 3 instalado:
+
+```bash
+pip install -r requirements.txt
+python src/tratar.py
+python src/analise.py
+```
+
+Sem os arquivos originais, `python src/analise.py` roda sozinho a partir de `dados/tratado/bolsas.csv`.
+
+## O que foi feito
+
+```mermaid
+flowchart TD
+    A["Bolsas concedidas"] --> B["Modalidade e tipo"] --> C["Brasil, MG e BH"] --> D["Síntese"]
+```
+
+```mermaid
+flowchart TD
+    A["5 arquivos anuais"] --> B["Padronização de rótulos e codificação"]
+    B --> C["Tabela agregada sem dados pessoais"]
+    C --> D["Indicadores por ano e lugar"]
+    D --> E["Conferência dos totais e gráficos"]
+```
+
+As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/DICIONARIO.md).
+
+**Validação:** o total tratado de cada ano é igual ao número de linhas preenchidas do arquivo original, e EAD + presencial e integral + parcial somam o total em todos os recortes. São verificações internas; não houve comparação com outra fonte.
+
+## Limitações
+
+- São bolsas **concedidas**, não ofertadas nem candidatos inscritos. Não dá para estimar chance de aprovação.
+- MG e BH são o local de **residência** do beneficiário, não da instituição.
+- O arquivo de 2020 informa apenas `PARCIAL`; foi assumido que equivale a `PARCIAL 50%`.
+- O CSV de 2019 tem 15.477 linhas vazias, descartadas. Não foi possível saber se faltam registros.
+- A queda de 2020 não foi investigada.
+- O dicionário oficial do MEC não foi consultado.
+
+## Próximos passos (pendente)
+
+- Conferir os totais com outra fonte oficial.
+- Relatório ou site com filtros.
+- Análise por curso, por habitante (IBGE) e por perfil dos beneficiários.
+
+## Uso de IA
+
+A proposta foi elaborada com apoio de IA. Na execução, o assistente Claude escreveu os scripts, a documentação e os gráficos, com o escopo escolhido pelo autor. As conferências descritas em "Validação" estão nos próprios scripts. Durante o trabalho, uma contagem errada de Belo Horizonte em 2020 (coluna de município trocada) foi identificada e corrigida.
+
+A proposta original está em [PROPOSTA.md](PROPOSTA.md) e o diário de decisões em [COMO-TRABALHAR.md](COMO-TRABALHAR.md).
