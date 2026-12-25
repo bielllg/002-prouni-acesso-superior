@@ -26,7 +26,11 @@ A série completa está em [`dados/tratado/indicadores.csv`](dados/tratado/indic
 
 ## Relatório com filtros
 
-Abra [`relatorio.html`](relatorio.html) no navegador, depois de baixar o repositório. Ele filtra por modalidade e tipo de bolsa e mostra quantidade ou participação, sem precisar de internet.
+Abra [`relatorio.html`](relatorio.html) no navegador, depois de baixar o repositório. É um painel com filtros por lugar e ano, indicadores, composição por modalidade e tipo e comparação entre os três lugares, sem precisar de internet.
+
+## Versão Power BI (pendente)
+
+O roteiro, as medidas DAX e o tema estão em [`powerbi/`](powerbi/GUIA.md). O arquivo `.pbix` ainda não foi montado.
 
 ## De onde vieram os dados
 
@@ -81,6 +85,7 @@ As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/
 
 - Conferir os totais com outra fonte oficial.
 - Publicar o relatório como site.
+- Montar e conferir a versão Power BI.
 - Análise por curso, por habitante (IBGE) e por perfil dos beneficiários.
 
 ## Uso de IA

@@ -74,6 +74,7 @@ Preencha com o que realmente foi feito.
 | 25/12/2026 | Corrigida uma contagem: BH em 2020 são 3.064 bolsas, não 5.631 (esse número usava a coluna `MUNICIPIO`, e não a do beneficiário). | 2020 tem duas colunas de município. |
 | 25/12/2026 | Criado `relatorio.html` (gerado por `src/relatorio.py`), com filtros de modalidade, tipo e medida. Conferidos no navegador o total e a participação de EAD e de integrais. | Entregar o resultado ao público geral sem servidor nem biblioteca. |
 | 25/12/2026 | Comparação dos totais com outra fonte: não encontrada nas buscas feitas; segue pendente. | Não afirmar uma validação que não houve. |
+| 25/12/2026 | Relatório redesenhado como painel (`src/modelo.html`): filtros por lugar e ano no lugar de modalidade e tipo, que agora aparecem juntos nos gráficos e no cruzamento. Preparado o roteiro Power BI em `powerbi/`, ainda sem `.pbix`. | O visual anterior era genérico. |
 
 ### Resultado ou demonstração
 

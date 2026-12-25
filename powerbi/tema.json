@@ -1,0 +1,12 @@
+{
+  "name": "ProUni",
+  "dataColors": ["#2a78d6", "#eb6834", "#4a3aa7", "#1baf7a", "#10243a", "#a9b6c6"],
+  "background": "#ffffff",
+  "foreground": "#10243a",
+  "tableAccent": "#10243a",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "color": "#10243a" },
+    "callout": { "fontFace": "DIN", "color": "#10243a" },
+    "label": { "fontFace": "Segoe UI", "color": "#55677c" }
+  }
+}
