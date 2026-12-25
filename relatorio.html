@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ProUni 2016–2020: modalidade e tipo de bolsa</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; color: #0b0b0b; background: #fcfcfb; max-width: 1000px; margin: 0 auto; padding: 24px 16px; }
+  form { display: flex; flex-wrap: wrap; gap: 16px; margin: 16px 0; }
+  label { display: grid; font-size: 13px; color: #52514e; }
+  select { font: inherit; padding: 4px 8px; }
+  #graficos { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+  figure { margin: 0; }
+  svg { width: 100%; height: auto; font-size: 12px; }
+  table { border-collapse: collapse; width: 100%; margin-top: 16px; font-variant-numeric: tabular-nums; }
+  th, td { border-bottom: 1px solid #e4e3df; padding: 6px 8px; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  .nota { color: #52514e; font-size: 14px; }
+</style>
+<h1>ProUni 2016–2020</h1>
+<p>Como mudaram as bolsas concedidas por modalidade e tipo no Brasil, em Minas Gerais e em Belo Horizonte?</p>
+<form>
+  <label>Modalidade<select id="modalidade"><option value="">Todas</option><option>Presencial</option><option>EAD</option></select></label>
+  <label>Tipo de bolsa<select id="tipo"><option value="">Todos</option><option>Integral</option><option>Parcial</option></select></label>
+  <label>Mostrar<select id="medida"><option value="n">Quantidade de bolsas</option><option value="p">Participação no total do lugar</option></select></label>
+</form>
+<h2 id="titulo" aria-live="polite"></h2>
+<div id="graficos"></div>
+<p class="nota" id="escala"></p>
+<table id="tabela"></table>
+<p class="nota">Fonte: MEC, <a href="https://dados.gov.br/dados/conjuntos-dados/mec-prouni">Bolsas concedidas e perfil dos beneficiários do ProUni</a>, 2016–2020, licença ODbL.
+Minas Gerais e Belo Horizonte indicam onde o beneficiário mora, não onde fica a instituição. São bolsas concedidas, não ofertadas nem candidatos.
+O estudo é descritivo e não explica as causas das mudanças.</p>
+<script>
+const DADOS = {"Brasil": {"2016": {"EAD|Integral": 39472, "Presencial|Integral": 117934, "Presencial|Parcial": 73463, "EAD|Parcial": 8393}, "2017": {"EAD|Integral": 44135, "Presencial|Integral": 110906, "Presencial|Parcial": 73491, "EAD|Parcial": 8104}, "2018": {"EAD|Integral": 44613, "EAD|Parcial": 12717, "Presencial|Integral": 116958, "Presencial|Parcial": 66744}, "2019": {"EAD|Integral": 60978, "Presencial|Integral": 106829, "Presencial|Parcial": 51476, "EAD|Parcial": 6272}, "2020": {"EAD|Integral": 50474, "Presencial|Integral": 80270, "Presencial|Parcial": 32735, "EAD|Parcial": 3351}}, "Minas Gerais": {"2016": {"Presencial|Integral": 11036, "EAD|Integral": 3608, "Presencial|Parcial": 9771, "EAD|Parcial": 783}, "2017": {"EAD|Integral": 4356, "Presencial|Integral": 10636, "Presencial|Parcial": 10214, "EAD|Parcial": 760}, "2018": {"EAD|Parcial": 1288, "Presencial|Integral": 11680, "Presencial|Parcial": 10248, "EAD|Integral": 5543}, "2019": {"Presencial|Integral": 10983, "Presencial|Parcial": 8159, "EAD|Integral": 6508, "EAD|Parcial": 722}, "2020": {"EAD|Integral": 5024, "Presencial|Integral": 8796, "Presencial|Parcial": 4802, "EAD|Parcial": 316}}, "Belo Horizonte": {"2016": {"EAD|Integral": 506, "EAD|Parcial": 96, "Presencial|Integral": 2211, "Presencial|Parcial": 2925}, "2017": {"EAD|Integral": 428, "EAD|Parcial": 73, "Presencial|Integral": 2181, "Presencial|Parcial": 2964}, "2018": {"EAD|Integral": 589, "EAD|Parcial": 156, "Presencial|Integral": 2094, "Presencial|Parcial": 2763}, "2019": {"EAD|Integral": 659, "EAD|Parcial": 60, "Presencial|Integral": 2144, "Presencial|Parcial": 1945}, "2020": {"EAD|Integral": 579, "EAD|Parcial": 47, "Presencial|Integral": 1532, "Presencial|Parcial": 906}}};
+const ANOS = [2016, 2017, 2018, 2019, 2020];
+const campo = id => document.getElementById(id);
+
+function serie(lugar) {
+  const m = campo('modalidade').value, t = campo('tipo').value, percentual = campo('medida').value === 'p';
+  return ANOS.map(ano => {
+    let parte = 0, total = 0;
+    for (const [chave, n] of Object.entries(DADOS[lugar][ano])) {
+      const [modalidade, tipo] = chave.split('|');
+      total += n;
+      if ((!m || m === modalidade) && (!t || t === tipo)) parte += n;
+    }
+    return percentual ? 100 * parte / total : parte;
+  });
+}
+
+const formatar = v => campo('medida').value === 'p'
+  ? v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + '%'
+  : v.toLocaleString('pt-BR');
+
+function grafico(lugar, valores) {
+  const percentual = campo('medida').value === 'p';
+  const maximo = percentual ? 100 : Math.max(...valores) || 1;
+  const barras = valores.map((v, i) => {
+    const h = 150 * v / maximo, x = 8 + i * 58, rotulo = formatar(v);
+    return `<rect x="${x}" y="${180 - h}" width="46" height="${h}" rx="3" fill="#2a78d6"><title>${ANOS[i]}: ${rotulo}</title></rect>
+      <text x="${x + 23}" y="${174 - h}" text-anchor="middle">${rotulo}</text>
+      <text x="${x + 23}" y="197" text-anchor="middle" fill="#52514e">${ANOS[i]}</text>`;
+  }).join('');
+  return `<figure><figcaption>${lugar}</figcaption><svg viewBox="0 0 294 204" role="img" aria-label="${lugar}: ${valores.map((v, i) => ANOS[i] + ' ' + formatar(v)).join(', ')}">${barras}</svg></figure>`;
+}
+
+function desenhar() {
+  const percentual = campo('medida').value === 'p';
+  const series = Object.keys(DADOS).map(l => [l, serie(l)]);
+  const filtros = [campo('modalidade').value, campo('tipo').value.toLowerCase()].filter(Boolean).join(', ');
+  campo('titulo').textContent = (percentual ? 'Participação no total' : 'Bolsas concedidas') + (filtros ? ': ' + filtros : '');
+  campo('graficos').innerHTML = series.map(([l, v]) => grafico(l, v)).join('');
+  campo('escala').textContent = percentual
+    ? 'Os três gráficos usam a mesma escala, de 0 a 100%.'
+    : 'Cada gráfico tem sua própria escala: compare a tendência, não a altura das barras entre lugares.';
+  campo('tabela').innerHTML = '<tr><th>Lugar</th>' + ANOS.map(a => `<th>${a}</th>`).join('') + '</tr>' +
+    series.map(([l, v]) => `<tr><td>${l}</td>${v.map(x => `<td>${formatar(x)}</td>`).join('')}</tr>`).join('');
+}
+
+document.querySelector('form').addEventListener('change', desenhar);
+desenhar();
+</script>
+</html>

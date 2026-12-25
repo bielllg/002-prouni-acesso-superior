@@ -24,6 +24,10 @@ Participação não é quantidade. No Brasil, as bolsas EAD foram de 47.865 para
 
 A série completa está em [`dados/tratado/indicadores.csv`](dados/tratado/indicadores.csv). O estudo é descritivo e não explica as causas dessas mudanças.
 
+## Relatório com filtros
+
+Abra [`relatorio.html`](relatorio.html) no navegador, depois de baixar o repositório. Ele filtra por modalidade e tipo de bolsa e mostra quantidade ou participação, sem precisar de internet.
+
 ## De onde vieram os dados
 
 - MEC, [Bolsas concedidas e perfil dos beneficiários do ProUni](https://dados.gov.br/dados/conjuntos-dados/mec-prouni), arquivos de 2016 a 2020.
@@ -40,6 +44,7 @@ Os arquivos originais têm dados pessoais e **não** estão neste repositório.
 pip install -r requirements.txt
 python src/tratar.py
 python src/analise.py
+python src/relatorio.py
 ```
 
 Sem os arquivos originais, `python src/analise.py` roda sozinho a partir de `dados/tratado/bolsas.csv`.
@@ -61,7 +66,7 @@ flowchart TD
 
 As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/DICIONARIO.md).
 
-**Validação:** o total tratado de cada ano é igual ao número de linhas preenchidas do arquivo original, e EAD + presencial e integral + parcial somam o total em todos os recortes. São verificações internas; não houve comparação com outra fonte.
+**Validação:** o total tratado de cada ano é igual ao número de linhas preenchidas do arquivo original, e EAD + presencial e integral + parcial somam o total em todos os recortes. São verificações internas. Busquei totais anuais de bolsas concedidas em outra fonte para comparar e não encontrei, então essa conferência segue pendente.
 
 ## Limitações
 
@@ -75,7 +80,7 @@ As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/
 ## Próximos passos (pendente)
 
 - Conferir os totais com outra fonte oficial.
-- Relatório ou site com filtros.
+- Publicar o relatório como site.
 - Análise por curso, por habitante (IBGE) e por perfil dos beneficiários.
 
 ## Uso de IA
