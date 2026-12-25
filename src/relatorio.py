@@ -16,20 +16,38 @@ PAGINA = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ProUni 2016–2020: modalidade e tipo de bolsa</title>
 <style>
-  body { font: 16px/1.5 system-ui, sans-serif; color: #0b0b0b; background: #fcfcfb; max-width: 1000px; margin: 0 auto; padding: 24px 16px; }
-  form { display: flex; flex-wrap: wrap; gap: 16px; margin: 16px 0; }
-  label { display: grid; font-size: 13px; color: #52514e; }
-  select { font: inherit; padding: 4px 8px; }
-  #graficos { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
-  figure { margin: 0; }
-  svg { width: 100%; height: auto; font-size: 12px; }
-  table { border-collapse: collapse; width: 100%; margin-top: 16px; font-variant-numeric: tabular-nums; }
-  th, td { border-bottom: 1px solid #e4e3df; padding: 6px 8px; text-align: right; }
+  :root { --tinta: #14213d; --fraca: #5b6478; --borda: #e3e7ee; --azul: #2a78d6; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.55 system-ui, "Segoe UI", sans-serif; color: var(--tinta); background: #f2f4f8; }
+  header { background: linear-gradient(135deg, #14213d, #1f5aa6); color: #fff; padding: 40px 16px 72px; }
+  header > div, main { max-width: 1040px; margin: 0 auto; }
+  h1 { margin: 0 0 8px; font-size: clamp(26px, 5vw, 38px); line-height: 1.2; }
+  header p { margin: 0; max-width: 62ch; color: #dbe6f7; }
+  main { padding: 0 16px 40px; }
+  .cartao, figure, form { background: #fff; border: 1px solid var(--borda); border-radius: 12px; box-shadow: 0 4px 16px rgb(20 33 61 / .07); }
+  form { display: flex; flex-wrap: wrap; gap: 16px; margin-top: -40px; padding: 16px 20px; }
+  label { display: grid; gap: 4px; flex: 1 1 200px; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .05em; color: var(--fraca); }
+  select { font: inherit; font-size: 15px; text-transform: none; letter-spacing: 0; color: var(--tinta); background: #fff; border: 1px solid #c5ccd8; border-radius: 8px; padding: 8px 10px; }
+  select:focus-visible { outline: 3px solid var(--azul); outline-offset: 1px; }
+  h2 { font-size: 20px; margin: 32px 0 12px; }
+  #graficos { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 16px; }
+  figure { margin: 0; padding: 16px 12px 8px; }
+  figcaption { font-weight: 600; margin: 0 4px 8px; }
+  svg { display: block; width: 100%; height: auto; font-size: 11px; fill: var(--tinta); }
+  .cartao { margin-top: 16px; padding: 8px 12px; overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+  th, td { border-bottom: 1px solid var(--borda); padding: 10px 8px; text-align: right; white-space: nowrap; }
+  th { font-size: 13px; color: var(--fraca); }
+  tr:last-child td { border-bottom: 0; }
   th:first-child, td:first-child { text-align: left; }
-  .nota { color: #52514e; font-size: 14px; }
+  a { color: #1b62b5; }
+  .nota { color: var(--fraca); font-size: 14px; }
 </style>
+<header><div>
 <h1>ProUni 2016–2020</h1>
 <p>Como mudaram as bolsas concedidas por modalidade e tipo no Brasil, em Minas Gerais e em Belo Horizonte?</p>
+</div></header>
+<main>
 <form>
   <label>Modalidade<select id="modalidade"><option value="">Todas</option><option>Presencial</option><option>EAD</option></select></label>
   <label>Tipo de bolsa<select id="tipo"><option value="">Todos</option><option>Integral</option><option>Parcial</option></select></label>
@@ -38,10 +56,11 @@ PAGINA = """<!doctype html>
 <h2 id="titulo" aria-live="polite"></h2>
 <div id="graficos"></div>
 <p class="nota" id="escala"></p>
-<table id="tabela"></table>
+<div class="cartao"><table id="tabela"></table></div>
 <p class="nota">Fonte: MEC, <a href="https://dados.gov.br/dados/conjuntos-dados/mec-prouni">Bolsas concedidas e perfil dos beneficiários do ProUni</a>, 2016–2020, licença ODbL.
 Minas Gerais e Belo Horizonte indicam onde o beneficiário mora, não onde fica a instituição. São bolsas concedidas, não ofertadas nem candidatos.
 O estudo é descritivo e não explica as causas das mudanças.</p>
+</main>
 <script>
 const DADOS = __DADOS__;
 const ANOS = [2016, 2017, 2018, 2019, 2020];
