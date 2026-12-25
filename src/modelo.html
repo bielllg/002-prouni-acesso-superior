@@ -5,143 +5,198 @@
 <title>Dashboard ProUni 2016–2020</title>
 <style>
   :root {
-    --fundo: #0b1324; --painel: #131e35; --borda: #223152; --tinta: #eef3fb; --fraca: #95a6c4;
-    --presencial: #3987e5; --ead: #d95926; --integral: #9085e9; --parcial: #199e70;
-    --num: "Bahnschrift", "DIN Alternate", "Roboto Condensed", system-ui, sans-serif;
+    --fundo: #f4f6fc; --cartao: #ffffff; --borda: #e8ebf5; --tinta: #161b33; --fraca: #69718c; --trilho: #eef1fa;
+    --azul: #3b6ef5; --presencial: #3b6ef5; --ead: #f26b2c; --integral: #7c5cfc; --parcial: #0fa678;
+    --br: #2f55d4; --mg: #ea7a0c; --bh: #0fa678; --uf: #161b33;
+    --sobe: #0b7a48; --desce: #c0283d; --sombra: 0 6px 24px rgb(32 45 105 / .07);
+    --altura: clamp(160px, calc((100vh - 416px) / 2), 290px);
   }
-  * { box-sizing: border-box; margin: 0; }
-  body { font: 13px/1.4 "Segoe UI", system-ui, sans-serif; color: var(--tinta); background: var(--fundo); }
-  .app { display: grid; grid-template-columns: 212px minmax(0, 1fr); height: 100vh; }
+  :root[data-tema="escuro"] {
+    --fundo: #14141f; --cartao: #1d1e2c; --borda: #2c2e42; --tinta: #f1f2fa; --fraca: #9ea4bf; --trilho: #282a3d;
+    --azul: #5b86f7; --presencial: #4f7ef5; --ead: #e8743b; --integral: #8f76f5; --parcial: #1fa97e;
+    --br: #5b86f7; --mg: #d98a1f; --bh: #1fa97e; --uf: #f1f2fa;
+    --sobe: #4ad295; --desce: #ff7a8a; --sombra: none;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 13px/1.45 Inter, "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; color: var(--tinta); background: var(--fundo); }
+  [hidden] { display: none !important; }
+  .app { display: grid; grid-template-columns: 224px minmax(0, 1fr); min-height: 100vh; }
 
-  aside { display: flex; flex-direction: column; gap: 18px; padding: 18px 14px; background: #0f1a30; border-right: 1px solid var(--borda); overflow-y: auto; }
-  .marca { font: 700 24px/1 var(--num); }
-  .marca small { display: block; margin-top: 4px; font: 12px "Segoe UI", system-ui, sans-serif; color: var(--fraca); }
-  h3 { font-size: 12px; font-weight: 600; color: var(--fraca); margin-bottom: 6px; }
-  .opcoes { display: grid; gap: 4px; }
-  .anos { grid-template-columns: repeat(3, 1fr); }
-  button, select { font: inherit; color: var(--tinta); background: var(--painel); border: 1px solid var(--borda); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
-  select { width: 100%; }
-  .opcoes button { text-align: left; }
-  .anos button { text-align: center; padding-inline: 0; }
-  button[aria-pressed="true"] { background: #2f6fd0; border-color: #2f6fd0; font-weight: 600; }
-  button:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 2px solid #9cc4ff; outline-offset: 2px; }
-  .fonte { margin-top: auto; font-size: 11px; color: var(--fraca); }
-  .fonte a { color: #8dbaf5; }
+  aside { display: flex; flex-direction: column; gap: 6px; padding: 20px 14px; background: var(--cartao); border-right: 1px solid var(--borda); position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+  .marca { display: flex; align-items: center; gap: 10px; padding: 0 8px 18px; font-size: 19px; font-weight: 700; }
+  .marca svg { width: 30px; height: 30px; color: #fff; background: linear-gradient(135deg, #3b6ef5, #7c5cfc); border-radius: 9px; padding: 6px; }
+  nav { display: grid; gap: 4px; }
+  nav button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; font: inherit; font-weight: 500; text-align: left; color: var(--fraca); background: none; border: 0; border-radius: 10px; cursor: pointer; }
+  nav button:hover { color: var(--tinta); background: var(--trilho); }
+  nav button[aria-current="page"] { color: #fff; background: var(--azul); box-shadow: 0 6px 16px rgb(59 110 245 / .3); }
+  .icone { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .sobre { margin-top: auto; padding: 14px; border-radius: 14px; background: var(--trilho); font-size: 11.5px; color: var(--fraca); }
+  .sobre strong { display: block; margin-bottom: 4px; font-size: 13px; color: var(--tinta); }
+  .sobre a { display: inline-block; margin-top: 8px; padding: 6px 12px; border-radius: 999px; background: var(--azul); color: #fff; text-decoration: none; font-weight: 600; }
 
-  main { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto minmax(0, 1.3fr) minmax(0, 1fr); gap: 10px; padding: 12px; min-height: 0; }
-  .topo { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 12px; }
-  h1 { font: 600 22px/1.2 var(--num); }
-  .topo p { color: var(--fraca); }
-  article, section { background: var(--painel); border: 1px solid var(--borda); border-radius: 8px; padding: 10px 12px; min-width: 0; min-height: 0; }
-  article { grid-column: span 3; display: grid; grid-template-columns: 1fr 76px; align-items: center; column-gap: 8px; }
-  article h2 { grid-column: 1 / -1; font-size: 12px; font-weight: 600; color: var(--fraca); }
-  article strong { font: 600 30px/1.15 var(--num); }
-  article p { grid-column: 1 / -1; color: var(--fraca); font-size: 12px; }
-  article svg { width: 76px; height: 32px; }
-  section { display: flex; flex-direction: column; }
-  .cab { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
-  h2 { font-size: 13px; font-weight: 600; }
-  .cab button { padding: 2px 9px; font-size: 12px; }
-  .legenda { display: flex; flex-wrap: wrap; gap: 12px; color: var(--fraca); font-size: 12px; }
-  .legenda i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; border-radius: 2px; }
-  .grafico { flex: 1; min-height: 0; position: relative; }
+  main { min-width: 0; padding: 18px 22px 22px; }
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 16px; }
+  h1 { font-size: 24px; line-height: 1.2; letter-spacing: -.01em; }
+  header p { color: var(--fraca); }
+  .controles { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-left: auto; }
+  select, .botao { font: inherit; color: var(--tinta); background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; padding: 7px 12px; cursor: pointer; box-shadow: var(--sombra); }
+  .botao { display: inline-flex; align-items: center; gap: 7px; }
+  .abas { display: inline-flex; gap: 2px; padding: 3px; background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; }
+  .abas button { font: inherit; color: var(--fraca); background: none; border: 0; border-radius: 7px; padding: 4px 10px; cursor: pointer; }
+  .abas button[aria-pressed="true"] { color: #fff; background: var(--azul); font-weight: 600; }
+  button:focus-visible, select:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--azul); outline-offset: 2px; }
+
+  .grade { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; }
+  .cartao { min-width: 0; padding: 16px 18px; background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; box-shadow: var(--sombra); }
+  .c3 { grid-column: span 3; } .c4 { grid-column: span 4; } .c5 { grid-column: span 5; } .c7 { grid-column: span 7; } .c8 { grid-column: span 8; } .c12 { grid-column: span 12; }
+  .cab { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+  h2 { font-size: 15px; font-weight: 650; }
+  .legenda { display: flex; flex-wrap: wrap; gap: 14px; color: var(--fraca); font-size: 12px; }
+  .legenda i { display: inline-block; width: 9px; height: 9px; margin-right: 6px; border-radius: 50%; }
+
+  .kpi { display: flex; flex-direction: column; gap: 2px; }
+  .kpi .topo { display: flex; align-items: center; justify-content: space-between; color: var(--fraca); font-weight: 500; }
+  .kpi .selo { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 10px; color: var(--cor); background: color-mix(in srgb, var(--cor) 14%, transparent); }
+  .kpi .meio { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; }
+  .kpi strong { font-size: 30px; line-height: 1.1; letter-spacing: -.02em; }
+  .kpi svg.faisca { width: 92px; height: 34px; flex: none; }
+  .kpi .nota { margin-top: 4px; color: var(--fraca); font-size: 12px; }
+  .variacao { display: inline-block; margin-right: 6px; padding: 1px 8px; border-radius: 999px; font-weight: 650; color: var(--tom); background: color-mix(in srgb, var(--tom) 13%, transparent); }
+
+  .grafico { position: relative; height: var(--altura); }
   .grafico svg { position: absolute; inset: 0; width: 100%; height: 100%; }
-  svg text { fill: var(--tinta); font-size: 11px; }
+  .grafico.alto { height: 500px; }
+  svg text { fill: var(--tinta); font-size: 11.5px; }
   svg .fraco { fill: var(--fraca); }
   svg [data-ano], svg [data-uf] { cursor: pointer; }
-  .mapa { grid-column: span 5; }
-  .evolucao { grid-column: span 7; }
-  .composicao { grid-column: span 3; }
-  .tendencia { grid-column: span 4; }
-  .cidades { grid-column: span 5; }
 
-  #dica { position: fixed; z-index: 9; pointer-events: none; padding: 6px 9px; border-radius: 6px; background: #f4f7fd; color: #0b1324; font-size: 12px; white-space: pre; }
-  dialog { margin: auto; padding: 18px; border: 1px solid var(--borda); border-radius: 8px; background: var(--painel); color: var(--tinta); max-width: 94vw; overflow: auto; }
-  dialog::backdrop { background: rgb(5 9 18 / .7); }
-  table { border-collapse: collapse; margin: 10px 0; font-variant-numeric: tabular-nums; }
-  th, td { padding: 6px 12px; border-bottom: 1px solid var(--borda); text-align: right; }
+  .rosca { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px; min-height: var(--altura); }
+  .rosca svg { width: 160px; height: 160px; flex: none; }
+  .rosca ul { list-style: none; display: grid; gap: 6px; flex: 1; min-width: 130px; }
+  .rosca li { display: grid; grid-template-columns: 10px 1fr auto; align-items: center; gap: 0 8px; font-size: 12px; color: var(--fraca); }
+  .rosca li i { width: 10px; height: 10px; border-radius: 3px; }
+  .rosca li b { color: var(--tinta); }
+  .rosca li small { grid-column: 2 / -1; }
 
-  @media (max-width: 1040px), (max-height: 600px) {
-    .app { display: block; height: auto; }
-    aside { border-right: 0; }
-    main { grid-template-rows: none; }
-    article { grid-column: span 6; }
-    .app section { grid-column: 1 / -1; height: 340px; }
+  .rolagem { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { padding: 8px 6px; line-height: 1.3; border-bottom: 1px solid var(--borda); text-align: right; white-space: nowrap; }
+  th { color: var(--fraca); font-size: 11.5px; font-weight: 600; }
+  th.esq, td.esq { text-align: left; }
+  tr:last-child td { border-bottom: 0; }
+  tr.marcada td { background: color-mix(in srgb, var(--azul) 10%, transparent); }
+  td button { font: inherit; font-weight: 600; color: var(--tinta); background: none; border: 0; cursor: pointer; }
+  .barra { display: flex; gap: 1px; width: 100%; min-width: 60px; height: 7px; border-radius: 9px; background: var(--trilho); overflow: hidden; }
+  td.larga { width: 45%; }
+
+  #maiores th, #maiores td { padding-block: 4.500px; }
+  #maiores button { padding: 0; }
+  .escala { display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--fraca); font-size: 12px; }
+  .escala span { width: 130px; height: 8px; border-radius: 9px; background: linear-gradient(90deg, color-mix(in srgb, var(--azul) 10%, var(--cartao)), var(--azul)); }
+  #dica { position: fixed; z-index: 9; pointer-events: none; padding: 8px 11px; border-radius: 10px; background: #161b33; color: #fff; font-size: 12px; white-space: pre; box-shadow: 0 8px 24px rgb(0 0 0 / .25); }
+
+  @media (max-width: 1180px) { .c3 { grid-column: span 6; } .c4, .c5, .c7, .c8 { grid-column: span 12; } }
+  @media (max-width: 800px) {
+    .app { display: block; }
+    aside { position: static; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; padding: 12px; }
+    .marca { padding: 0 8px 0 0; }
+    nav { display: flex; flex-wrap: wrap; }
+    nav button { width: auto; padding: 7px 10px; }
+    .sobre { display: none; }
+    main { padding: 14px 12px; }
+    .controles { margin-left: 0; }
+    .grade > * { grid-column: 1 / -1; }
   }
-  @media (max-width: 520px) { article { grid-column: 1 / -1; } }
 </style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-geral" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
+  <symbol id="i-mapa" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
+  <symbol id="i-tabela" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 10h16M10 10v9"/></symbol>
+  <symbol id="i-bolsa" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11.500V16c3 3 9 3 12 0v-4.500"/></symbol>
+  <symbol id="i-tela" viewBox="0 0 24 24"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></symbol>
+  <symbol id="i-parte" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9h-9z"/><path d="M15 3.500A9 9 0 0 1 20.500 9H15z"/></symbol>
+  <symbol id="i-baixar" viewBox="0 0 24 24"><path d="M12 4v11M8 11l4 4 4-4M5 20h14"/></symbol>
+  <symbol id="i-tema" viewBox="0 0 24 24"><path d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500z"/></symbol>
+</svg>
 
 <div class="app">
   <aside>
-    <div class="marca">ProUni<small>Bolsas concedidas, 2016 a 2020</small></div>
-    <div>
-      <h3>Lugar</h3>
-      <div class="opcoes">
-        <button data-lugar="BR">Brasil</button>
-        <button data-lugar="MG">Minas Gerais</button>
-        <button data-lugar="BH">Belo Horizonte</button>
-        <select id="estado" aria-label="Outro estado"></select>
-      </div>
+    <div class="marca"><svg class="icone" aria-hidden="true"><use href="#i-bolsa"/></svg>ProUni</div>
+    <nav aria-label="Telas">
+      <button data-tela="geral"><svg class="icone"><use href="#i-geral"/></svg>Visão geral</button>
+      <button data-tela="estados"><svg class="icone"><use href="#i-mapa"/></svg>Estados e cidades</button>
+      <button data-tela="dados"><svg class="icone"><use href="#i-tabela"/></svg>Dados</button>
+    </nav>
+    <div class="sobre">
+      <strong>Sobre os dados</strong>
+      Bolsas concedidas (não ofertadas), 2016 a 2020, licença ODbL. O lugar é a residência do beneficiário. Totais ainda não comparados com outra fonte.
+      <a href="https://dados.gov.br/dados/conjuntos-dados/mec-prouni">Fonte: MEC</a>
     </div>
-    <div>
-      <h3>Ano</h3>
-      <div class="opcoes anos" id="anos"></div>
-    </div>
-    <div class="opcoes">
-      <button id="verTabela">Ver números em tabela</button>
-    </div>
-    <p class="fonte">
-      Fonte: <a href="https://dados.gov.br/dados/conjuntos-dados/mec-prouni">MEC, dados abertos do ProUni</a> (ODbL).
-      O lugar é a residência do beneficiário, não a sede da instituição. São bolsas concedidas, não ofertadas.
-      Totais ainda não comparados com outra fonte.
-    </p>
   </aside>
 
   <main>
-    <div class="topo"><h1 id="titulo" aria-live="polite"></h1><p>Modalidade e tipo das bolsas concedidas</p></div>
-    <article id="k0"></article><article id="k1"></article><article id="k2"></article><article id="k3"></article>
-
-    <section class="mapa">
-      <div class="cab"><h2>Estados</h2>
-        <div role="group" aria-label="Indicador do mapa">
-          <button data-metrica="n">Bolsas</button> <button data-metrica="ead">% EAD</button> <button data-metrica="int">% integral</button>
-        </div>
+    <header>
+      <div><h1 id="titulo"></h1><p id="subtitulo" aria-live="polite"></p></div>
+      <div class="controles">
+        <select id="lugar" aria-label="Lugar"></select>
+        <div class="abas" id="anos" role="group" aria-label="Ano"></div>
+        <button class="botao" id="tema" aria-pressed="false"><svg class="icone"><use href="#i-tema"/></svg><span>Escuro</span></button>
       </div>
-      <div class="grafico"><svg id="mapa" role="group" aria-label="Mapa em blocos dos estados"></svg></div>
-    </section>
+    </header>
 
-    <section class="evolucao">
-      <div class="cab"><h2>Bolsas por ano</h2>
-        <div class="legenda" id="legendaEvolucao"></div>
-        <div role="group" aria-label="Dividir por">
-          <button data-dim="mod">Modalidade</button> <button data-dim="tipo">Tipo</button>
-        </div>
-      </div>
-      <div class="grafico"><svg id="evolucao" role="img"></svg></div>
-    </section>
+    <div class="grade" data-vista="geral">
+      <article class="cartao kpi c3" id="k0"></article><article class="cartao kpi c3" id="k1"></article>
+      <article class="cartao kpi c3" id="k2"></article><article class="cartao kpi c3" id="k3"></article>
 
-    <section class="composicao">
-      <div class="cab"><h2 id="tituloComposicao"></h2></div>
-      <div class="legenda" id="legendaComposicao"></div>
-      <div class="grafico"><svg id="composicao" role="img"></svg></div>
-    </section>
+      <section class="cartao c8">
+        <div class="cab"><h2>Bolsas por ano</h2><div class="legenda" id="legendaBarras"></div>
+          <div class="abas" role="group" aria-label="Dividir por"><button data-dim="mod">Modalidade</button><button data-dim="tipo">Tipo</button></div></div>
+        <div class="grafico"><svg id="barras" role="img"></svg></div>
+      </section>
+      <section class="cartao c4">
+        <div class="cab"><h2 id="tituloRosca"></h2></div>
+        <div class="rosca" id="rosca"></div>
+      </section>
 
-    <section class="tendencia">
-      <div class="cab"><h2>Comparação com o Brasil</h2><div class="legenda" id="legendaTendencia"></div></div>
-      <div class="grafico"><svg id="tendencia" role="img"></svg></div>
-    </section>
+      <section class="cartao c8">
+        <div class="cab"><h2>Participação por lugar</h2><div class="legenda" id="legendaLinhas"></div>
+          <div class="abas" role="group" aria-label="Indicador"><button data-campo="ead">% EAD</button><button data-campo="int">% integral</button></div></div>
+        <div class="grafico"><svg id="linhas" role="img"></svg></div>
+      </section>
+      <section class="cartao c4">
+        <div class="cab"><h2>Maiores estados</h2></div>
+        <div class="rolagem"><table id="maiores"></table></div>
+      </section>
+    </div>
 
-    <section class="cidades">
-      <div class="cab"><h2 id="tituloCidades"></h2>
-        <div class="legenda"><span><i style="background:var(--presencial)"></i>Presencial</span><span><i style="background:var(--ead)"></i>EAD</span></div>
-      </div>
-      <div class="grafico"><svg id="ranking" role="img"></svg></div>
-    </section>
+    <div class="grade" data-vista="estados" hidden>
+      <section class="cartao c5">
+        <div class="cab"><h2>Mapa dos estados</h2>
+          <div class="abas" role="group" aria-label="Indicador do mapa"><button data-metrica="n">Bolsas</button><button data-metrica="ead">% EAD</button><button data-metrica="int">% integral</button></div></div>
+        <div class="grafico alto"><svg id="mapa" role="group" aria-label="Mapa em blocos dos estados"></svg></div>
+        <div class="escala" id="escala"></div>
+      </section>
+      <section class="cartao c7">
+        <div class="cab"><h2 id="tituloCalor"></h2></div>
+        <div class="grafico alto"><svg id="calor" role="group" aria-label="Mapa de calor por estado e ano"></svg></div>
+      </section>
+      <section class="cartao c12">
+        <div class="cab"><h2 id="tituloCidades"></h2><div class="legenda" id="legendaCidades"></div></div>
+        <div class="rolagem"><table id="cidades"></table></div>
+      </section>
+    </div>
+
+    <div class="grade" data-vista="dados" hidden>
+      <section class="cartao c12">
+        <div class="cab"><h2 id="tituloTabela"></h2>
+          <button class="botao" id="exportar"><svg class="icone"><use href="#i-baixar"/></svg>Exportar CSV</button></div>
+        <div class="rolagem"><table id="tabela"></table></div>
+      </section>
+    </div>
   </main>
 </div>
-
 <div id="dica" hidden></div>
-<dialog id="janela"><h2 id="tituloTabela"></h2><table id="tabela"></table><form method="dialog"><button>Fechar</button></form></dialog>
 
 <script>
 const DADOS = __DADOS__;
@@ -154,25 +209,28 @@ const UFS = {
   RR: ['Roraima', 1, 0], RS: ['Rio Grande do Sul', 2, 7], SC: ['Santa Catarina', 2, 6], SE: ['Sergipe', 5, 3], SP: ['São Paulo', 3, 5],
   TO: ['Tocantins', 3, 2],
 };
-const NOME = lugar => lugar === 'BR' ? 'Brasil' : lugar === 'BH' ? 'Belo Horizonte' : UFS[lugar][0];
-const estado = { lugar: 'BR', ano: 2020, metrica: 'n', dim: 'mod' };
+const TELAS = { geral: 'Visão geral', estados: 'Estados e cidades', dados: 'Dados' };
+const NOME = l => l === 'BR' ? 'Brasil' : l === 'BH' ? 'Belo Horizonte' : UFS[l][0];
+const estado = { tela: 'geral', lugar: 'BR', ano: 2020, dim: 'mod', campo: 'ead', metrica: 'n' };
 
 const $ = id => document.getElementById(id);
 const num = v => Math.round(v).toLocaleString('pt-BR');
 const curto = v => v >= 1000 ? (v / 1000).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' mil' : num(v);
 const dec = v => v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const sinal = v => (v > 0 ? '+' : v < 0 ? '−' : '');
+const sinal = v => v > 0 ? '+' : v < 0 ? '−' : '';
+const ufDe = l => l === 'BH' ? 'MG' : l;
+const mistura = t => `color-mix(in srgb, var(--azul) ${Math.round(10 + 90 * t)}%, var(--cartao))`;
+const legenda = itens => itens.map(([nome, cor]) => `<span><i style="background:${cor}"></i>${nome}</span>`).join('');
 
 function r(lugar, ano) {
   const [pi, pp, ei, ep] = DADOS.totais[lugar][ano];
   const total = pi + pp + ei + ep;
-  return { total, Presencial: pi + pp, EAD: ei + ep, Integral: pi + ei, Parcial: pp + ep, ead: 100 * (ei + ep) / total, int: 100 * (pi + ei) / total };
+  return { total, pi, pp, ei, ep, Presencial: pi + pp, EAD: ei + ep, Integral: pi + ei, Parcial: pp + ep, ead: 100 * (ei + ep) / total, int: 100 * (pi + ei) / total };
 }
 const DIMENSOES = {
   mod: [['Presencial', 'var(--presencial)'], ['EAD', 'var(--ead)']],
   tipo: [['Integral', 'var(--integral)'], ['Parcial', 'var(--parcial)']],
 };
-const legenda = itens => itens.map(([nome, cor]) => `<span><i style="background:${cor}"></i>${nome}</span>`).join('');
 
 // desenha no tamanho real da caixa, para o texto não encolher nem esticar
 function desenho(id, fn) {
@@ -184,171 +242,237 @@ function desenho(id, fn) {
 
 function faisca(valores, cor) {
   const min = Math.min(...valores), faixa = Math.max(...valores) - min || 1;
-  const pontos = valores.map((v, i) => [3 + i * 17.5, 29 - 26 * (v - min) / faixa]);
-  const [x, y] = pontos[ANOS.indexOf(estado.ano)];
-  return `<svg viewBox="0 0 76 32" aria-hidden="true"><polyline points="${pontos.join(' ')}" fill="none" stroke="${cor}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="3.5" fill="${cor}" stroke="var(--painel)" stroke-width="1.5"/></svg>`;
+  const p = valores.map((v, i) => [3 + i * 21.5, 29 - 24 * (v - min) / faixa]);
+  const [x, y] = p[ANOS.indexOf(estado.ano)];
+  return `<svg class="faisca" viewBox="0 0 92 34" aria-hidden="true"><path d="M${p.join('L')}L89,34L3,34Z" fill="${cor}" opacity=".12"/>
+    <path d="M${p.join('L')}" fill="none" stroke="${cor}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="3.500" fill="${cor}" stroke="var(--cartao)" stroke-width="1.500"/></svg>`;
 }
 
 function indicadores() {
-  const { lugar, ano } = estado, atual = r(lugar, ano), base = r(lugar, 2016);
-  const nota = texto => ano === 2016 ? 'ano inicial da série' : texto + ' desde 2016';
-  const variacao = (a, b) => `${sinal(a - b)}${dec(Math.abs(100 * (a / b - 1)))}%`;
-  const pontos = (a, b) => `${sinal(a - b)}${dec(Math.abs(a - b))} pontos`;
+  const { lugar, ano } = estado;
+  // verde e vermelho só onde há mais ou menos bolsas; mudança de composição fica neutra
+  const variacao = (a, b) => [a - b, `${dec(Math.abs(100 * (a / b - 1)))}%`];
+  const pontos = (a, b) => [a - b, `${dec(Math.abs(a - b))} pontos`];
+  const quantos = (a, b) => [a - b, num(Math.abs(a - b))];
   const quarto = lugar === 'BH'
-    ? ['Parte das bolsas de Minas Gerais', a => 100 * r('BH', a).total / r('MG', a).total, v => dec(v) + '%', pontos]
-    : ['Municípios com bolsistas', a => DADOS.cidades[lugar][a], num, (a, b) => `${sinal(a - b)}${num(Math.abs(a - b))}`];
+    ? ['Parte de Minas Gerais', 'i-mapa', 'var(--parcial)', a => 100 * r('BH', a).total / r('MG', a).total, v => dec(v) + '%', pontos, false]
+    : ['Municípios com bolsistas', 'i-mapa', 'var(--parcial)', a => DADOS.cidades[lugar][a], num, quantos, false];
   [
-    ['Bolsas concedidas', a => r(lugar, a).total, num, variacao, '#eef3fb'],
-    ['Parte em EAD', a => r(lugar, a).ead, v => dec(v) + '%', pontos, 'var(--ead)'],
-    ['Parte integral', a => r(lugar, a).int, v => dec(v) + '%', pontos, 'var(--integral)'],
-    [...quarto, 'var(--presencial)'],
-  ].forEach(([titulo, valor, formato, comparar, cor], i) => {
-    $('k' + i).innerHTML = `<h2>${titulo}</h2><strong>${formato(valor(ano))}</strong>${faisca(ANOS.map(valor), cor)}<p>${nota(comparar(valor(ano), valor(2016)))}</p>`;
+    ['Bolsas concedidas', 'i-bolsa', 'var(--azul)', a => r(lugar, a).total, num, variacao, true],
+    ['Parte em EAD', 'i-tela', 'var(--ead)', a => r(lugar, a).ead, v => dec(v) + '%', pontos, false],
+    ['Parte integral', 'i-parte', 'var(--integral)', a => r(lugar, a).int, v => dec(v) + '%', pontos, false],
+    quarto,
+  ].forEach(([titulo, icone, cor, valor, formato, comparar, julga], i) => {
+    const [dif, texto] = comparar(valor(ano), valor(2016));
+    const tom = !julga || dif === 0 ? 'var(--fraca)' : dif > 0 ? 'var(--sobe)' : 'var(--desce)';
+    const nota = ano === 2016 ? 'Ano inicial da série'
+      : `<span class="variacao" style="--tom:${tom}">${dif > 0 ? '↑' : dif < 0 ? '↓' : ''} ${texto}</span>desde 2016`;
+    $('k' + i).style.setProperty('--cor', cor);
+    $('k' + i).innerHTML = `<div class="topo"><span>${titulo}</span><span class="selo"><svg class="icone"><use href="#${icone}"/></svg></span></div>
+      <div class="meio"><strong>${formato(valor(ano))}</strong>${faisca(ANOS.map(valor), cor)}</div><p class="nota">${nota}</p>`;
   });
 }
 
-function mapa(w, h) {
-  const { ano, metrica } = estado;
-  const sel = estado.lugar === 'BH' ? 'MG' : estado.lugar;
-  const valor = uf => metrica === 'n' ? r(uf, ano).total : r(uf, ano)[metrica];
-  const formato = v => metrica === 'n' ? curto(v) : dec(v) + '%';
-  const ordem = Object.keys(UFS).sort((a, b) => valor(b) - valor(a));
-  const max = valor(ordem[0]), min = valor(ordem[ordem.length - 1]);
-  // raiz quadrada na quantidade, para SP não apagar os demais
-  const forca = v => { const t = (v - min) / (max - min || 1); return metrica === 'n' ? Math.sqrt(t) : t; };
-  const comLista = w > 340;
-  const lado = Math.min((comLista ? w - 160 : w) / 7, h / 8);
-  const x0 = Math.max(0, ((comLista ? w - 160 : w) - lado * 7) / 2), y0 = (h - lado * 8) / 2;
-  const blocos = Object.entries(UFS).map(([uf, [nome, col, lin]]) => {
-    const t = forca(valor(uf)), x = x0 + col * lado, y = y0 + lin * lado;
-    const tinta = t > 0.55 ? '#08101f' : '#eef3fb';
-    return `<g data-uf="${uf}" tabindex="0" role="button" aria-label="${nome}: ${formato(valor(uf))}" data-dica="${nome}\n${formato(valor(uf))}">
-      <rect x="${x + 1}" y="${y + 1}" width="${lado - 2}" height="${lado - 2}" rx="4" fill="color-mix(in srgb, #b7d6ff ${Math.round(t * 100)}%, #1d3560)" stroke="${uf === sel ? '#ffd34d' : 'none'}" stroke-width="2.5"/>
-      <text x="${x + lado / 2}" y="${y + lado / 2 + 4}" text-anchor="middle" style="fill:${tinta};font-weight:600">${uf}</text></g>`;
-  }).join('');
-  if (!comLista) return blocos;
-  const passo = Math.min(30, (h - 18) / 7);
-  const lista = ordem.slice(0, 7).map((uf, i) => {
-    const y = 26 + i * passo, largura = 140 * valor(uf) / max;
-    return `<text x="${w - 140}" y="${y}">${uf}</text><text x="${w}" y="${y}" text-anchor="end">${formato(valor(uf))}</text>
-      <rect x="${w - 140}" y="${y + 4}" width="${largura}" height="3" rx="1.5" fill="#6da7f0"/>`;
-  }).join('');
-  return blocos + `<text class="fraco" x="${w - 140}" y="9">Maiores estados</text>` + lista;
+// intervalo "redondo" para o eixo: 1, 2, 2,5 ou 5 vezes uma potência de 10
+function intervalo(m) {
+  const p = 10 ** Math.floor(Math.log10(m / 4));
+  return [1, 2, 2.5, 5, 10].map(k => k * p).find(s => s * 4 >= m);
 }
 
-function evolucao(w, h) {
+function barras(w, h) {
   const [[baixo, corBaixo], [cima, corCima]] = DIMENSOES[estado.dim];
   const serie = ANOS.map(a => r(estado.lugar, a));
-  const max = Math.max(...serie.map(s => s.total)), base = h - 20, util = base - 18;
-  const faixa = w / 5, larg = Math.min(84, faixa * 0.62);
-  $('evolucao').setAttribute('aria-label', serie.map((s, i) => `${ANOS[i]}: ${baixo} ${num(s[baixo])}, ${cima} ${num(s[cima])}`).join('; '));
-  return `<line x1="0" x2="${w}" y1="${base}" y2="${base}" stroke="#2c3e64"/>` + serie.map((s, i) => {
-    const x = i * faixa + (faixa - larg) / 2, hb = util * s[baixo] / max, hc = util * s[cima] / max, ativo = ANOS[i] === estado.ano;
-    const parte = (v, altura, y) => altura > 17 ? `<text x="${x + larg / 2}" y="${y + altura / 2 + 4}" text-anchor="middle" style="fill:#fff">${dec(100 * v / s.total)}%</text>` : '';
-    return `<g data-ano="${ANOS[i]}" data-dica="${ANOS[i]}\n${baixo}: ${num(s[baixo])}\n${cima}: ${num(s[cima])}">
-      <rect x="${i * faixa}" y="0" width="${faixa}" height="${h}" fill="${ativo ? 'rgb(255 255 255 / .06)' : 'transparent'}"/>
-      <rect x="${x}" y="${base - hb}" width="${larg}" height="${hb}" fill="${corBaixo}"/>
-      <rect x="${x}" y="${base - hb - hc - 2}" width="${larg}" height="${hc}" rx="3" fill="${corCima}"/>
-      ${parte(s[baixo], hb, base - hb)}${parte(s[cima], hc, base - hb - hc - 2)}
-      <text x="${x + larg / 2}" y="${base - hb - hc - 7}" text-anchor="middle" style="font-weight:600">${num(s.total)}</text>
-      <text class="${ativo ? '' : 'fraco'}" x="${x + larg / 2}" y="${h - 5}" text-anchor="middle">${ANOS[i]}</text></g>`;
+  const maior = Math.max(...serie.map(s => s.total)), passo = intervalo(maior), max = Math.ceil(maior / passo) * passo, topo = 20, base = h - 22, util = base - topo;
+  const esq = 62, faixa = (w - esq) / 5, larg = Math.min(46, faixa * 0.5);
+  $('barras').setAttribute('aria-label', serie.map((s, i) => `${ANOS[i]}: ${baixo} ${num(s[baixo])}, ${cima} ${num(s[cima])}`).join('; '));
+  const grade = Array.from({ length: max / passo + 1 }, (_, k) => { const y = base - util * k * passo / max; return `<line x1="${esq}" x2="${w}" y1="${y}" y2="${y}" stroke="var(--borda)"/>
+    <text class="fraco" x="${esq - 8}" y="${y + 4}" text-anchor="end">${curto(k * passo)}</text>`; }).join('');
+  return grade + serie.map((s, i) => {
+    const x = esq + i * faixa + (faixa - larg) / 2, hb = util * s[baixo] / max, hc = util * s[cima] / max, ativo = ANOS[i] === estado.ano;
+    const parte = (v, alt, y) => alt > 18 ? `<text x="${x + larg / 2}" y="${y + alt / 2 + 4}" text-anchor="middle" style="fill:#fff;font-size:10.5px">${Math.round(100 * v / s.total)}%</text>` : '';
+    return `<g data-ano="${ANOS[i]}" data-dica="${ANOS[i]}\n${baixo}: ${num(s[baixo])} (${dec(100 * s[baixo] / s.total)}%)\n${cima}: ${num(s[cima])} (${dec(100 * s[cima] / s.total)}%)">
+      <rect x="${esq + i * faixa + 4}" y="0" width="${faixa - 8}" height="${h}" rx="10" fill="${ativo ? 'var(--trilho)' : 'transparent'}"/>
+      <rect x="${x}" y="${topo}" width="${larg}" height="${util}" rx="8" fill="${ativo ? 'var(--cartao)' : 'var(--trilho)'}" opacity=".9"/>
+      <clipPath id="cb${i}"><rect x="${x}" y="${base - hb - hc}" width="${larg}" height="${hb + hc}" rx="8"/></clipPath>
+      <g clip-path="url(#cb${i})"><rect x="${x}" y="${base - hb}" width="${larg}" height="${hb}" fill="${corBaixo}"/>
+      <rect x="${x}" y="${base - hb - hc}" width="${larg}" height="${Math.max(0, hc - 2)}" fill="${corCima}"/></g>
+      ${parte(s[baixo], hb, base - hb)}${parte(s[cima], hc, base - hb - hc)}
+      <text x="${x + larg / 2}" y="${base - hb - hc - 6}" text-anchor="middle" style="font-weight:650">${curto(s.total)}</text>
+      <text class="${ativo ? '' : 'fraco'}" x="${x + larg / 2}" y="${h - 5}" text-anchor="middle" style="font-weight:${ativo ? 700 : 400}">${ANOS[i]}</text></g>`;
   }).join('');
 }
 
-function composicao(w, h) {
+function rosca() {
   const s = r(estado.lugar, estado.ano);
-  const emLinha = w > h * 1.3;
-  const cw = emLinha ? w / 2 : w, ch = emLinha ? h : h / 2;
-  $('composicao').setAttribute('aria-label', `EAD ${dec(s.ead)}%, presencial ${dec(100 - s.ead)}%, integral ${dec(s.int)}%, parcial ${dec(100 - s.int)}%`);
-  return [['EAD', 'ead', 'var(--ead)', 'var(--presencial)'], ['Integral', 'int', 'var(--integral)', 'var(--parcial)']].map(([nome, campo, cor, resto], i) => {
-    const cx = emLinha ? cw * i + cw / 2 : w / 2, cy = emLinha ? h / 2 - 8 : ch * i + ch / 2 - 7;
-    const raio = Math.max(14, (Math.min(cw - 14, ch - 24) / 2) / 1.13), volta = 2 * Math.PI * raio, arco = volta * s[campo] / 100;
-    const anel = (c, traco, giro) => `<circle cx="${cx}" cy="${cy}" r="${raio}" fill="none" stroke="${c}" stroke-width="${raio * 0.26}" stroke-dasharray="${Math.max(0, traco - 2)} ${volta}" stroke-dashoffset="${-giro}" transform="rotate(-90 ${cx} ${cy})"/>`;
-    return anel(cor, arco, 0) + anel(resto, volta - arco, arco) +
-      `<text x="${cx}" y="${cy + 6}" text-anchor="middle" style="font:600 ${Math.max(12, raio * 0.4)}px var(--num)">${dec(s[campo])}%</text>
-       <text class="fraco" x="${cx}" y="${cy + raio * 1.13 + 15}" text-anchor="middle">${nome}</text>`;
+  const fatias = [['Presencial integral', s.pi, 'var(--presencial)'], ['Presencial parcial', s.pp, 'color-mix(in srgb, var(--presencial) 45%, var(--cartao))'],
+    ['EAD integral', s.ei, 'var(--ead)'], ['EAD parcial', s.ep, 'color-mix(in srgb, var(--ead) 45%, var(--cartao))']];
+  const volta = 2 * Math.PI * 62;
+  let giro = 0;
+  const aneis = fatias.map(([nome, v, cor]) => {
+    const arco = volta * v / s.total;
+    const anel = `<circle cx="85" cy="85" r="62" fill="none" stroke="${cor}" stroke-width="24" stroke-dasharray="${Math.max(0, arco - 2)} ${volta}" stroke-dashoffset="${-giro}" transform="rotate(-90 85 85)" data-dica="${nome}\n${num(v)} (${dec(100 * v / s.total)}%)"/>`;
+    giro += arco;
+    return anel;
+  }).join('');
+  $('rosca').innerHTML = `<svg viewBox="0 0 170 170" role="img" aria-label="${fatias.map(([n, v]) => `${n} ${dec(100 * v / s.total)}%`).join(', ')}">${aneis}
+    <text x="85" y="86" text-anchor="middle" style="font-size:19px;font-weight:700">${curto(s.total)}</text><text class="fraco" x="85" y="103" text-anchor="middle">bolsas</text></svg>
+    <ul>${fatias.map(([nome, v, cor]) => `<li><i style="background:${cor}"></i>${nome}<b>${dec(100 * v / s.total)}%</b><small>${num(v)}</small></li>`).join('')}</ul>`;
+}
+
+function linhas(w, h) {
+  const { lugar, campo } = estado;
+  const lugares = [...new Set(['BR', 'MG', 'BH', lugar])];
+  const cor = l => ({ BR: 'var(--br)', MG: 'var(--mg)', BH: 'var(--bh)' })[l] || 'var(--uf)';
+  const rotulo = campo === 'ead' ? 'EAD' : 'Integral';
+  $('legendaLinhas').innerHTML = legenda(lugares.map(l => [NOME(l), cor(l)]));
+  $('linhas').setAttribute('aria-label', lugares.map(l => `${NOME(l)}: ${ANOS.map(a => `${a} ${dec(r(l, a)[campo])}%`).join(', ')}`).join('; '));
+  const max = Math.min(100, Math.ceil(Math.max(...lugares.flatMap(l => ANOS.map(a => r(l, a)[campo]))) / 10) * 10);
+  const esq = 34, dir = 74, topo = 10, base = h - 22;
+  const x = i => esq + 14 + i * (w - esq - dir - 14) / 4, y = v => base - (base - topo) * v / max;
+  const grade = [0, .25, .5, .75, 1].map(f => `<line x1="${esq}" x2="${w - dir + 6}" y1="${y(max * f)}" y2="${y(max * f)}" stroke="var(--borda)"/>
+    <text class="fraco" x="${esq - 6}" y="${y(max * f) + 4}" text-anchor="end">${Math.round(max * f)}%</text>`).join('');
+  const ia = ANOS.indexOf(estado.ano);
+  const faixa = `<rect x="${x(ia) - 14}" y="${topo}" width="28" height="${base - topo}" rx="8" fill="var(--trilho)"/>`;
+  const curva = v => v.map((p, i) => i ? `C${(x(i - 1) + x(i)) / 2},${y(v[i - 1])} ${(x(i - 1) + x(i)) / 2},${y(p)} ${x(i)},${y(p)}` : `M${x(0)},${y(p)}`).join('');
+  const destaque = lugar;
+  const series = lugares.map(l => {
+    const v = ANOS.map(a => r(l, a)[campo]), ativo = l === destaque;
+    return (ativo ? `<path d="${curva(v)}L${x(4)},${base}L${x(0)},${base}Z" fill="${cor(l)}" opacity=".10"/>` : '') +
+      `<path d="${curva(v)}" fill="none" stroke="${cor(l)}" stroke-width="${ativo ? 3 : 2}" ${['BR', 'MG', 'BH'].includes(l) ? '' : 'stroke-dasharray="6 4"'}/>` +
+      v.map((p, i) => `<circle cx="${x(i)}" cy="${y(p)}" r="${i === ia ? 4.500 : 3}" fill="${cor(l)}" stroke="var(--cartao)" stroke-width="1.500" data-dica="${NOME(l)}, ${ANOS[i]}\n${rotulo}: ${dec(p)}%"/>`).join('');
+  }).join('');
+  // valores do ano escolhido à direita, afastados para não se sobrepor
+  const finais = lugares.map(l => ({ l, v: r(l, estado.ano)[campo] })).sort((a, b) => b.v - a.v);
+  let anterior = -99;
+  const valores = finais.map(f => {
+    const pos = Math.max(y(f.v), anterior + 15); anterior = pos;
+    return `<circle cx="${w - dir + 18}" cy="${pos}" r="4" fill="${cor(f.l)}"/><text x="${w - dir + 26}" y="${pos + 4}" style="font-weight:650">${dec(f.v)}%</text>`;
+  }).join('');
+  return faixa + grade + series + valores + ANOS.map((a, i) => `<text class="${i === ia ? '' : 'fraco'}" x="${x(i)}" y="${h - 5}" text-anchor="middle">${a}</text>`).join('');
+}
+
+function maiores() {
+  const { ano } = estado, sel = ufDe(estado.lugar);
+  const ordem = Object.keys(UFS).sort((a, b) => r(b, ano).total - r(a, ano).total);
+  const max = r(ordem[0], ano).total;
+  const lista = ordem.slice(0, 5);
+  if (sel !== 'BR' && !lista.includes(sel)) lista[4] = sel;
+  $('maiores').innerHTML = '<tr><th class="esq">Estado</th><th class="esq">Bolsas</th><th></th><th>EAD</th></tr>' + lista.map(uf => {
+    const s = r(uf, ano);
+    return `<tr class="${uf === sel ? 'marcada' : ''}"><td class="esq"><button data-uf="${uf}" title="${NOME(uf)}">${uf}</button></td><td class="esq">${num(s.total)}</td>
+      <td class="larga"><div class="barra"><div style="width:${100 * s.total / max}%;background:var(--azul)"></div></div></td><td>${dec(s.ead)}%</td></tr>`;
   }).join('');
 }
 
-function tendencia(w, h) {
-  const { lugar } = estado, cor = '#ffd34d';
-  const lugares = lugar === 'BR' ? ['BR'] : ['BR', lugar];
-  $('legendaTendencia').innerHTML = legenda(lugar === 'BR' ? [['Brasil', cor]] : [[NOME(lugar), cor], ['Brasil', '#7f90ae']]);
-  $('tendencia').setAttribute('aria-label', lugares.map(l => `${NOME(l)}: ${ANOS.map(a => `${a} EAD ${dec(r(l, a).ead)}% integral ${dec(r(l, a).int)}%`).join(', ')}`).join('; '));
-  return [['EAD', 'ead'], ['Integral', 'int']].map(([nome, campo], i) => {
-    const larg = w / 2 - 12, x0 = i * (w / 2 + 6);
-    const todos = lugares.flatMap(l => ANOS.map(a => r(l, a)[campo]));
-    const max = Math.max(...todos), min = Math.min(...todos), faixa = max - min || 1;
-    const x = j => x0 + 18 + j * (larg - 36) / 4, y = v => h - 34 - (h - 68) * (v - min) / faixa;
-    const linhas = lugares.map(l => {
-      const ativo = l === lugar, c = ativo ? cor : '#7f90ae', v = ANOS.map(a => r(l, a)[campo]);
-      return `<polyline points="${v.map((p, j) => x(j) + ',' + y(p)).join(' ')}" fill="none" stroke="${c}" stroke-width="2" ${ativo ? '' : 'stroke-dasharray="4 4"'}/>` +
-        v.map((p, j) => `<circle cx="${x(j)}" cy="${y(p)}" r="${ANOS[j] === estado.ano && ativo ? 5 : 3}" fill="${c}" data-dica="${NOME(l)}, ${ANOS[j]}\n${nome}: ${dec(p)}%"/>`).join('') +
-        (ativo ? [0, 4].map(j => `<text x="${x(j)}" y="${y(v[j]) - 9}" text-anchor="middle">${dec(v[j])}%</text>`).join('') : '');
+const valorUF = uf => estado.metrica === 'n' ? r(uf, estado.ano).total : r(uf, estado.ano)[estado.metrica];
+const formatoUF = v => estado.metrica === 'n' ? curto(v) : dec(v) + '%';
+function forca(min, max) {
+  // raiz quadrada na quantidade, para SP não apagar os demais
+  return v => { const t = (v - min) / (max - min || 1); return estado.metrica === 'n' ? Math.sqrt(t) : t; };
+}
+
+function mapa(w, h) {
+  const todos = Object.keys(UFS).map(valorUF), min = Math.min(...todos), max = Math.max(...todos), f = forca(min, max);
+  const lado = Math.min(w / 7, h / 8), x0 = (w - lado * 7) / 2, y0 = (h - lado * 8) / 2, sel = ufDe(estado.lugar);
+  $('escala').innerHTML = `${formatoUF(min)}<span></span>${formatoUF(max)}`;
+  return Object.entries(UFS).map(([uf, [nome, col, lin]]) => {
+    const v = valorUF(uf), t = f(v), x = x0 + col * lado, y = y0 + lin * lado, tinta = t > 0.5 ? '#fff' : 'var(--tinta)';
+    return `<g data-uf="${uf}" tabindex="0" role="button" aria-label="${nome}: ${formatoUF(v)}" data-dica="${nome}\n${formatoUF(v)}">
+      <rect x="${x + 2}" y="${y + 2}" width="${lado - 4}" height="${lado - 4}" rx="9" fill="${mistura(t)}" stroke="${uf === sel ? 'var(--ead)' : 'none'}" stroke-width="3"/>
+      <text x="${x + lado / 2}" y="${y + lado / 2 + (lado > 44 ? -2 : 4)}" text-anchor="middle" style="fill:${tinta};font-weight:700">${uf}</text>
+      ${lado > 44 ? `<text x="${x + lado / 2}" y="${y + lado / 2 + 13}" text-anchor="middle" style="fill:${tinta};font-size:10px">${formatoUF(v)}</text>` : ''}</g>`;
+  }).join('');
+}
+
+function calor(w, h) {
+  const ordem = Object.keys(UFS).sort((a, b) => valorUF(b) - valorUF(a));
+  const celula = (uf, ano) => estado.metrica === 'n' ? r(uf, ano).total : r(uf, ano)[estado.metrica];
+  const todos = ordem.flatMap(uf => ANOS.map(a => celula(uf, a))), f = forca(Math.min(...todos), Math.max(...todos));
+  const esq = 30, alt = (h - 18) / 27, larg = (w - esq) / 5, sel = ufDe(estado.lugar);
+  return ANOS.map((a, i) => `<text class="${a === estado.ano ? '' : 'fraco'}" x="${esq + i * larg + larg / 2}" y="11" text-anchor="middle" style="font-weight:${a === estado.ano ? 700 : 400}">${a}</text>`).join('') +
+    ordem.map((uf, j) => {
+      const y = 18 + j * alt;
+      return `<g data-uf="${uf}" tabindex="0" role="button" aria-label="${NOME(uf)}: ${ANOS.map(a => a + ' ' + formatoUF(celula(uf, a))).join(', ')}">
+        <text x="0" y="${y + alt / 2 + 4}" style="font-weight:${uf === sel ? 700 : 400};fill:${uf === sel ? 'var(--ead)' : 'var(--tinta)'}">${uf}</text>` +
+        ANOS.map((a, i) => {
+          const v = celula(uf, a), t = f(v);
+          return `<rect x="${esq + i * larg + 1.500}" y="${y + 1}" width="${larg - 3}" height="${alt - 2}" rx="4" fill="${mistura(t)}" data-dica="${NOME(uf)}, ${a}\n${formatoUF(v)}"/>
+            <text x="${esq + i * larg + larg / 2}" y="${y + alt / 2 + 3.500}" text-anchor="middle" pointer-events="none" style="fill:${t > 0.5 ? '#fff' : 'var(--tinta)'};font-size:10px">${formatoUF(v)}</text>`;
+        }).join('') + '</g>';
     }).join('');
-    return `<text x="${x0}" y="12" style="font-weight:600">${nome}</text>${linhas}
-      <text class="fraco" x="${x(0)}" y="${h - 5}" text-anchor="middle">2016</text><text class="fraco" x="${x(4)}" y="${h - 5}" text-anchor="middle">2020</text>`;
-  }).join('');
 }
 
-function ranking(w, h) {
-  const chave = estado.lugar === 'BH' ? 'MG' : estado.lugar;
-  const lista = DADOS.ranking[chave][estado.ano];
-  const passo = h / 8, nomes = Math.min(170, w * 0.4), util = w - nomes - 56, max = lista[0][2];
-  $('tituloCidades').textContent = `Cidades com mais bolsas, ${NOME(chave)}`;
-  $('ranking').setAttribute('aria-label', lista.map(c => `${c[0]}: ${num(c[2])}`).join('; '));
-  return lista.map(([nome, uf, total, ead], i) => {
-    const y = i * passo, alt = Math.min(14, passo * 0.62), meio = y + passo / 2;
-    const lp = util * (total - ead) / max, le = util * ead / max;
-    const marcada = estado.lugar === 'BH' && nome === 'Belo Horizonte';
-    return `<g data-dica="${nome} (${uf})\nPresencial: ${num(total - ead)}\nEAD: ${num(ead)}">
-      <rect x="0" y="${y}" width="${w}" height="${passo}" fill="${marcada ? 'rgb(255 211 77 / .14)' : 'transparent'}"/>
-      <text x="4" y="${meio + 4}">${chave === 'BR' ? `${nome} (${uf})` : nome}</text>
-      <rect x="${nomes}" y="${meio - alt / 2}" width="${lp}" height="${alt}" fill="var(--presencial)"/>
-      <rect x="${nomes + lp + 1}" y="${meio - alt / 2}" width="${le}" height="${alt}" rx="2" fill="var(--ead)"/>
-      <text x="${nomes + lp + le + 7}" y="${meio + 4}">${num(total)}</text></g>`;
-  }).join('');
+function cidades() {
+  const chave = ufDe(estado.lugar), lista = DADOS.ranking[chave][estado.ano], max = lista[0][2];
+  $('tituloCidades').textContent = `Cidades com mais bolsas em ${estado.ano}, ${NOME(chave)}`;
+  $('legendaCidades').innerHTML = legenda(DIMENSOES.mod);
+  $('cidades').innerHTML = '<tr><th class="esq">Cidade</th><th>Bolsas</th><th class="esq">Presencial e EAD</th><th>% EAD</th></tr>' + lista.map(([nome, uf, total, ead]) =>
+    `<tr class="${estado.lugar === 'BH' && nome === 'Belo Horizonte' ? 'marcada' : ''}"><td class="esq">${nome} (${uf})</td><td>${num(total)}</td>
+      <td class="larga"><div class="barra"><div style="width:${100 * (total - ead) / max}%;background:var(--presencial)"></div><div style="width:${100 * ead / max}%;background:var(--ead)"></div></div></td><td>${dec(100 * ead / total)}%</td></tr>`).join('');
+}
+
+const COLUNAS = ['Ano', 'Bolsas', 'Variação no ano (%)', 'Presencial', 'EAD', '% EAD', 'Integral', 'Parcial', '% integral'];
+function linhasTabela() {
+  return ANOS.map((a, i) => {
+    const s = r(estado.lugar, a), antes = i ? r(estado.lugar, ANOS[i - 1]).total : null;
+    return [String(a), num(s.total), antes ? sinal(s.total - antes) + dec(Math.abs(100 * (s.total / antes - 1))) : '', num(s.Presencial), num(s.EAD), dec(s.ead), num(s.Integral), num(s.Parcial), dec(s.int)];
+  });
+}
+function tabela() {
+  $('tituloTabela').textContent = `Série completa, ${NOME(estado.lugar)}`;
+  $('tabela').innerHTML = `<tr>${COLUNAS.map((c, i) => `<th class="${i ? '' : 'esq'}">${c}</th>`).join('')}</tr>` +
+    linhasTabela().map(l => `<tr class="${l[0] === String(estado.ano) ? 'marcada' : ''}">${l.map((v, i) => `<td class="${i ? '' : 'esq'}">${v}</td>`).join('')}</tr>`).join('');
 }
 
 function desenhar() {
-  const { lugar, ano, metrica, dim } = estado;
-  $('titulo').textContent = `${NOME(lugar)} em ${ano}`;
-  for (const [atributo, valor] of [['lugar', lugar], ['ano', String(ano)], ['metrica', metrica], ['dim', dim]])
-    document.querySelectorAll(`button[data-${atributo}]`).forEach(b => b.setAttribute('aria-pressed', b.dataset[atributo] === valor));
-  $('estado').value = ['BR', 'MG', 'BH'].includes(lugar) ? '' : lugar;
-  $('legendaEvolucao').innerHTML = legenda(DIMENSOES[dim]);
-  $('tituloComposicao').textContent = `Composição em ${ano}`;
-  $('legendaComposicao').innerHTML = legenda([...DIMENSOES.mod, ...DIMENSOES.tipo]);
-  indicadores();
-  desenho('mapa', mapa);
-  desenho('evolucao', evolucao);
-  desenho('composicao', composicao);
-  desenho('tendencia', tendencia);
-  desenho('ranking', ranking);
+  const { tela, lugar, ano } = estado;
+  $('titulo').textContent = TELAS[tela];
+  $('subtitulo').textContent = `${NOME(lugar)}, ${ano}`;
+  document.querySelectorAll('[data-vista]').forEach(v => v.hidden = v.dataset.vista !== tela);
+  document.querySelectorAll('nav button').forEach(b => b.dataset.tela === tela ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
+  for (const chave of ['ano', 'dim', 'campo', 'metrica'])
+    document.querySelectorAll(`button[data-${chave}]`).forEach(b => b.setAttribute('aria-pressed', b.dataset[chave] === String(estado[chave])));
+  $('lugar').value = lugar;
+  if (tela === 'geral') {
+    indicadores();
+    $('legendaBarras').innerHTML = legenda(DIMENSOES[estado.dim]);
+    $('tituloRosca').textContent = `Composição em ${ano}`;
+    rosca(); maiores();
+    desenho('barras', barras);
+    desenho('linhas', linhas);
+  } else if (tela === 'estados') {
+    $('tituloCalor').textContent = { n: 'Bolsas', ead: '% EAD', int: '% integral' }[estado.metrica] + ' por estado e ano';
+    cidades();
+    desenho('mapa', mapa);
+    desenho('calor', calor);
+  } else {
+    tabela();
+  }
 }
 
 $('anos').innerHTML = ANOS.map(a => `<button data-ano="${a}">${a}</button>`).join('');
-$('estado').innerHTML = '<option value="">Outro estado…</option>' +
-  Object.entries(UFS).filter(([uf]) => uf !== 'MG').sort((a, b) => a[1][0].localeCompare(b[1][0])).map(([uf, [nome]]) => `<option value="${uf}">${nome}</option>`).join('');
+$('lugar').innerHTML = [['BR', 'Brasil'], ['MG', 'Minas Gerais'], ['BH', 'Belo Horizonte']].map(([v, n]) => `<option value="${v}">${n}</option>`).join('') +
+  '<optgroup label="Outros estados">' + Object.keys(UFS).filter(u => u !== 'MG').sort((a, b) => NOME(a).localeCompare(NOME(b))).map(u => `<option value="${u}">${NOME(u)}</option>`).join('') + '</optgroup>';
+$('lugar').addEventListener('change', ev => { estado.lugar = ev.target.value; desenhar(); });
 
 function escolher(alvo) {
-  const e = alvo.closest('[data-lugar], [data-ano], [data-metrica], [data-dim], [data-uf]');
+  const e = alvo.closest('[data-tela], [data-ano], [data-dim], [data-campo], [data-metrica], [data-uf]');
   if (!e) return;
   const d = e.dataset;
-  if (d.uf) estado.lugar = estado.lugar === d.uf ? 'BR' : d.uf;
-  if (d.lugar) estado.lugar = d.lugar;
+  if (d.tela) estado.tela = d.tela;
   if (d.ano) estado.ano = Number(d.ano);
-  if (d.metrica) estado.metrica = d.metrica;
   if (d.dim) estado.dim = d.dim;
+  if (d.campo) estado.campo = d.campo;
+  if (d.metrica) estado.metrica = d.metrica;
+  if (d.uf) estado.lugar = estado.lugar === d.uf ? 'BR' : d.uf;
   $('dica').hidden = true;
   desenhar();
-  if (d.uf) document.querySelector(`[data-uf="${d.uf}"]`)?.focus({ preventScroll: true });
+  if (d.uf) document.querySelector(`[data-vista="${estado.tela}"] [data-uf="${d.uf}"]`)?.focus({ preventScroll: true });
 }
 document.addEventListener('click', ev => escolher(ev.target));
 document.addEventListener('keydown', ev => {
-  if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.dataset?.uf) { ev.preventDefault(); escolher(ev.target); }
+  if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.matches('g[data-uf]')) { ev.preventDefault(); escolher(ev.target); }
 });
-$('estado').addEventListener('change', ev => { if (ev.target.value) { estado.lugar = ev.target.value; desenhar(); } });
 
 document.addEventListener('pointermove', ev => {
   const e = ev.target.closest('[data-dica]'), dica = $('dica');
@@ -359,15 +483,24 @@ document.addEventListener('pointermove', ev => {
   dica.style.top = Math.min(ev.clientY + 12, innerHeight - dica.offsetHeight - 8) + 'px';
 });
 
-$('verTabela').addEventListener('click', () => {
-  $('tituloTabela').textContent = NOME(estado.lugar);
-  $('tabela').innerHTML = '<tr><th>Ano</th><th>Bolsas</th><th>Presencial</th><th>EAD</th><th>Integral</th><th>Parcial</th></tr>' +
-    ANOS.map(a => { const s = r(estado.lugar, a); return `<tr><th>${a}</th>${['total', 'Presencial', 'EAD', 'Integral', 'Parcial'].map(c => `<td>${num(s[c])}</td>`).join('')}</tr>`; }).join('');
-  $('janela').showModal();
+$('tema').addEventListener('click', () => {
+  const escuro = document.documentElement.dataset.tema !== 'escuro';
+  document.documentElement.dataset.tema = escuro ? 'escuro' : '';
+  $('tema').setAttribute('aria-pressed', escuro);
+});
+
+$('exportar').addEventListener('click', () => {
+  // ponto e vírgula e BOM para o Excel em português abrir com as colunas certas
+  const csv = '\ufeff' + [COLUNAS, ...linhasTabela().map(l => l.map(v => v.replaceAll('.', '').replace('−', '-')))].map(l => l.join(';')).join('\r\n');
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }));
+  a.download = `prouni-${estado.lugar}.csv`;
+  a.click();
+  URL.revokeObjectURL(a.href);
 });
 
 let pendente;
-addEventListener('resize', () => { cancelAnimationFrame(pendente); pendente = requestAnimationFrame(desenhar); });
+new ResizeObserver(() => { cancelAnimationFrame(pendente); pendente = requestAnimationFrame(desenhar); }).observe(document.querySelector('main'));
 desenhar();
 </script>
 </html>

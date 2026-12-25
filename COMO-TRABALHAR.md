@@ -76,6 +76,7 @@ Preencha com o que realmente foi feito.
 | 25/12/2026 | Comparação dos totais com outra fonte: não encontrada nas buscas feitas; segue pendente. | Não afirmar uma validação que não houve. |
 | 25/12/2026 | Relatório redesenhado como painel (`src/modelo.html`): filtros por lugar e ano no lugar de modalidade e tipo, que agora aparecem juntos nos gráficos e no cruzamento. Preparado o roteiro Power BI em `powerbi/`, ainda sem `.pbix`. | O visual anterior era genérico. |
 | 25/12/2026 | Painel refeito como dashboard de tela única, com mapa de estados e ranking de cidades; `src/tratar.py` passou a gerar `municipios.csv`. | A versão anterior parecia um artigo, não um dashboard. O mapa amplia a exploração para todos os estados; a pergunta do projeto continua sendo Brasil, MG e BH. |
+| 25/12/2026 | Dashboard refeito a partir de referências escolhidas pelo autor: tema claro e escuro, menu com três telas, cartões com variação, mapa de calor e exportação em CSV. | A versão escura estava apertada e repetia o mesmo percentual em vários gráficos. |
 
 ### Resultado ou demonstração
 

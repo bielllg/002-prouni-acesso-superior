@@ -26,9 +26,15 @@ A série completa está em [`dados/tratado/indicadores.csv`](dados/tratado/indic
 
 ## Relatório com filtros
 
-Abra [`relatorio.html`](relatorio.html) no navegador, depois de baixar o repositório. É um dashboard de tela única, sem precisar de internet: filtros por lugar e ano, indicadores com tendência, mapa em blocos dos estados, evolução e composição por modalidade e tipo, comparação com o Brasil e ranking de cidades. Além de Brasil, MG e BH, ele permite explorar os demais estados.
+Abra [`relatorio.html`](relatorio.html) no navegador, depois de baixar o repositório. É um dashboard que funciona sem internet, com três telas no menu lateral:
 
-![Dashboard com Belo Horizonte em 2020](imagens/dashboard.jpg)
+- **Visão geral:** indicadores com tendência, bolsas por ano, composição, comparação entre Brasil, MG e BH e maiores estados.
+- **Estados e cidades:** mapa em blocos, mapa de calor por estado e ano e ranking de cidades.
+- **Dados:** série completa do lugar escolhido, com exportação em CSV.
+
+Há filtros por lugar e ano e tema claro ou escuro.
+
+![Visão geral do dashboard, Brasil em 2020](imagens/dashboard.png)
 
 ## Versão Power BI (pendente)
 
