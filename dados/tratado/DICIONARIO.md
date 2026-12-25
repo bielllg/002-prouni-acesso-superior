@@ -12,6 +12,10 @@ Cada linha é uma combinação de ano, UF, município, modalidade e tipo, com a 
 | `tipo_bolsa` | `Integral` ou `Parcial` |
 | `bolsas` | quantidade de linhas do arquivo original nessa combinação |
 
+## `municipios.csv`
+
+Nome de exibição de cada município (`uf`, `municipio`, `nome`). Usa a grafia com acento quando algum ano a traz (principalmente 2016); os demais podem ficar sem acento. Variações de grafia do mesmo município não foram unificadas além de acento e maiúsculas.
+
 ## Regras de tratamento
 
 - `EDUCAÇÃO A DISTÂNCIA` e `EAD` viram `EAD`.

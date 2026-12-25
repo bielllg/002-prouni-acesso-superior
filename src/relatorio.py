@@ -1,4 +1,4 @@
-"""Gera relatorio.html (arquivo único, sem internet) a partir de dados/tratado/bolsas.csv.
+"""Gera relatorio.html (arquivo único, sem internet) a partir de dados/tratado/.
 
 Uso (na pasta do projeto): python src/relatorio.py
 """
@@ -6,23 +6,56 @@ import collections
 import csv
 import json
 
-from analise import ENTRADA, LUGARES, RAIZ
+from analise import ENTRADA, RAIZ
 
-SAIDA = RAIZ / "relatorio.html"
+NOMES = RAIZ / "dados" / "tratado" / "municipios.csv"
 MODELO = RAIZ / "src" / "modelo.html"
+SAIDA = RAIZ / "relatorio.html"
+ORDEM = [("Presencial", "Integral"), ("Presencial", "Parcial"), ("EAD", "Integral"), ("EAD", "Parcial")]
+CIDADES_NO_RANKING = 8
+
+
+def agregar(linhas, nomes):
+    """Devolve contagens por lugar e ano, ranking de cidades e número de cidades."""
+    totais = collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0, 0, 0]))
+    cidades = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.defaultdict(lambda: [0, 0])))
+    for r in linhas:
+        uf, municipio, ano, n = r["uf"], r["municipio"], r["ano"], int(r["bolsas"])
+        i = ORDEM.index((r["modalidade"], r["tipo_bolsa"]))
+        lugares = ["BR", uf]
+        if uf == "MG" and municipio == "BELO HORIZONTE":
+            lugares.append("BH")
+        for lugar in lugares:
+            totais[lugar][ano][i] += n
+        for lugar in ("BR", uf):
+            soma = cidades[lugar][ano][(uf, municipio)]
+            soma[0] += n
+            soma[1] += n if r["modalidade"] == "EAD" else 0
+    ranking, quantidade = {}, {}
+    for lugar, anos in cidades.items():
+        ranking[lugar], quantidade[lugar] = {}, {}
+        for ano, soma in anos.items():
+            quantidade[lugar][ano] = len(soma)
+            maiores = sorted(soma.items(), key=lambda item: -item[1][0])[:CIDADES_NO_RANKING]
+            ranking[lugar][ano] = [[nomes[chave], chave[0], total, ead] for chave, (total, ead) in maiores]
+    return {"totais": totais, "ranking": ranking, "cidades": quantidade}
 
 
 def main():
     with ENTRADA.open(encoding="utf-8", newline="") as f:
         linhas = list(csv.DictReader(f))
-    dados = {}
-    for lugar, filtro in LUGARES.items():
-        anos = collections.defaultdict(collections.Counter)
-        for r in filter(filtro, linhas):
-            anos[r["ano"]][f'{r["modalidade"]}|{r["tipo_bolsa"]}'] += int(r["bolsas"])
-        dados[lugar] = anos
-    assert sum(sum(c.values()) for c in dados["Brasil"].values()) == sum(int(r["bolsas"]) for r in linhas)
-    SAIDA.write_text(MODELO.read_text(encoding="utf-8").replace("__DADOS__", json.dumps(dados, ensure_ascii=False)), encoding="utf-8")
+    with NOMES.open(encoding="utf-8", newline="") as f:
+        nomes = {(r["uf"], r["municipio"]): r["nome"] for r in csv.DictReader(f)}
+    dados = agregar(linhas, nomes)
+    ufs = [u for u in dados["totais"] if u not in ("BR", "BH")]
+    assert len(ufs) == 27, ufs
+    for ano, brasil in dados["totais"]["BR"].items():
+        assert sum(brasil) == sum(sum(dados["totais"][u][ano]) for u in ufs), ano
+    assert sum(map(sum, dados["totais"]["BR"].values())) == sum(int(r["bolsas"]) for r in linhas)
+    SAIDA.write_text(
+        MODELO.read_text(encoding="utf-8").replace("__DADOS__", json.dumps(dados, ensure_ascii=False, separators=(",", ":"))),
+        encoding="utf-8",
+    )
     print(SAIDA.name, SAIDA.stat().st_size, "bytes")
 
 

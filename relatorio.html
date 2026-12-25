@@ -2,208 +2,372 @@
 <html lang="pt-BR">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Painel ProUni 2016–2020</title>
+<title>Dashboard ProUni 2016–2020</title>
 <style>
   :root {
-    --tinta: #10243a; --fraca: #55677c; --linha: #d9e0e8; --fundo: #eef1f5; --papel: #fff;
-    --presencial: #2a78d6; --ead: #eb6834; --integral: #4a3aa7; --parcial: #1baf7a;
-    --titulo: "Bahnschrift", "DIN Alternate", "Roboto Condensed", system-ui, sans-serif;
+    --fundo: #0b1324; --painel: #131e35; --borda: #223152; --tinta: #eef3fb; --fraca: #95a6c4;
+    --presencial: #3987e5; --ead: #d95926; --integral: #9085e9; --parcial: #199e70;
+    --num: "Bahnschrift", "DIN Alternate", "Roboto Condensed", system-ui, sans-serif;
   }
-  * { box-sizing: border-box; }
-  body { margin: 0; font: 15px/1.45 "Segoe UI", system-ui, sans-serif; color: var(--tinta); background: var(--fundo); }
-  header { background: var(--tinta); color: #fff; }
-  .largura { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
-  header .largura { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-block: 14px; }
-  h1 { margin: 0; font: 600 21px var(--titulo); }
-  .filtros { display: flex; flex-wrap: wrap; gap: 12px; }
-  fieldset { display: flex; border: 1px solid #3d5470; border-radius: 6px; margin: 0; padding: 2px; }
-  legend { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-  fieldset label { cursor: pointer; }
-  fieldset input { position: absolute; opacity: 0; }
-  fieldset span { display: block; padding: 5px 12px; border-radius: 4px; color: #c5d2e2; }
-  fieldset input:checked + span { background: #fff; color: var(--tinta); font-weight: 600; }
-  fieldset input:focus-visible + span { outline: 3px solid #7fb0f0; }
-  .abertura { background: var(--papel); border-bottom: 1px solid var(--linha); }
-  .frase { margin: 0; padding: 28px 0 22px; max-width: 30ch; font: 600 clamp(26px, 3.6vw, 40px)/1.15 var(--titulo); }
-  .indicadores { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--linha); }
-  .indicadores div { padding: 14px 20px 18px; border-left: 1px solid var(--linha); }
-  .indicadores div:first-child { border-left: 0; padding-left: 0; }
-  .indicadores p { margin: 0; color: var(--fraca); }
-  .indicadores strong { display: block; font: 600 clamp(28px, 4vw, 44px)/1.15 var(--titulo); }
-  main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; padding-block: 18px 28px; }
-  section { background: var(--papel); border: 1px solid var(--linha); border-radius: 6px; padding: 16px 18px; }
-  h2 { margin: 0 0 4px; font: 600 18px var(--titulo); }
-  .legenda { display: flex; gap: 16px; margin: 0 0 6px; color: var(--fraca); font-size: 13px; }
-  .legenda i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border-radius: 2px; }
-  svg { display: block; width: 100%; height: auto; font-size: 13px; fill: var(--tinta); }
-  svg [data-ano] { cursor: pointer; }
-  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
-  th, td { padding: 8px; border-bottom: 1px solid var(--linha); text-align: right; }
-  th { color: var(--fraca); font-weight: 600; font-size: 13px; }
-  tr > :first-child { text-align: left; }
-  #cruzamento td:not(:first-child) { font: 600 20px var(--titulo); }
-  #cruzamento small { display: block; font: 13px "Segoe UI", system-ui, sans-serif; color: var(--fraca); }
-  #cruzamento td.cor { background: color-mix(in srgb, var(--presencial) var(--peso), white); }
-  details, footer { grid-column: 1 / -1; }
-  details { background: var(--papel); border: 1px solid var(--linha); border-radius: 6px; padding: 12px 18px; overflow-x: auto; }
-  summary { cursor: pointer; font-weight: 600; }
-  footer { color: var(--fraca); font-size: 13px; }
-  a { color: #1b62b5; }
-  @media (max-width: 760px) {
-    main { grid-template-columns: minmax(0, 1fr); }
-    .indicadores { grid-template-columns: 1fr; }
-    .indicadores div { border-left: 0; border-top: 1px solid var(--linha); padding-inline: 0; }
-    .indicadores div:first-child { border-top: 0; }
-    fieldset span { padding: 5px 9px; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font: 13px/1.4 "Segoe UI", system-ui, sans-serif; color: var(--tinta); background: var(--fundo); }
+  .app { display: grid; grid-template-columns: 212px minmax(0, 1fr); height: 100vh; }
+
+  aside { display: flex; flex-direction: column; gap: 18px; padding: 18px 14px; background: #0f1a30; border-right: 1px solid var(--borda); overflow-y: auto; }
+  .marca { font: 700 24px/1 var(--num); }
+  .marca small { display: block; margin-top: 4px; font: 12px "Segoe UI", system-ui, sans-serif; color: var(--fraca); }
+  h3 { font-size: 12px; font-weight: 600; color: var(--fraca); margin-bottom: 6px; }
+  .opcoes { display: grid; gap: 4px; }
+  .anos { grid-template-columns: repeat(3, 1fr); }
+  button, select { font: inherit; color: var(--tinta); background: var(--painel); border: 1px solid var(--borda); border-radius: 6px; padding: 6px 10px; cursor: pointer; }
+  select { width: 100%; }
+  .opcoes button { text-align: left; }
+  .anos button { text-align: center; padding-inline: 0; }
+  button[aria-pressed="true"] { background: #2f6fd0; border-color: #2f6fd0; font-weight: 600; }
+  button:focus-visible, select:focus-visible, [tabindex]:focus-visible { outline: 2px solid #9cc4ff; outline-offset: 2px; }
+  .fonte { margin-top: auto; font-size: 11px; color: var(--fraca); }
+  .fonte a { color: #8dbaf5; }
+
+  main { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); grid-template-rows: auto auto minmax(0, 1.3fr) minmax(0, 1fr); gap: 10px; padding: 12px; min-height: 0; }
+  .topo { grid-column: 1 / -1; display: flex; align-items: baseline; gap: 12px; }
+  h1 { font: 600 22px/1.2 var(--num); }
+  .topo p { color: var(--fraca); }
+  article, section { background: var(--painel); border: 1px solid var(--borda); border-radius: 8px; padding: 10px 12px; min-width: 0; min-height: 0; }
+  article { grid-column: span 3; display: grid; grid-template-columns: 1fr 76px; align-items: center; column-gap: 8px; }
+  article h2 { grid-column: 1 / -1; font-size: 12px; font-weight: 600; color: var(--fraca); }
+  article strong { font: 600 30px/1.15 var(--num); }
+  article p { grid-column: 1 / -1; color: var(--fraca); font-size: 12px; }
+  article svg { width: 76px; height: 32px; }
+  section { display: flex; flex-direction: column; }
+  .cab { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+  h2 { font-size: 13px; font-weight: 600; }
+  .cab button { padding: 2px 9px; font-size: 12px; }
+  .legenda { display: flex; flex-wrap: wrap; gap: 12px; color: var(--fraca); font-size: 12px; }
+  .legenda i { display: inline-block; width: 9px; height: 9px; margin-right: 5px; border-radius: 2px; }
+  .grafico { flex: 1; min-height: 0; position: relative; }
+  .grafico svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  svg text { fill: var(--tinta); font-size: 11px; }
+  svg .fraco { fill: var(--fraca); }
+  svg [data-ano], svg [data-uf] { cursor: pointer; }
+  .mapa { grid-column: span 5; }
+  .evolucao { grid-column: span 7; }
+  .composicao { grid-column: span 3; }
+  .tendencia { grid-column: span 4; }
+  .cidades { grid-column: span 5; }
+
+  #dica { position: fixed; z-index: 9; pointer-events: none; padding: 6px 9px; border-radius: 6px; background: #f4f7fd; color: #0b1324; font-size: 12px; white-space: pre; }
+  dialog { margin: auto; padding: 18px; border: 1px solid var(--borda); border-radius: 8px; background: var(--painel); color: var(--tinta); max-width: 94vw; overflow: auto; }
+  dialog::backdrop { background: rgb(5 9 18 / .7); }
+  table { border-collapse: collapse; margin: 10px 0; font-variant-numeric: tabular-nums; }
+  th, td { padding: 6px 12px; border-bottom: 1px solid var(--borda); text-align: right; }
+
+  @media (max-width: 1040px), (max-height: 600px) {
+    .app { display: block; height: auto; }
+    aside { border-right: 0; }
+    main { grid-template-rows: none; }
+    article { grid-column: span 6; }
+    .app section { grid-column: 1 / -1; height: 340px; }
   }
+  @media (max-width: 520px) { article { grid-column: 1 / -1; } }
 </style>
 
-<header>
-  <div class="largura">
-    <h1>Painel ProUni, bolsas concedidas de 2016 a 2020</h1>
-    <form class="filtros">
-      <fieldset><legend>Lugar</legend>
-        <label><input type="radio" name="lugar" value="Brasil" checked><span>Brasil</span></label>
-        <label><input type="radio" name="lugar" value="Minas Gerais"><span>Minas Gerais</span></label>
-        <label><input type="radio" name="lugar" value="Belo Horizonte"><span>Belo Horizonte</span></label>
-      </fieldset>
-      <fieldset><legend>Ano</legend>
-        <label><input type="radio" name="ano" value="2016"><span>2016</span></label>
-        <label><input type="radio" name="ano" value="2017"><span>2017</span></label>
-        <label><input type="radio" name="ano" value="2018"><span>2018</span></label>
-        <label><input type="radio" name="ano" value="2019"><span>2019</span></label>
-        <label><input type="radio" name="ano" value="2020" checked><span>2020</span></label>
-      </fieldset>
-    </form>
-  </div>
-</header>
+<div class="app">
+  <aside>
+    <div class="marca">ProUni<small>Bolsas concedidas, 2016 a 2020</small></div>
+    <div>
+      <h3>Lugar</h3>
+      <div class="opcoes">
+        <button data-lugar="BR">Brasil</button>
+        <button data-lugar="MG">Minas Gerais</button>
+        <button data-lugar="BH">Belo Horizonte</button>
+        <select id="estado" aria-label="Outro estado"></select>
+      </div>
+    </div>
+    <div>
+      <h3>Ano</h3>
+      <div class="opcoes anos" id="anos"></div>
+    </div>
+    <div class="opcoes">
+      <button id="verTabela">Ver números em tabela</button>
+    </div>
+    <p class="fonte">
+      Fonte: <a href="https://dados.gov.br/dados/conjuntos-dados/mec-prouni">MEC, dados abertos do ProUni</a> (ODbL).
+      O lugar é a residência do beneficiário, não a sede da instituição. São bolsas concedidas, não ofertadas.
+      Totais ainda não comparados com outra fonte.
+    </p>
+  </aside>
 
-<div class="abertura">
-  <div class="largura">
-    <p class="frase" id="frase" aria-live="polite"></p>
-    <div class="indicadores" id="indicadores"></div>
-  </div>
+  <main>
+    <div class="topo"><h1 id="titulo" aria-live="polite"></h1><p>Modalidade e tipo das bolsas concedidas</p></div>
+    <article id="k0"></article><article id="k1"></article><article id="k2"></article><article id="k3"></article>
+
+    <section class="mapa">
+      <div class="cab"><h2>Estados</h2>
+        <div role="group" aria-label="Indicador do mapa">
+          <button data-metrica="n">Bolsas</button> <button data-metrica="ead">% EAD</button> <button data-metrica="int">% integral</button>
+        </div>
+      </div>
+      <div class="grafico"><svg id="mapa" role="group" aria-label="Mapa em blocos dos estados"></svg></div>
+    </section>
+
+    <section class="evolucao">
+      <div class="cab"><h2>Bolsas por ano</h2>
+        <div class="legenda" id="legendaEvolucao"></div>
+        <div role="group" aria-label="Dividir por">
+          <button data-dim="mod">Modalidade</button> <button data-dim="tipo">Tipo</button>
+        </div>
+      </div>
+      <div class="grafico"><svg id="evolucao" role="img"></svg></div>
+    </section>
+
+    <section class="composicao">
+      <div class="cab"><h2 id="tituloComposicao"></h2></div>
+      <div class="legenda" id="legendaComposicao"></div>
+      <div class="grafico"><svg id="composicao" role="img"></svg></div>
+    </section>
+
+    <section class="tendencia">
+      <div class="cab"><h2>Comparação com o Brasil</h2><div class="legenda" id="legendaTendencia"></div></div>
+      <div class="grafico"><svg id="tendencia" role="img"></svg></div>
+    </section>
+
+    <section class="cidades">
+      <div class="cab"><h2 id="tituloCidades"></h2>
+        <div class="legenda"><span><i style="background:var(--presencial)"></i>Presencial</span><span><i style="background:var(--ead)"></i>EAD</span></div>
+      </div>
+      <div class="grafico"><svg id="ranking" role="img"></svg></div>
+    </section>
+  </main>
 </div>
 
-<main class="largura">
-  <section>
-    <h2>Presencial e EAD</h2>
-    <p class="legenda"><span><i style="background:var(--presencial)"></i>Presencial</span><span><i style="background:var(--ead)"></i>EAD</span></p>
-    <svg id="modalidade" viewBox="0 0 520 260" role="img"></svg>
-  </section>
-  <section>
-    <h2>Integral e parcial</h2>
-    <p class="legenda"><span><i style="background:var(--integral)"></i>Integral</span><span><i style="background:var(--parcial)"></i>Parcial</span></p>
-    <svg id="tipo" viewBox="0 0 520 260" role="img"></svg>
-  </section>
-  <section>
-    <h2>EAD nos três lugares</h2>
-    <p class="legenda">Participação do EAD. A linha escura é o lugar escolhido.</p>
-    <svg id="comparacao" viewBox="0 0 520 260" role="img"></svg>
-  </section>
-  <section>
-    <h2 id="tituloCruzamento"></h2>
-    <p class="legenda">Quantidade de bolsas e parte do total do ano.</p>
-    <table id="cruzamento"></table>
-  </section>
-  <details><summary>Ver todos os números em tabela</summary><table id="tabela"></table></details>
-  <footer>
-    Fonte: MEC, <a href="https://dados.gov.br/dados/conjuntos-dados/mec-prouni">Bolsas concedidas e perfil dos beneficiários do ProUni</a>, licença ODbL.
-    Minas Gerais e Belo Horizonte indicam onde o beneficiário mora, não onde fica a instituição. São bolsas concedidas, não ofertadas nem candidatos.
-    O painel é descritivo e não explica as causas das mudanças. Totais ainda não comparados com outra fonte.
-  </footer>
-</main>
+<div id="dica" hidden></div>
+<dialog id="janela"><h2 id="tituloTabela"></h2><table id="tabela"></table><form method="dialog"><button>Fechar</button></form></dialog>
 
 <script>
-const DADOS = {"Brasil": {"2016": {"EAD|Integral": 39472, "Presencial|Integral": 117934, "Presencial|Parcial": 73463, "EAD|Parcial": 8393}, "2017": {"EAD|Integral": 44135, "Presencial|Integral": 110906, "Presencial|Parcial": 73491, "EAD|Parcial": 8104}, "2018": {"EAD|Integral": 44613, "EAD|Parcial": 12717, "Presencial|Integral": 116958, "Presencial|Parcial": 66744}, "2019": {"EAD|Integral": 60978, "Presencial|Integral": 106829, "Presencial|Parcial": 51476, "EAD|Parcial": 6272}, "2020": {"EAD|Integral": 50474, "Presencial|Integral": 80270, "Presencial|Parcial": 32735, "EAD|Parcial": 3351}}, "Minas Gerais": {"2016": {"Presencial|Integral": 11036, "EAD|Integral": 3608, "Presencial|Parcial": 9771, "EAD|Parcial": 783}, "2017": {"EAD|Integral": 4356, "Presencial|Integral": 10636, "Presencial|Parcial": 10214, "EAD|Parcial": 760}, "2018": {"EAD|Parcial": 1288, "Presencial|Integral": 11680, "Presencial|Parcial": 10248, "EAD|Integral": 5543}, "2019": {"Presencial|Integral": 10983, "Presencial|Parcial": 8159, "EAD|Integral": 6508, "EAD|Parcial": 722}, "2020": {"EAD|Integral": 5024, "Presencial|Integral": 8796, "Presencial|Parcial": 4802, "EAD|Parcial": 316}}, "Belo Horizonte": {"2016": {"EAD|Integral": 506, "EAD|Parcial": 96, "Presencial|Integral": 2211, "Presencial|Parcial": 2925}, "2017": {"EAD|Integral": 428, "EAD|Parcial": 73, "Presencial|Integral": 2181, "Presencial|Parcial": 2964}, "2018": {"EAD|Integral": 589, "EAD|Parcial": 156, "Presencial|Integral": 2094, "Presencial|Parcial": 2763}, "2019": {"EAD|Integral": 659, "EAD|Parcial": 60, "Presencial|Integral": 2144, "Presencial|Parcial": 1945}, "2020": {"EAD|Integral": 579, "EAD|Parcial": 47, "Presencial|Integral": 1532, "Presencial|Parcial": 906}}};
+const DADOS = {"totais":{"BR":{"2016":[117934,73463,39472,8393],"2017":[110906,73491,44135,8104],"2018":[116958,66744,44613,12717],"2019":[106829,51476,60978,6272],"2020":[80270,32735,50474,3351]},"AC":{"2016":[464,655,326,44],"2017":[198,377,501,70],"2018":[219,460,242,153],"2019":[172,513,481,126],"2020":[431,429,474,45]},"AL":{"2016":[715,52,453,45],"2017":[680,107,578,70],"2018":[858,186,529,190],"2019":[596,162,665,41],"2020":[415,149,791,32]},"AM":{"2016":[2939,1408,376,23],"2017":[1567,1126,928,18],"2018":[1823,1104,824,102],"2019":[2286,770,1149,24],"2020":[2239,465,812,15]},"AP":{"2016":[412,49,371,70],"2017":[469,71,353,97],"2018":[549,61,332,144],"2019":[690,76,390,35],"2020":[285,13,495,18]},"BA":{"2016":[4524,5101,2391,495],"2017":[6222,5071,2641,385],"2018":[6176,4476,3033,813],"2019":[7037,2965,3875,295],"2020":[5182,1769,3103,199]},"CE":{"2016":[4265,2879,864,50],"2017":[3148,3467,771,41],"2018":[2675,4164,678,146],"2019":[2520,2455,2250,76],"2020":[2665,1678,2570,52]},"DF":{"2016":[1933,5026,801,276],"2017":[1790,3813,1055,250],"2018":[1903,3180,1246,327],"2019":[2110,2095,1465,140],"2020":[1662,941,988,106]},"ES":{"2016":[1833,1674,902,121],"2017":[1463,1889,804,111],"2018":[1699,2022,879,193],"2019":[1660,1888,1656,140],"2020":[1223,1295,1178,143]},"GO":{"2016":[3453,3969,1156,188],"2017":[3103,3375,1374,161],"2018":[3463,3763,1542,300],"2019":[3141,2318,2316,111],"2020":[2854,1740,1448,53]},"MA":{"2016":[2189,5576,543,156],"2017":[2436,5544,394,109],"2018":[2641,5256,457,328],"2019":[2221,5055,938,292],"2020":[1755,3228,995,94]},"MG":{"2016":[11036,9771,3608,783],"2017":[10636,10214,4356,760],"2018":[11680,10248,5543,1288],"2019":[10983,8159,6508,722],"2020":[8796,4802,5024,316]},"BH":{"2016":[2211,2925,506,96],"2017":[2181,2964,428,73],"2018":[2094,2763,589,156],"2019":[2144,1945,659,60],"2020":[1532,906,579,47]},"MS":{"2016":[1107,381,803,220],"2017":[1255,280,962,157],"2018":[1289,439,993,239],"2019":[999,755,856,174],"2020":[727,227,605,52]},"MT":{"2016":[1338,347,900,159],"2017":[1294,273,978,174],"2018":[1984,239,897,260],"2019":[1346,307,999,99],"2020":[815,233,768,36]},"PA":{"2016":[1728,1093,2118,500],"2017":[1691,1510,2265,568],"2018":[2074,1638,2596,950],"2019":[1833,1433,4319,294],"2020":[1355,850,3626,113]},"PB":{"2016":[1819,591,478,54],"2017":[1626,556,394,61],"2018":[2044,833,585,129],"2019":[1403,520,796,38],"2020":[1343,609,791,20]},"PE":{"2016":[2997,4732,749,138],"2017":[2580,4142,1195,122],"2018":[4170,4252,1360,283],"2019":[3346,3040,1561,85],"2020":[3162,1525,1963,60]},"PI":{"2016":[1059,724,253,38],"2017":[904,1059,345,37],"2018":[1097,1297,423,58],"2019":[1048,1339,250,55],"2020":[802,615,538,50]},"PR":{"2016":[5637,5684,3302,1339],"2017":[5552,6409,3552,1422],"2018":[5872,4980,3179,2046],"2019":[6155,4372,3612,1056],"2020":[3785,2350,3122,662]},"RJ":{"2016":[8640,669,2649,260],"2017":[7022,751,2722,218],"2018":[6293,563,2381,504],"2019":[8036,415,4220,274],"2020":[4517,906,2924,141]},"RN":{"2016":[1714,671,769,37],"2017":[1348,588,612,22],"2018":[1125,322,479,54],"2019":[1122,275,843,41],"2020":[798,202,774,36]},"RO":{"2016":[1389,860,700,146],"2017":[1086,1155,875,143],"2018":[900,1089,957,190],"2019":[665,1043,777,93],"2020":[1196,837,675,46]},"RR":{"2016":[160,81,226,20],"2017":[136,62,97,25],"2018":[103,75,140,26],"2019":[92,41,175,18],"2020":[132,59,228,2]},"RS":{"2016":[10511,1742,2818,954],"2017":[9407,2411,3307,953],"2018":[13910,2055,3711,1374],"2019":[4794,2141,4703,888],"2020":[3782,1962,5266,472]},"SC":{"2016":[6418,1528,3021,473],"2017":[6620,3014,2120,483],"2018":[2646,1395,1803,487],"2019":[2179,1245,2869,374],"2020":[1916,705,2180,174]},"SE":{"2016":[1362,339,329,17],"2017":[1127,421,387,23],"2018":[1248,400,343,55],"2019":[689,281,357,13],"2020":[490,263,512,22]},"SP":{"2016":[37499,17667,8071,1745],"2017":[36901,15586,10084,1588],"2018":[37858,11900,8956,1999],"2019":[38967,7327,12415,732],"2020":[27410,4435,8156,378]},"TO":{"2016":[793,194,495,42],"2017":[645,220,485,36],"2018":[659,347,505,79],"2019":[739,486,533,36],"2020":[533,448,468,14]}},"ranking":{"BR":{"2016":[["São Paulo","SP",18892,1943],["Brasília","DF",8036,1077],["Belo Horizonte","MG",5738,602],["Rio de Janeiro","RJ",5687,1033],["São Luís","MA",4606,282],["Salvador","BA",4553,634],["Manaus","AM",4351,306],["Curitiba","PR",4298,871]],"2017":[["São Paulo","SP",19105,2233],["Brasília","DF",6908,1305],["Belo Horizonte","MG",5646,501],["Curitiba","PR",4971,896],["Salvador","BA",4793,506],["Rio de Janeiro","RJ",4656,884],["São Luís","MA",4191,169],["Fortaleza","CE",3495,273]],"2018":[["São Paulo","SP",17376,2257],["Brasília","DF",6656,1573],["Belo Horizonte","MG",5602,745],["Curitiba","PR",4159,964],["Salvador","BA",4119,606],["São Luís","MA",3829,274],["Rio de Janeiro","RJ",3718,718],["Manaus","AM",3313,614]],"2019":[["São Paulo","SP",16688,2574],["Brasília","DF",5810,1605],["Rio de Janeiro","RJ",5668,1533],["Belo Horizonte","MG",4808,719],["Curitiba","PR",4261,935],["Salvador","BA",4115,934],["Manaus","AM",3584,797],["São Luís","MA",3318,423]],"2020":[["São Paulo","SP",11469,1797],["Brasília","DF",3697,1094],["Rio de Janeiro","RJ",3437,1117],["Belo Horizonte","MG",3064,626],["Manaus","AM",2955,504],["Curitiba","PR",2528,863],["Fortaleza","CE",2479,909],["Salvador","BA",2468,731]]},"AC":{"2016":[["Rio Branco","AC",1150,200],["Cruzeiro do Sul","AC",83,54],["Senador Guiomard","AC",51,7],["Sena Madureira","AC",34,11],["Plácido de Castro","AC",28,11],["Acrelândia","AC",24,17],["Feijó","AC",21,12],["Tarauacá","AC",16,10]],"2017":[["Rio Branco","AC",829,340],["Cruzeiro do Sul","AC",91,74],["Plácido de Castro","AC",29,20],["Feijó","AC",25,14],["Sena Madureira","AC",23,15],["Mâncio Lima","AC",21,21],["Senador Guiomard","AC",21,12],["Bujari","AC",17,13]],"2018":[["Rio Branco","AC",737,170],["Cruzeiro do Sul","AC",98,82],["Sena Madureira","AC",37,24],["Acrelândia","AC",26,16],["Senador Guiomard","AC",26,7],["Plácido de Castro","AC",25,15],["Mâncio Lima","AC",23,21],["Brasiléia","AC",17,13]],"2019":[["Rio Branco","AC",931,344],["Cruzeiro do Sul","AC",106,90],["Sena Madureira","AC",44,36],["Acrelândia","AC",40,37],["Plácido de Castro","AC",37,27],["Senador Guiomard","AC",33,12],["Mâncio Lima","AC",16,13],["Tarauacá","AC",14,6]],"2020":[["Rio Branco","AC",1041,308],["Cruzeiro do Sul","AC",103,85],["Sena Madureira","AC",38,26],["Senador Guiomard","AC",30,9],["Acrelândia","AC",23,15],["Feijó","AC",19,8],["Mâncio Lima","AC",17,11],["Porto Acre","AC",15,10]]},"AL":{"2016":[["Maceió","AL",677,210],["Arapiraca","AL",85,69],["Rio Largo","AL",44,11],["São Miguel dos Campos","AL",35,12],["Teotônio Vilela","AL",25,12],["Marechal Deodoro","AL",22,10],["Coruripe","AL",20,6],["Palmeira dos Índios","AL",20,12]],"2017":[["Maceió","AL",578,167],["Arapiraca","AL",200,138],["Rio Largo","AL",45,17],["São Miguel dos Campos","AL",40,12],["Teotônio Vilela","AL",39,24],["Junqueiro","AL",35,24],["Palmeira dos Índios","AL",27,19],["Coruripe","AL",24,9]],"2018":[["Maceió","AL",728,208],["Arapiraca","AL",204,96],["Teotônio Vilela","AL",69,47],["Junqueiro","AL",56,28],["Palmeira dos Índios","AL",42,28],["Rio Largo","AL",36,17],["Penedo","AL",28,13],["Delmiro Gouveia","AL",27,19]],"2019":[["Maceió","AL",513,212],["Arapiraca","AL",181,69],["Teotônio Vilela","AL",53,29],["Rio Largo","AL",41,23],["Junqueiro","AL",36,21],["Delmiro Gouveia","AL",35,19],["Palmeira dos Índios","AL",33,24],["São Miguel dos Campos","AL",24,10]],"2020":[["Maceió","AL",423,224],["Arapiraca","AL",235,139],["Teotônio Vilela","AL",60,29],["Junqueiro","AL",37,22],["Delmiro Gouveia","AL",32,24],["Rio Largo","AL",30,19],["Girau do Ponciano","AL",25,15],["São Miguel dos Campos","AL",24,13]]},"AM":{"2016":[["Manaus","AM",4351,306],["Manacapuru","AM",81,10],["Coari","AM",31,23],["Iranduba","AM",29,3],["Itacoatiara","AM",26,14],["Parintins","AM",23,1],["Humaitá","AM",18,6],["Tefé","AM",18,1]],"2017":[["Manaus","AM",3226,725],["Coari","AM",52,45],["Manacapuru","AM",52,23],["Itacoatiara","AM",45,35],["Parintins","AM",43,28],["Iranduba","AM",25,10],["Tabatinga","AM",25,21],["Presidente Figueiredo","AM",16,0]],"2018":[["Manaus","AM",3313,614],["Manacapuru","AM",95,37],["Parintins","AM",59,36],["Coari","AM",45,41],["Itacoatiara","AM",45,32],["Humaitá","AM",25,8],["Tabatinga","AM",24,15],["Atalaia do Norte","AM",22,21]],"2019":[["Manaus","AM",3584,797],["Coari","AM",99,85],["Manacapuru","AM",95,56],["Parintins","AM",73,47],["Iranduba","AM",50,27],["Itacoatiara","AM",42,21],["Humaitá","AM",36,19],["Tabatinga","AM",31,27]],"2020":[["Manaus","AM",2955,504],["Manacapuru","AM",98,60],["Itacoatiara","AM",58,43],["Coari","AM",53,48],["Parintins","AM",43,22],["Tefé","AM",28,17],["Humaitá","AM",27,14],["Iranduba","AM",25,13]]},"AP":{"2016":[["Macapá","AP",589,268],["Santana","AP",246,124],["Laranjal do Jari","AP",26,19],["Porto Grande","AP",13,11],["Amapá","AP",7,1],["Mazagão","AP",5,4],["Oiapoque","AP",4,3],["Tartarugalzinho","AP",4,4]],"2017":[["Macapá","AP",658,258],["Santana","AP",238,125],["Laranjal do Jari","AP",40,25],["Porto Grande","AP",12,8],["Mazagão","AP",9,8],["Vitória do Jari","AP",9,8],["Oiapoque","AP",7,6],["Amapá","AP",6,3]],"2018":[["Macapá","AP",619,226],["Santana","AP",316,133],["Laranjal do Jari","AP",39,30],["Oiapoque","AP",27,26],["Porto Grande","AP",23,15],["Tartarugalzinho","AP",14,10],["Mazagão","AP",10,6],["Calçoene","AP",7,6]],"2019":[["Macapá","AP",681,279],["Santana","AP",419,80],["Laranjal do Jari","AP",39,29],["Mazagão","AP",11,6],["Oiapoque","AP",8,8],["Porto Grande","AP",8,6],["Vitória do Jari","AP",8,6],["Amapá","AP",6,2]],"2020":[["Macapá","AP",529,334],["Santana","AP",183,108],["Laranjal do Jari","AP",47,34],["Porto Grande","AP",17,12],["Amapá","AP",8,5],["Mazagão","AP",7,5],["Ferreira Gomes","AP",4,3],["Vitória do Jari","AP",4,3]]},"BA":{"2016":[["Salvador","BA",4553,634],["Feira de Santana","BA",911,385],["Alagoinhas","BA",408,44],["Vitória da Conquista","BA",394,119],["Camaçari","BA",393,90],["Ilhéus","BA",251,44],["Lauro de Freitas","BA",237,51],["Itabuna","BA",194,54]],"2017":[["Salvador","BA",4793,506],["Feira de Santana","BA",763,243],["Camaçari","BA",632,54],["Vitória da Conquista","BA",458,158],["Alagoinhas","BA",413,63],["Lauro de Freitas","BA",280,49],["Santo Antônio de Jesus","BA",274,25],["Ilhéus","BA",240,44]],"2018":[["Salvador","BA",4119,606],["Feira de Santana","BA",713,245],["Camaçari","BA",633,119],["Vitória da Conquista","BA",534,175],["Alagoinhas","BA",367,60],["Lauro de Freitas","BA",311,34],["Itabuna","BA",259,46],["Ilhéus","BA",252,73]],"2019":[["Salvador","BA",4115,934],["Feira de Santana","BA",821,302],["Vitória da Conquista","BA",690,186],["Camaçari","BA",466,138],["Alagoinhas","BA",407,52],["Lauro de Freitas","BA",288,70],["Ilhéus","BA",222,77],["Itabuna","BA",208,65]],"2020":[["Salvador","BA",2468,731],["Feira de Santana","BA",581,220],["Vitória da Conquista","BA",429,78],["Camaçari","BA",323,122],["Alagoinhas","BA",283,37],["Ilhéus","BA",181,65],["Lauro de Freitas","BA",179,54],["Barreiras","BA",168,76]]},"CE":{"2016":[["Fortaleza","CE",4150,426],["Caucaia","CE",540,48],["Maracanaú","CE",388,49],["Juazeiro do Norte","CE",196,6],["Pacatuba","CE",120,17],["Horizonte","CE",100,8],["Quixadá","CE",90,2],["Pacajus","CE",89,5]],"2017":[["Fortaleza","CE",3495,273],["Caucaia","CE",654,30],["Maracanaú","CE",293,39],["Juazeiro do Norte","CE",189,19],["Horizonte","CE",121,8],["Cascavel","CE",104,13],["Pacajus","CE",97,4],["São Gonçalo do Amarante","CE",87,2]],"2018":[["Fortaleza","CE",3202,279],["Caucaia","CE",627,48],["Juazeiro do Norte","CE",286,14],["Maracanaú","CE",252,45],["Horizonte","CE",164,11],["Pacajus","CE",126,3],["Aquiraz","CE",110,2],["Itaitinga","CE",89,5]],"2019":[["Fortaleza","CE",2962,973],["Caucaia","CE",456,137],["Juazeiro do Norte","CE",375,57],["Maracanaú","CE",246,97],["Crato","CE",112,19],["Pacajus","CE",88,21],["Horizonte","CE",86,19],["São Gonçalo do Amarante","CE",81,38]],"2020":[["Fortaleza","CE",2479,909],["Caucaia","CE",412,158],["Juazeiro do Norte","CE",251,51],["Maracanaú","CE",212,85],["Itapagé","CE",95,85],["Iguatu","CE",90,14],["Crato","CE",85,20],["São Gonçalo do Amarante","CE",78,43]]},"DF":{"2016":[["Brasília","DF",8036,1077]],"2017":[["Brasília","DF",6908,1305]],"2018":[["Brasília","DF",6656,1573]],"2019":[["Brasília","DF",5810,1605]],"2020":[["Brasília","DF",3697,1094]]},"ES":{"2016":[["Serra","ES",816,135],["Vila Velha","ES",581,115],["Cariacica","ES",428,99],["Vitória","ES",383,60],["Cachoeiro de Itapemirim","ES",230,70],["São Mateus","ES",213,53],["Guarapari","ES",147,26],["Linhares","ES",124,57]],"2017":[["Serra","ES",898,135],["Vila Velha","ES",526,62],["Cariacica","ES",378,58],["Vitória","ES",350,65],["Cachoeiro de Itapemirim","ES",237,62],["São Mateus","ES",164,29],["Aracruz","ES",122,49],["Colatina","ES",120,38]],"2018":[["Serra","ES",1035,117],["Vila Velha","ES",567,92],["Cariacica","ES",412,76],["Vitória","ES",404,60],["Cachoeiro de Itapemirim","ES",193,85],["Guarapari","ES",186,35],["São Mateus","ES",175,41],["Linhares","ES",160,70]],"2019":[["Serra","ES",1021,280],["Vila Velha","ES",730,243],["Cariacica","ES",550,195],["Vitória","ES",452,136],["São Mateus","ES",272,63],["Cachoeiro de Itapemirim","ES",263,161],["Colatina","ES",146,46],["Linhares","ES",145,60]],"2020":[["Serra","ES",719,218],["Cariacica","ES",471,193],["Vila Velha","ES",448,142],["Vitória","ES",308,108],["Cachoeiro de Itapemirim","ES",205,80],["São Mateus","ES",159,58],["Guarapari","ES",101,51],["Aracruz","ES",97,39]]},"GO":{"2016":[["Goiânia","GO",2832,162],["Aparecida de Goiânia","GO",830,97],["Anápolis","GO",646,120],["Valparaíso de Goiás","GO",393,80],["Águas Lindas de Goiás","GO",364,35],["Itumbiara","GO",312,44],["Luziânia","GO",281,40],["Trindade","GO",223,14]],"2017":[["Goiânia","GO",2632,256],["Aparecida de Goiânia","GO",812,115],["Anápolis","GO",511,77],["Valparaíso de Goiás","GO",374,89],["Águas Lindas de Goiás","GO",365,59],["Trindade","GO",241,30],["Itumbiara","GO",232,89],["Luziânia","GO",232,62]],"2018":[["Goiânia","GO",2716,242],["Aparecida de Goiânia","GO",1061,110],["Anápolis","GO",576,102],["Valparaíso de Goiás","GO",365,98],["Águas Lindas de Goiás","GO",341,96],["Luziânia","GO",271,77],["Formosa","GO",269,71],["Trindade","GO",253,20]],"2019":[["Goiânia","GO",2397,509],["Aparecida de Goiânia","GO",691,171],["Anápolis","GO",485,108],["Trindade","GO",365,60],["Valparaíso de Goiás","GO",335,106],["Águas Lindas de Goiás","GO",299,93],["Luziânia","GO",262,91],["Novo Gama","GO",222,52]],"2020":[["Goiânia","GO",1710,298],["Aparecida de Goiânia","GO",618,97],["Anápolis","GO",368,71],["Trindade","GO",238,52],["Valparaíso de Goiás","GO",231,67],["Águas Lindas de Goiás","GO",215,66],["Luziânia","GO",184,36],["Senador Canedo","GO",151,40]]},"MA":{"2016":[["São Luís","MA",4606,282],["São José de Ribamar","MA",549,39],["Paço do Lumiar","MA",383,16],["Imperatriz","MA",359,70],["Timon","MA",173,21],["Caxias","MA",143,23],["Pinheiro","MA",138,5],["Santa Inês","MA",106,4]],"2017":[["São Luís","MA",4191,169],["Imperatriz","MA",801,56],["São José de Ribamar","MA",537,19],["Paço do Lumiar","MA",361,6],["Timon","MA",180,13],["Caxias","MA",163,12],["Açailândia","MA",147,40],["Chapadinha","MA",95,0]],"2018":[["São Luís","MA",3829,274],["Imperatriz","MA",851,116],["São José de Ribamar","MA",597,45],["Paço do Lumiar","MA",358,16],["Timon","MA",184,14],["Caxias","MA",164,6],["Açailândia","MA",125,24],["Pinheiro","MA",120,5]],"2019":[["São Luís","MA",3318,423],["Imperatriz","MA",930,173],["São José de Ribamar","MA",519,57],["Paço do Lumiar","MA",332,50],["Açailândia","MA",222,57],["Timon","MA",183,9],["Caxias","MA",163,16],["Santa Inês","MA",122,13]],"2020":[["São Luís","MA",2273,240],["Imperatriz","MA",431,110],["São José de Ribamar","MA",344,35],["Açailândia","MA",221,60],["Paço do Lumiar","MA",213,23],["Caxias","MA",110,43],["Timon","MA",103,27],["Santa Inês","MA",93,26]]},"MG":{"2016":[["Belo Horizonte","MG",5738,602],["Contagem","MG",1750,188],["Betim","MG",947,162],["Ribeirão das Neves","MG",610,126],["Uberlândia","MG",589,109],["Juiz de Fora","MG",531,80],["Montes Claros","MG",470,106],["Santa Luzia","MG",466,70]],"2017":[["Belo Horizonte","MG",5646,501],["Contagem","MG",1641,142],["Uberlândia","MG",1421,110],["Betim","MG",932,122],["Juiz de Fora","MG",591,92],["Ribeirão das Neves","MG",578,96],["Montes Claros","MG",490,163],["Sete Lagoas","MG",483,166]],"2018":[["Belo Horizonte","MG",5602,745],["Contagem","MG",1564,232],["Uberlândia","MG",1298,144],["Betim","MG",926,132],["Ribeirão das Neves","MG",593,137],["Montes Claros","MG",546,191],["Juiz de Fora","MG",542,127],["Governador Valadares","MG",460,264]],"2019":[["Belo Horizonte","MG",4808,719],["Contagem","MG",1407,257],["Uberlândia","MG",874,175],["Betim","MG",720,171],["Ribeirão das Neves","MG",575,183],["Juiz de Fora","MG",477,169],["Santa Luzia","MG",449,126],["Montes Claros","MG",414,142]],"2020":[["Belo Horizonte","MG",3064,626],["Contagem","MG",873,184],["Uberlândia","MG",539,168],["Betim","MG",525,135],["Ribeirão das Neves","MG",407,137],["Juiz de Fora","MG",406,154],["Montes Claros","MG",317,121],["Sete Lagoas","MG",293,99]]},"MS":{"2016":[["Campo Grande","MS",1153,354],["Dourados","MS",316,108],["Ponta Porã","MS",80,32],["Três Lagoas","MS",61,52],["Bataguassu","MS",56,1],["Corumbá","MS",56,44],["Naviraí","MS",55,37],["Nova Andradina","MS",44,17]],"2017":[["Campo Grande","MS",1468,474],["Dourados","MS",272,143],["Ponta Porã","MS",69,25],["Corumbá","MS",55,37],["Naviraí","MS",51,35],["Três Lagoas","MS",48,26],["Amambai","MS",47,30],["Chapadão do Sul","MS",38,29]],"2018":[["Campo Grande","MS",1534,406],["Dourados","MS",257,106],["Ponta Porã","MS",116,59],["Corumbá","MS",88,71],["Três Lagoas","MS",73,31],["Ivinhema","MS",61,38],["Aquidauana","MS",44,32],["Amambai","MS",43,25]],"2019":[["Campo Grande","MS",1404,481],["Dourados","MS",434,123],["Três Lagoas","MS",81,46],["Amambai","MS",55,27],["Ponta Porã","MS",54,21],["Rio Brilhante","MS",49,8],["Maracaju","MS",48,22],["Corumbá","MS",43,30]],"2020":[["Campo Grande","MS",952,314],["Dourados","MS",145,90],["Ponta Porã","MS",48,7],["Três Lagoas","MS",42,23],["Corumbá","MS",35,30],["Sidrolândia","MS",30,19],["Naviraí","MS",20,16],["Amambai","MS",18,11]]},"MT":{"2016":[["Cuiabá","MT",672,193],["Várzea Grande","MT",269,80],["Rondonópolis","MT",225,101],["Sinop","MT",186,51],["Primavera do Leste","MT",99,24],["Sorriso","MT",89,31],["Lucas do Rio Verde","MT",86,35],["Cáceres","MT",81,13]],"2017":[["Cuiabá","MT",553,184],["Rondonópolis","MT",291,71],["Várzea Grande","MT",288,141],["Sinop","MT",149,56],["Tangará da Serra","MT",137,48],["Cáceres","MT",100,39],["Lucas do Rio Verde","MT",97,46],["Sorriso","MT",93,27]],"2018":[["Cuiabá","MT",911,168],["Várzea Grande","MT",370,120],["Rondonópolis","MT",289,63],["Sinop","MT",198,66],["Tangará da Serra","MT",125,56],["Barra do Garças","MT",120,28],["Lucas do Rio Verde","MT",113,57],["Primavera do Leste","MT",110,9]],"2019":[["Cuiabá","MT",720,227],["Várzea Grande","MT",285,122],["Sinop","MT",240,45],["Rondonópolis","MT",213,82],["Barra do Garças","MT",115,16],["Lucas do Rio Verde","MT",105,56],["Sorriso","MT",96,46],["Tangará da Serra","MT",87,27]],"2020":[["Cuiabá","MT",388,217],["Rondonópolis","MT",189,77],["Várzea Grande","MT",158,86],["Cáceres","MT",113,10],["Sinop","MT",95,38],["Lucas do Rio Verde","MT",86,26],["Barra do Garças","MT",77,8],["Tangará da Serra","MT",57,16]]},"PA":{"2016":[["Belém","PA",1552,408],["Ananindeua","PA",584,209],["Marabá","PA",477,317],["Santarém","PA",364,166],["Parauapebas","PA",239,139],["Castanhal","PA",171,116],["Altamira","PA",149,110],["Itaituba","PA",132,37]],"2017":[["Belém","PA",1823,486],["Ananindeua","PA",558,167],["Marabá","PA",397,164],["Santarém","PA",321,132],["Parauapebas","PA",218,114],["Abaetetuba","PA",202,141],["Altamira","PA",160,133],["Paragominas","PA",128,79]],"2018":[["Belém","PA",2105,457],["Ananindeua","PA",689,189],["Santarém","PA",325,108],["Marabá","PA",266,138],["Parauapebas","PA",251,149],["Altamira","PA",194,170],["Breves","PA",193,174],["Abaetetuba","PA",181,103]],"2019":[["Belém","PA",2791,1322],["Ananindeua","PA",943,449],["Santarém","PA",384,214],["Marabá","PA",260,202],["Castanhal","PA",256,194],["Abaetetuba","PA",182,106],["Barcarena","PA",170,93],["Cametá","PA",168,139]],"2020":[["Belém","PA",1561,736],["Ananindeua","PA",553,297],["Marabá","PA",274,230],["Santarém","PA",250,102],["Parauapebas","PA",213,182],["Breves","PA",187,176],["Abaetetuba","PA",181,108],["Castanhal","PA",168,110]]},"PB":{"2016":[["João Pessoa","PB",1151,142],["Campina Grande","PB",319,94],["Santa Rita","PB",110,22],["Bayeux","PB",97,12],["Patos","PB",91,21],["Cajazeiras","PB",67,2],["Cabedelo","PB",62,2],["Sousa","PB",62,18]],"2017":[["João Pessoa","PB",1054,146],["Campina Grande","PB",297,59],["Bayeux","PB",94,15],["Santa Rita","PB",82,19],["Patos","PB",74,20],["Cabedelo","PB",51,1],["Guarabira","PB",50,12],["Cajazeiras","PB",43,5]],"2018":[["João Pessoa","PB",1280,205],["Campina Grande","PB",347,94],["Bayeux","PB",122,18],["Patos","PB",121,28],["Santa Rita","PB",118,20],["Cajazeiras","PB",76,5],["Sousa","PB",73,23],["Cabedelo","PB",68,9]],"2019":[["João Pessoa","PB",868,221],["Campina Grande","PB",302,73],["Patos","PB",109,36],["Bayeux","PB",80,18],["Santa Rita","PB",71,19],["Guarabira","PB",68,24],["Cajazeiras","PB",57,28],["Sousa","PB",46,21]],"2020":[["João Pessoa","PB",730,183],["Campina Grande","PB",278,125],["Patos","PB",104,40],["Santa Rita","PB",69,24],["Bayeux","PB",68,16],["Guarabira","PB",60,9],["Pombal","PB",55,13],["Cabedelo","PB",51,7]]},"PE":{"2016":[["Recife","PE",1977,166],["Jaboatão dos Guararapes","PE",810,69],["Caruaru","PE",679,52],["Olinda","PE",578,36],["Paulista","PE",494,43],["Camaragibe","PE",247,28],["Cabo de Santo Agostinho","PE",200,18],["Petrolina","PE",185,76]],"2017":[["Recife","PE",1672,176],["Jaboatão dos Guararapes","PE",709,120],["Caruaru","PE",666,115],["Olinda","PE",494,39],["Paulista","PE",473,58],["Camaragibe","PE",212,32],["Petrolina","PE",211,140],["Cabo de Santo Agostinho","PE",161,18]],"2018":[["Recife","PE",2101,232],["Jaboatão dos Guararapes","PE",845,93],["Caruaru","PE",802,140],["Paulista","PE",587,56],["Olinda","PE",543,64],["Petrolina","PE",298,104],["Camaragibe","PE",259,31],["Cabo de Santo Agostinho","PE",202,35]],"2019":[["Recife","PE",1543,258],["Jaboatão dos Guararapes","PE",663,121],["Caruaru","PE",581,162],["Olinda","PE",486,55],["Paulista","PE",454,61],["Petrolina","PE",238,67],["Camaragibe","PE",210,36],["Cabo de Santo Agostinho","PE",159,21]],"2020":[["Recife","PE",1250,346],["Jaboatão dos Guararapes","PE",534,143],["Olinda","PE",372,83],["Paulista","PE",347,79],["Caruaru","PE",293,93],["Petrolina","PE",274,111],["Camaragibe","PE",180,42],["Cabo de Santo Agostinho","PE",145,30]]},"PI":{"2016":[["Teresina","PI",1105,150],["Parnaíba","PI",88,2],["Floriano","PI",75,16],["Picos","PI",66,14],["Piripiri","PI",59,10],["Campo Maior","PI",45,12],["Água Branca","PI",43,1],["Altos","PI",41,9]],"2017":[["Teresina","PI",1319,216],["Piripiri","PI",112,8],["Picos","PI",76,16],["Parnaíba","PI",62,3],["Campo Maior","PI",61,10],["Floriano","PI",52,17],["Oeiras","PI",31,1],["Barras","PI",27,4]],"2018":[["Teresina","PI",1460,215],["Parnaíba","PI",109,7],["Piripiri","PI",103,5],["Floriano","PI",85,20],["Campo Maior","PI",73,10],["Picos","PI",69,25],["Oeiras","PI",40,6],["Altos","PI",34,9]],"2019":[["Teresina","PI",1307,124],["Piripiri","PI",142,11],["Parnaíba","PI",106,25],["Campo Maior","PI",77,6],["Floriano","PI",60,17],["Barras","PI",49,5],["Picos","PI",43,7],["Oeiras","PI",41,5]],"2020":[["Teresina","PI",785,224],["Parnaíba","PI",140,70],["Piripiri","PI",60,26],["Floriano","PI",54,11],["Picos","PI",54,17],["Campo Maior","PI",52,7],["Oeiras","PI",41,8],["Bom Jesus","PI",31,7]]},"PR":{"2016":[["Curitiba","PR",4298,871],["Maringá","PR",1006,302],["Londrina","PR",635,212],["São José dos Pinhais","PR",612,164],["Colombo","PR",569,119],["Cascavel","PR",381,134],["Guarapuava","PR",340,82],["Ponta Grossa","PR",311,136]],"2017":[["Curitiba","PR",4971,896],["Maringá","PR",801,209],["São José dos Pinhais","PR",684,179],["Londrina","PR",651,235],["Colombo","PR",580,109],["Ponta Grossa","PR",441,140],["Cascavel","PR",376,119],["Fazenda Rio Grande","PR",372,132]],"2018":[["Curitiba","PR",4159,964],["Londrina","PR",843,183],["São José dos Pinhais","PR",626,232],["Maringá","PR",562,185],["Colombo","PR",558,145],["Cascavel","PR",399,102],["Ponta Grossa","PR",358,117],["Guarapuava","PR",332,66]],"2019":[["Curitiba","PR",4261,935],["São José dos Pinhais","PR",599,214],["Londrina","PR",580,163],["Maringá","PR",569,188],["Colombo","PR",479,114],["Guarapuava","PR",404,75],["Foz do Iguaçu","PR",383,129],["Ponta Grossa","PR",381,132]],"2020":[["Curitiba","PR",2528,863],["São José dos Pinhais","PR",415,185],["Maringá","PR",400,156],["Londrina","PR",370,163],["Foz do Iguaçu","PR",346,74],["Colombo","PR",329,128],["Ponta Grossa","PR",318,111],["Cascavel","PR",238,114]]},"RJ":{"2016":[["Rio de Janeiro","RJ",5687,1033],["Duque de Caxias","RJ",622,154],["São Gonçalo","RJ",606,169],["Nova Iguaçu","RJ",535,142],["São João de Meriti","RJ",362,100],["Belford Roxo","RJ",311,80],["Petrópolis","RJ",243,98],["Niterói","RJ",223,51]],"2017":[["Rio de Janeiro","RJ",4656,884],["São Gonçalo","RJ",627,222],["Duque de Caxias","RJ",570,139],["Nova Iguaçu","RJ",389,152],["Petrópolis","RJ",346,80],["São João de Meriti","RJ",299,91],["Belford Roxo","RJ",216,60],["Niterói","RJ",208,71]],"2018":[["Rio de Janeiro","RJ",3718,718],["São Gonçalo","RJ",683,192],["Duque de Caxias","RJ",460,161],["Nova Iguaçu","RJ",428,162],["Niterói","RJ",237,55],["São João de Meriti","RJ",229,53],["Petrópolis","RJ",224,54],["Belford Roxo","RJ",206,63]],"2019":[["Rio de Janeiro","RJ",5668,1533],["Duque de Caxias","RJ",715,228],["São Gonçalo","RJ",703,294],["Nova Iguaçu","RJ",579,258],["São João de Meriti","RJ",360,134],["Belford Roxo","RJ",318,117],["Petrópolis","RJ",307,105],["Magé","RJ",216,106]],"2020":[["Rio de Janeiro","RJ",3437,1117],["Duque de Caxias","RJ",479,160],["São Gonçalo","RJ",420,168],["Nova Iguaçu","RJ",390,163],["Belford Roxo","RJ",253,108],["Petrópolis","RJ",235,48],["São João de Meriti","RJ",232,86],["Niterói","RJ",169,74]]},"RN":{"2016":[["Natal","RN",1229,223],["Parnamirim","RN",346,61],["Mossoró","RN",246,62],["São Gonçalo do Amarante","RN",104,27],["Caicó","RN",90,51],["Macaíba","RN",75,14],["Currais Novos","RN",49,33],["Pau dos Ferros","RN",37,13]],"2017":[["Natal","RN",1038,212],["Parnamirim","RN",257,42],["Mossoró","RN",174,45],["São Gonçalo do Amarante","RN",87,25],["Macaíba","RN",75,17],["Caicó","RN",48,20],["Ceará-mirim","RN",45,12],["Nova Cruz","RN",33,6]],"2018":[["Natal","RN",569,154],["Mossoró","RN",294,52],["Parnamirim","RN",195,48],["São Gonçalo do Amarante","RN",59,12],["Macaíba","RN",57,9],["Apodi","RN",41,7],["Ceará-mirim","RN",27,17],["Nova Cruz","RN",26,5]],"2019":[["Natal","RN",750,275],["Parnamirim","RN",255,71],["Mossoró","RN",172,51],["São Gonçalo do Amarante","RN",87,48],["Macaíba","RN",51,21],["Apodi","RN",47,30],["Ceará-mirim","RN",41,19],["Nova Cruz","RN",36,21]],"2020":[["Natal","RN",480,195],["Parnamirim","RN",171,81],["Mossoró","RN",151,66],["São Gonçalo do Amarante","RN",74,36],["Apodi","RN",49,24],["Macaíba","RN",38,18],["Ceará-mirim","RN",31,12],["Caicó","RN",28,17]]},"RO":{"2016":[["Porto Velho","RO",1278,246],["Ji-paraná","RO",438,45],["Ariquemes","RO",175,101],["Cacoal","RO",136,19],["Rolim de Moura","RO",109,34],["Vilhena","RO",102,58],["Ouro Preto do Oeste","RO",78,13],["Jaru","RO",70,35]],"2017":[["Porto Velho","RO",1478,343],["Ji-paraná","RO",350,86],["Cacoal","RO",189,15],["Rolim de Moura","RO",137,40],["Ariquemes","RO",136,76],["Vilhena","RO",123,84],["Jaru","RO",77,8],["Pimenta Bueno","RO",69,23]],"2018":[["Porto Velho","RO",1490,356],["Cacoal","RO",225,65],["Ji-paraná","RO",196,109],["Ariquemes","RO",191,116],["Vilhena","RO",146,67],["Rolim de Moura","RO",86,36],["Pimenta Bueno","RO",80,29],["Jaru","RO",79,20]],"2019":[["Porto Velho","RO",1041,300],["Cacoal","RO",239,46],["Ji-paraná","RO",222,87],["Rolim de Moura","RO",140,44],["Vilhena","RO",118,53],["Pimenta Bueno","RO",114,26],["Ariquemes","RO",98,25],["Guajará-mirim","RO",64,45]],"2020":[["Porto Velho","RO",959,214],["Ji-paraná","RO",388,99],["Cacoal","RO",194,39],["Rolim de Moura","RO",152,28],["Ariquemes","RO",108,33],["Vilhena","RO",101,38],["Pimenta Bueno","RO",91,13],["Ouro Preto do Oeste","RO",80,21]]},"RR":{"2016":[["Boa Vista","RR",452,221],["Rorainópolis","RR",8,8],["Caracaraí","RR",6,3],["Alto Alegre","RR",5,4],["Caroebe","RR",4,2],["Mucajaí","RR",3,2],["Bonfim","RR",2,1],["Cantá","RR",2,1]],"2017":[["Boa Vista","RR",301,115],["Rorainópolis","RR",6,1],["Alto Alegre","RR",4,1],["Caroebe","RR",3,2],["Mucajaí","RR",2,2],["Bonfim","RR",1,1],["Cantá","RR",1,0],["Caracaraí","RR",1,0]],"2018":[["Boa Vista","RR",318,149],["Mucajaí","RR",7,5],["Caracaraí","RR",4,3],["Rorainópolis","RR",4,1],["Alto Alegre","RR",3,2],["Cantá","RR",3,3],["Bonfim","RR",2,1],["São Luiz","RR",2,2]],"2019":[["Boa Vista","RR",291,172],["Caracaraí","RR",7,6],["Mucajaí","RR",7,4],["Alto Alegre","RR",5,4],["Pacaraima","RR",4,2],["Rorainópolis","RR",4,3],["Iracema","RR",3,0],["Cantá","RR",2,1]],"2020":[["Boa Vista","RR",381,203],["Rorainópolis","RR",11,10],["Mucajaí","RR",7,6],["Caracaraí","RR",6,3],["Alto Alegre","RR",4,1],["Cantá","RR",3,2],["Iracema","RR",2,1],["São Luiz","RR",2,1]]},"RS":{"2016":[["Porto Alegre","RS",1839,377],["Canoas","RS",679,118],["Gravataí","RS",679,99],["Santa Maria","RS",586,117],["Caxias do Sul","RS",528,80],["São Leopoldo","RS",445,116],["Novo Hamburgo","RS",379,81],["Pelotas","RS",377,72]],"2017":[["Porto Alegre","RS",1484,378],["Canoas","RS",810,177],["Gravataí","RS",638,143],["São Leopoldo","RS",559,126],["Santa Maria","RS",510,140],["Caxias do Sul","RS",471,113],["Passo Fundo","RS",433,57],["Sapucaia do Sul","RS",363,80]],"2018":[["Porto Alegre","RS",2219,422],["Canoas","RS",1641,245],["Gravataí","RS",916,189],["São Leopoldo","RS",757,155],["Santa Maria","RS",670,127],["Sapucaia do Sul","RS",640,128],["Novo Hamburgo","RS",625,153],["Viamão","RS",520,137]],"2019":[["Porto Alegre","RS",1435,661],["Caxias do Sul","RS",565,179],["Canoas","RS",477,260],["Gravataí","RS",474,261],["São Leopoldo","RS",426,211],["Passo Fundo","RS",356,66],["Santa Maria","RS",330,129],["Novo Hamburgo","RS",328,164]],"2020":[["Porto Alegre","RS",1108,744],["Caxias do Sul","RS",532,99],["Canoas","RS",473,389],["Gravataí","RS",432,288],["Passo Fundo","RS",363,16],["Pelotas","RS",354,206],["São Leopoldo","RS",320,226],["Novo Hamburgo","RS",280,212]]},"SC":{"2016":[["Joinville","SC",947,268],["Florianópolis","SC",673,268],["Itajaí","SC",456,92],["Blumenau","SC",404,177],["Palhoça","SC",397,130],["Lages","SC",362,84],["São José","SC",361,108],["Criciúma","SC",332,92]],"2017":[["Joinville","SC",1222,171],["Florianópolis","SC",784,178],["Itajaí","SC",570,122],["São José","SC",549,112],["Palhoça","SC",540,73],["Tubarão","SC",454,13],["Blumenau","SC",408,153],["Balneário Camboriú","SC",378,82]],"2018":[["Joinville","SC",790,220],["Itajaí","SC",389,139],["Florianópolis","SC",362,160],["São José","SC",266,96],["Balneário Camboriú","SC",244,58],["Lages","SC",225,45],["Palhoça","SC",191,75],["Blumenau","SC",187,86]],"2019":[["Joinville","SC",816,304],["Florianópolis","SC",459,335],["Blumenau","SC",270,179],["São José","SC",262,142],["Palhoça","SC",236,145],["Itajaí","SC",222,162],["Criciúma","SC",195,64],["Jaraguá do Sul","SC",187,73]],"2020":[["Joinville","SC",450,184],["Florianópolis","SC",357,243],["São José","SC",209,122],["Itajaí","SC",199,127],["Palhoça","SC",169,83],["Lages","SC",162,67],["Blumenau","SC",158,106],["Criciúma","SC",153,46]]},"SE":{"2016":[["Aracaju","SE",797,100],["Nossa Senhora do Socorro","SE",210,32],["São Cristóvão","SE",95,14],["Itabaiana","SE",84,9],["Lagarto","SE",81,4],["Tobias Barreto","SE",71,14],["Estância","SE",61,35],["Simão Dias","SE",41,4]],"2017":[["Aracaju","SE",680,114],["Nossa Senhora do Socorro","SE",228,51],["Lagarto","SE",110,12],["São Cristóvão","SE",94,25],["Tobias Barreto","SE",79,12],["Itabaiana","SE",64,10],["Estância","SE",54,29],["Simão Dias","SE",39,6]],"2018":[["Aracaju","SE",671,112],["Nossa Senhora do Socorro","SE",221,43],["São Cristóvão","SE",108,16],["Lagarto","SE",106,17],["Itabaiana","SE",71,20],["Tobias Barreto","SE",63,10],["Simão Dias","SE",55,6],["Estância","SE",52,21]],"2019":[["Aracaju","SE",441,128],["Nossa Senhora do Socorro","SE",171,65],["Lagarto","SE",68,9],["São Cristóvão","SE",66,21],["Simão Dias","SE",39,11],["Itabaiana","SE",38,5],["Estância","SE",36,20],["Tobias Barreto","SE",33,4]],"2020":[["Aracaju","SE",414,155],["Nossa Senhora do Socorro","SE",128,57],["São Cristóvão","SE",71,27],["Lagarto","SE",55,28],["Tobias Barreto","SE",42,11],["Itabaiana","SE",36,12],["Boquim","SE",32,11],["Estância","SE",32,19]]},"SP":{"2016":[["São Paulo","SP",18892,1943],["Campinas","SP",2056,257],["Guarulhos","SP",1972,230],["Presidente Prudente","SP",1230,11],["Osasco","SP",1121,143],["São Bernardo do Campo","SP",1049,197],["Sorocaba","SP",1041,222],["São José dos Campos","SP",885,243]],"2017":[["São Paulo","SP",19105,2233],["Campinas","SP",2050,295],["Guarulhos","SP",1924,295],["Osasco","SP",1415,223],["Sorocaba","SP",1268,327],["São Bernardo do Campo","SP",1140,160],["São José dos Campos","SP",1117,308],["Carapicuíba","SP",880,139]],"2018":[["São Paulo","SP",17376,2257],["Guarulhos","SP",1939,265],["Campinas","SP",1886,269],["São Bernardo do Campo","SP",1278,159],["Osasco","SP",1184,197],["São José dos Campos","SP",1102,214],["Sorocaba","SP",1061,287],["Diadema","SP",852,107]],"2019":[["São Paulo","SP",16688,2574],["Guarulhos","SP",1903,312],["Campinas","SP",1855,366],["Sorocaba","SP",1137,243],["Osasco","SP",1134,265],["São Bernardo do Campo","SP",1108,236],["São José dos Campos","SP",1028,324],["Diadema","SP",839,188]],"2020":[["São Paulo","SP",11469,1797],["Guarulhos","SP",1426,257],["Campinas","SP",939,209],["São José dos Campos","SP",795,226],["Sorocaba","SP",790,157],["Osasco","SP",669,130],["São Bernardo do Campo","SP",665,155],["Ribeirão Preto","SP",558,121]]},"TO":{"2016":[["Palmas","TO",638,231],["Araguaína","TO",229,81],["Porto Nacional","TO",87,28],["Guaraí","TO",69,0],["Paraíso do Tocantins","TO",66,17],["Gurupi","TO",47,31],["Colinas do Tocantins","TO",34,14],["Colméia","TO",26,1]],"2017":[["Palmas","TO",547,230],["Araguaína","TO",228,41],["Porto Nacional","TO",68,28],["Guaraí","TO",59,4],["Paraíso do Tocantins","TO",48,16],["Gurupi","TO",38,26],["Colinas do Tocantins","TO",28,12],["Dianópolis","TO",20,19]],"2018":[["Palmas","TO",778,265],["Araguaína","TO",228,68],["Porto Nacional","TO",104,40],["Paraíso do Tocantins","TO",58,16],["Gurupi","TO",27,23],["Guaraí","TO",26,3],["Dianópolis","TO",22,18],["Xambioá","TO",21,8]],"2019":[["Palmas","TO",880,255],["Araguaína","TO",205,74],["Porto Nacional","TO",91,26],["Paraíso do Tocantins","TO",79,29],["Guaraí","TO",62,2],["Dianópolis","TO",29,26],["Miracema do Tocantins","TO",29,6],["Gurupi","TO",28,20]],"2020":[["Palmas","TO",490,147],["Araguaína","TO",270,123],["Guaraí","TO",94,3],["Porto Nacional","TO",68,13],["Paraíso do Tocantins","TO",52,25],["Colméia","TO",40,0],["Gurupi","TO",36,29],["Pedro Afonso","TO",36,2]]}},"cidades":{"BR":{"2016":5125,"2017":5038,"2018":5134,"2019":5114,"2020":5124},"AC":{"2016":21,"2017":21,"2018":20,"2019":21,"2020":22},"AL":{"2016":86,"2017":87,"2018":87,"2019":95,"2020":95},"AM":{"2016":50,"2017":46,"2018":53,"2019":56,"2020":50},"AP":{"2016":11,"2017":12,"2018":15,"2019":12,"2020":15},"BA":{"2016":401,"2017":396,"2018":405,"2019":406,"2020":406},"CE":{"2016":174,"2017":170,"2018":174,"2019":179,"2020":179},"DF":{"2016":1,"2017":1,"2018":1,"2019":1,"2020":1},"ES":{"2016":77,"2017":78,"2018":77,"2019":78,"2020":78},"GO":{"2016":214,"2017":196,"2018":210,"2019":210,"2020":203},"MA":{"2016":195,"2017":201,"2018":210,"2019":209,"2020":208},"MG":{"2016":782,"2017":779,"2018":804,"2019":803,"2020":800},"MS":{"2016":74,"2017":75,"2018":73,"2019":72,"2020":69},"MT":{"2016":123,"2017":118,"2018":123,"2019":117,"2020":123},"PA":{"2016":135,"2017":138,"2018":135,"2019":137,"2020":135},"PB":{"2016":193,"2017":182,"2018":202,"2019":194,"2020":209},"PE":{"2016":183,"2017":180,"2018":181,"2019":181,"2020":181},"PI":{"2016":158,"2017":170,"2018":179,"2019":187,"2020":183},"PR":{"2016":388,"2017":383,"2018":388,"2019":378,"2020":371},"RJ":{"2016":92,"2017":90,"2018":92,"2019":91,"2020":90},"RN":{"2016":152,"2017":149,"2018":142,"2019":139,"2020":147},"RO":{"2016":51,"2017":52,"2018":52,"2019":50,"2020":52},"RR":{"2016":12,"2017":9,"2018":9,"2019":10,"2020":13},"RS":{"2016":473,"2017":468,"2018":462,"2019":444,"2020":459},"SC":{"2016":291,"2017":288,"2018":269,"2019":262,"2020":266},"SE":{"2016":74,"2017":72,"2018":72,"2019":71,"2020":70},"SP":{"2016":612,"2017":583,"2018":600,"2019":602,"2020":594},"TO":{"2016":102,"2017":94,"2018":99,"2019":109,"2020":105}}};
 const ANOS = [2016, 2017, 2018, 2019, 2020];
+const UFS = {
+  AC: ['Acre', 0, 2], AL: ['Alagoas', 6, 3], AM: ['Amazonas', 1, 1], AP: ['Amapá', 3, 0], BA: ['Bahia', 4, 3], CE: ['Ceará', 4, 1],
+  DF: ['Distrito Federal', 3, 3], ES: ['Espírito Santo', 4, 4], GO: ['Goiás', 2, 3], MA: ['Maranhão', 3, 1], MG: ['Minas Gerais', 3, 4],
+  MS: ['Mato Grosso do Sul', 2, 4], MT: ['Mato Grosso', 2, 2], PA: ['Pará', 2, 1], PB: ['Paraíba', 6, 2], PE: ['Pernambuco', 5, 2],
+  PI: ['Piauí', 4, 2], PR: ['Paraná', 2, 5], RJ: ['Rio de Janeiro', 4, 5], RN: ['Rio Grande do Norte', 5, 1], RO: ['Rondônia', 1, 2],
+  RR: ['Roraima', 1, 0], RS: ['Rio Grande do Sul', 2, 7], SC: ['Santa Catarina', 2, 6], SE: ['Sergipe', 5, 3], SP: ['São Paulo', 3, 5],
+  TO: ['Tocantins', 3, 2],
+};
+const NOME = lugar => lugar === 'BR' ? 'Brasil' : lugar === 'BH' ? 'Belo Horizonte' : UFS[lugar][0];
+const estado = { lugar: 'BR', ano: 2020, metrica: 'n', dim: 'mod' };
+
 const $ = id => document.getElementById(id);
-const escolha = nome => document.querySelector(`input[name=${nome}]:checked`).value;
-const num = v => v.toLocaleString('pt-BR');
+const num = v => Math.round(v).toLocaleString('pt-BR');
+const curto = v => v >= 1000 ? (v / 1000).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) + ' mil' : num(v);
 const dec = v => v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const sinal = v => (v > 0 ? '+' : v < 0 ? '−' : '') + dec(Math.abs(v));
+const sinal = v => (v > 0 ? '+' : v < 0 ? '−' : '');
 
-function resumo(lugar, ano) {
-  const r = { total: 0, Presencial: 0, EAD: 0, Integral: 0, Parcial: 0, cruz: DADOS[lugar][ano] };
-  for (const [chave, n] of Object.entries(r.cruz)) {
-    const [modalidade, tipo] = chave.split('|');
-    r.total += n; r[modalidade] += n; r[tipo] += n;
-  }
-  r.pEAD = 100 * r.EAD / r.total;
-  r.pIntegral = 100 * r.Integral / r.total;
-  return r;
+function r(lugar, ano) {
+  const [pi, pp, ei, ep] = DADOS.totais[lugar][ano];
+  const total = pi + pp + ei + ep;
+  return { total, Presencial: pi + pp, EAD: ei + ep, Integral: pi + ei, Parcial: pp + ep, ead: 100 * (ei + ep) / total, int: 100 * (pi + ei) / total };
+}
+const DIMENSOES = {
+  mod: [['Presencial', 'var(--presencial)'], ['EAD', 'var(--ead)']],
+  tipo: [['Integral', 'var(--integral)'], ['Parcial', 'var(--parcial)']],
+};
+const legenda = itens => itens.map(([nome, cor]) => `<span><i style="background:${cor}"></i>${nome}</span>`).join('');
+
+// desenha no tamanho real da caixa, para o texto não encolher nem esticar
+function desenho(id, fn) {
+  const svg = $(id), w = svg.clientWidth, h = svg.clientHeight;
+  if (w < 20 || h < 20) return;
+  svg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+  svg.innerHTML = fn(w, h);
 }
 
-function empilhado(svg, serie, baixo, cima, corBaixo, corCima, ano) {
-  const maximo = Math.max(...serie.map(r => r.total));
-  svg.innerHTML = serie.map((r, i) => {
-    const x = 14 + i * 101, hb = 200 * r[baixo] / maximo, hc = 200 * r[cima] / maximo;
-    const opacidade = ANOS[i] === ano ? 1 : 0.45;
-    return `<g data-ano="${ANOS[i]}"><title>${ANOS[i]}: ${num(r[baixo])} ${baixo}, ${num(r[cima])} ${cima}</title>
-      <g opacity="${opacidade}"><rect x="${x}" y="${230 - hb}" width="78" height="${hb}" fill="${corBaixo}"/>
-      <rect x="${x}" y="${228 - hb - hc}" width="78" height="${hc}" rx="3" fill="${corCima}"/></g>
-      <text x="${x + 39}" y="${220 - hb - hc}" text-anchor="middle">${num(r.total)}</text>
-      <text x="${x + 39}" y="250" text-anchor="middle" font-weight="${ANOS[i] === ano ? 700 : 400}">${ANOS[i]}</text></g>`;
-  }).join('');
-  svg.setAttribute('aria-label', serie.map((r, i) => `${ANOS[i]}: ${baixo} ${num(r[baixo])}, ${cima} ${num(r[cima])}`).join('; '));
+function faisca(valores, cor) {
+  const min = Math.min(...valores), faixa = Math.max(...valores) - min || 1;
+  const pontos = valores.map((v, i) => [3 + i * 17.5, 29 - 26 * (v - min) / faixa]);
+  const [x, y] = pontos[ANOS.indexOf(estado.ano)];
+  return `<svg viewBox="0 0 76 32" aria-hidden="true"><polyline points="${pontos.join(' ')}" fill="none" stroke="${cor}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="3.5" fill="${cor}" stroke="var(--painel)" stroke-width="1.5"/></svg>`;
 }
 
-function linhas(lugar, ano) {
-  const x = i => 46 + i * 108, y = v => 230 - v * 6;
-  const grade = [0, 10, 20, 30].map(v =>
-    `<line x1="30" x2="500" y1="${y(v)}" y2="${y(v)}" stroke="#d9e0e8"/><text x="24" y="${y(v) + 4}" text-anchor="end" fill="#55677c">${v}%</text>`).join('');
-  const lugares = Object.keys(DADOS).sort((a, b) => (a === lugar) - (b === lugar));
-  const tracos = lugares.map(l => {
-    const valores = ANOS.map(a => resumo(l, a).pEAD), ativo = l === lugar, cor = ativo ? '#10243a' : '#a9b6c6';
-    const pontos = valores.map((v, i) => `<circle cx="${x(i)}" cy="${y(v)}" r="${ativo && ANOS[i] === ano ? 6 : 3}" fill="${cor}"><title>${l}, ${ANOS[i]}: ${dec(v)}%</title></circle>`).join('');
-    const rotulo = ativo ? valores.map((v, i) => `<text x="${x(i)}" y="${y(v) - 11}" text-anchor="middle" font-weight="600">${dec(v)}%</text>`).join('') : '';
-    const sigla = { 'Brasil': 'BR', 'Minas Gerais': 'MG', 'Belo Horizonte': 'BH' }[l];
-    return `<polyline points="${valores.map((v, i) => x(i) + ',' + y(v)).join(' ')}" fill="none" stroke="${cor}" stroke-width="${ativo ? 3 : 2}"/>${pontos}${rotulo}
-      <text x="${x(4) + 10}" y="${y(valores[4]) + 4}" fill="${ativo ? '#10243a' : '#55677c'}">${sigla}</text>`;
+function indicadores() {
+  const { lugar, ano } = estado, atual = r(lugar, ano), base = r(lugar, 2016);
+  const nota = texto => ano === 2016 ? 'ano inicial da série' : texto + ' desde 2016';
+  const variacao = (a, b) => `${sinal(a - b)}${dec(Math.abs(100 * (a / b - 1)))}%`;
+  const pontos = (a, b) => `${sinal(a - b)}${dec(Math.abs(a - b))} pontos`;
+  const quarto = lugar === 'BH'
+    ? ['Parte das bolsas de Minas Gerais', a => 100 * r('BH', a).total / r('MG', a).total, v => dec(v) + '%', pontos]
+    : ['Municípios com bolsistas', a => DADOS.cidades[lugar][a], num, (a, b) => `${sinal(a - b)}${num(Math.abs(a - b))}`];
+  [
+    ['Bolsas concedidas', a => r(lugar, a).total, num, variacao, '#eef3fb'],
+    ['Parte em EAD', a => r(lugar, a).ead, v => dec(v) + '%', pontos, 'var(--ead)'],
+    ['Parte integral', a => r(lugar, a).int, v => dec(v) + '%', pontos, 'var(--integral)'],
+    [...quarto, 'var(--presencial)'],
+  ].forEach(([titulo, valor, formato, comparar, cor], i) => {
+    $('k' + i).innerHTML = `<h2>${titulo}</h2><strong>${formato(valor(ano))}</strong>${faisca(ANOS.map(valor), cor)}<p>${nota(comparar(valor(ano), valor(2016)))}</p>`;
+  });
+}
+
+function mapa(w, h) {
+  const { ano, metrica } = estado;
+  const sel = estado.lugar === 'BH' ? 'MG' : estado.lugar;
+  const valor = uf => metrica === 'n' ? r(uf, ano).total : r(uf, ano)[metrica];
+  const formato = v => metrica === 'n' ? curto(v) : dec(v) + '%';
+  const ordem = Object.keys(UFS).sort((a, b) => valor(b) - valor(a));
+  const max = valor(ordem[0]), min = valor(ordem[ordem.length - 1]);
+  // raiz quadrada na quantidade, para SP não apagar os demais
+  const forca = v => { const t = (v - min) / (max - min || 1); return metrica === 'n' ? Math.sqrt(t) : t; };
+  const comLista = w > 340;
+  const lado = Math.min((comLista ? w - 160 : w) / 7, h / 8);
+  const x0 = Math.max(0, ((comLista ? w - 160 : w) - lado * 7) / 2), y0 = (h - lado * 8) / 2;
+  const blocos = Object.entries(UFS).map(([uf, [nome, col, lin]]) => {
+    const t = forca(valor(uf)), x = x0 + col * lado, y = y0 + lin * lado;
+    const tinta = t > 0.55 ? '#08101f' : '#eef3fb';
+    return `<g data-uf="${uf}" tabindex="0" role="button" aria-label="${nome}: ${formato(valor(uf))}" data-dica="${nome}\n${formato(valor(uf))}">
+      <rect x="${x + 1}" y="${y + 1}" width="${lado - 2}" height="${lado - 2}" rx="4" fill="color-mix(in srgb, #b7d6ff ${Math.round(t * 100)}%, #1d3560)" stroke="${uf === sel ? '#ffd34d' : 'none'}" stroke-width="2.5"/>
+      <text x="${x + lado / 2}" y="${y + lado / 2 + 4}" text-anchor="middle" style="fill:${tinta};font-weight:600">${uf}</text></g>`;
   }).join('');
-  $('comparacao').innerHTML = grade + tracos + ANOS.map((a, i) => `<text x="${x(i)}" y="252" text-anchor="middle">${a}</text>`).join('');
-  $('comparacao').setAttribute('aria-label', Object.keys(DADOS).map(l => `${l}: ${ANOS.map(a => a + ' ' + dec(resumo(l, a).pEAD) + '%').join(', ')}`).join('; '));
+  if (!comLista) return blocos;
+  const passo = Math.min(30, (h - 18) / 7);
+  const lista = ordem.slice(0, 7).map((uf, i) => {
+    const y = 26 + i * passo, largura = 140 * valor(uf) / max;
+    return `<text x="${w - 140}" y="${y}">${uf}</text><text x="${w}" y="${y}" text-anchor="end">${formato(valor(uf))}</text>
+      <rect x="${w - 140}" y="${y + 4}" width="${largura}" height="3" rx="1.5" fill="#6da7f0"/>`;
+  }).join('');
+  return blocos + `<text class="fraco" x="${w - 140}" y="9">Maiores estados</text>` + lista;
+}
+
+function evolucao(w, h) {
+  const [[baixo, corBaixo], [cima, corCima]] = DIMENSOES[estado.dim];
+  const serie = ANOS.map(a => r(estado.lugar, a));
+  const max = Math.max(...serie.map(s => s.total)), base = h - 20, util = base - 18;
+  const faixa = w / 5, larg = Math.min(84, faixa * 0.62);
+  $('evolucao').setAttribute('aria-label', serie.map((s, i) => `${ANOS[i]}: ${baixo} ${num(s[baixo])}, ${cima} ${num(s[cima])}`).join('; '));
+  return `<line x1="0" x2="${w}" y1="${base}" y2="${base}" stroke="#2c3e64"/>` + serie.map((s, i) => {
+    const x = i * faixa + (faixa - larg) / 2, hb = util * s[baixo] / max, hc = util * s[cima] / max, ativo = ANOS[i] === estado.ano;
+    const parte = (v, altura, y) => altura > 17 ? `<text x="${x + larg / 2}" y="${y + altura / 2 + 4}" text-anchor="middle" style="fill:#fff">${dec(100 * v / s.total)}%</text>` : '';
+    return `<g data-ano="${ANOS[i]}" data-dica="${ANOS[i]}\n${baixo}: ${num(s[baixo])}\n${cima}: ${num(s[cima])}">
+      <rect x="${i * faixa}" y="0" width="${faixa}" height="${h}" fill="${ativo ? 'rgb(255 255 255 / .06)' : 'transparent'}"/>
+      <rect x="${x}" y="${base - hb}" width="${larg}" height="${hb}" fill="${corBaixo}"/>
+      <rect x="${x}" y="${base - hb - hc - 2}" width="${larg}" height="${hc}" rx="3" fill="${corCima}"/>
+      ${parte(s[baixo], hb, base - hb)}${parte(s[cima], hc, base - hb - hc - 2)}
+      <text x="${x + larg / 2}" y="${base - hb - hc - 7}" text-anchor="middle" style="font-weight:600">${num(s.total)}</text>
+      <text class="${ativo ? '' : 'fraco'}" x="${x + larg / 2}" y="${h - 5}" text-anchor="middle">${ANOS[i]}</text></g>`;
+  }).join('');
+}
+
+function composicao(w, h) {
+  const s = r(estado.lugar, estado.ano);
+  const emLinha = w > h * 1.3;
+  const cw = emLinha ? w / 2 : w, ch = emLinha ? h : h / 2;
+  $('composicao').setAttribute('aria-label', `EAD ${dec(s.ead)}%, presencial ${dec(100 - s.ead)}%, integral ${dec(s.int)}%, parcial ${dec(100 - s.int)}%`);
+  return [['EAD', 'ead', 'var(--ead)', 'var(--presencial)'], ['Integral', 'int', 'var(--integral)', 'var(--parcial)']].map(([nome, campo, cor, resto], i) => {
+    const cx = emLinha ? cw * i + cw / 2 : w / 2, cy = emLinha ? h / 2 - 8 : ch * i + ch / 2 - 7;
+    const raio = Math.max(14, (Math.min(cw - 14, ch - 24) / 2) / 1.13), volta = 2 * Math.PI * raio, arco = volta * s[campo] / 100;
+    const anel = (c, traco, giro) => `<circle cx="${cx}" cy="${cy}" r="${raio}" fill="none" stroke="${c}" stroke-width="${raio * 0.26}" stroke-dasharray="${Math.max(0, traco - 2)} ${volta}" stroke-dashoffset="${-giro}" transform="rotate(-90 ${cx} ${cy})"/>`;
+    return anel(cor, arco, 0) + anel(resto, volta - arco, arco) +
+      `<text x="${cx}" y="${cy + 6}" text-anchor="middle" style="font:600 ${Math.max(12, raio * 0.4)}px var(--num)">${dec(s[campo])}%</text>
+       <text class="fraco" x="${cx}" y="${cy + raio * 1.13 + 15}" text-anchor="middle">${nome}</text>`;
+  }).join('');
+}
+
+function tendencia(w, h) {
+  const { lugar } = estado, cor = '#ffd34d';
+  const lugares = lugar === 'BR' ? ['BR'] : ['BR', lugar];
+  $('legendaTendencia').innerHTML = legenda(lugar === 'BR' ? [['Brasil', cor]] : [[NOME(lugar), cor], ['Brasil', '#7f90ae']]);
+  $('tendencia').setAttribute('aria-label', lugares.map(l => `${NOME(l)}: ${ANOS.map(a => `${a} EAD ${dec(r(l, a).ead)}% integral ${dec(r(l, a).int)}%`).join(', ')}`).join('; '));
+  return [['EAD', 'ead'], ['Integral', 'int']].map(([nome, campo], i) => {
+    const larg = w / 2 - 12, x0 = i * (w / 2 + 6);
+    const todos = lugares.flatMap(l => ANOS.map(a => r(l, a)[campo]));
+    const max = Math.max(...todos), min = Math.min(...todos), faixa = max - min || 1;
+    const x = j => x0 + 18 + j * (larg - 36) / 4, y = v => h - 34 - (h - 68) * (v - min) / faixa;
+    const linhas = lugares.map(l => {
+      const ativo = l === lugar, c = ativo ? cor : '#7f90ae', v = ANOS.map(a => r(l, a)[campo]);
+      return `<polyline points="${v.map((p, j) => x(j) + ',' + y(p)).join(' ')}" fill="none" stroke="${c}" stroke-width="2" ${ativo ? '' : 'stroke-dasharray="4 4"'}/>` +
+        v.map((p, j) => `<circle cx="${x(j)}" cy="${y(p)}" r="${ANOS[j] === estado.ano && ativo ? 5 : 3}" fill="${c}" data-dica="${NOME(l)}, ${ANOS[j]}\n${nome}: ${dec(p)}%"/>`).join('') +
+        (ativo ? [0, 4].map(j => `<text x="${x(j)}" y="${y(v[j]) - 9}" text-anchor="middle">${dec(v[j])}%</text>`).join('') : '');
+    }).join('');
+    return `<text x="${x0}" y="12" style="font-weight:600">${nome}</text>${linhas}
+      <text class="fraco" x="${x(0)}" y="${h - 5}" text-anchor="middle">2016</text><text class="fraco" x="${x(4)}" y="${h - 5}" text-anchor="middle">2020</text>`;
+  }).join('');
+}
+
+function ranking(w, h) {
+  const chave = estado.lugar === 'BH' ? 'MG' : estado.lugar;
+  const lista = DADOS.ranking[chave][estado.ano];
+  const passo = h / 8, nomes = Math.min(170, w * 0.4), util = w - nomes - 56, max = lista[0][2];
+  $('tituloCidades').textContent = `Cidades com mais bolsas, ${NOME(chave)}`;
+  $('ranking').setAttribute('aria-label', lista.map(c => `${c[0]}: ${num(c[2])}`).join('; '));
+  return lista.map(([nome, uf, total, ead], i) => {
+    const y = i * passo, alt = Math.min(14, passo * 0.62), meio = y + passo / 2;
+    const lp = util * (total - ead) / max, le = util * ead / max;
+    const marcada = estado.lugar === 'BH' && nome === 'Belo Horizonte';
+    return `<g data-dica="${nome} (${uf})\nPresencial: ${num(total - ead)}\nEAD: ${num(ead)}">
+      <rect x="0" y="${y}" width="${w}" height="${passo}" fill="${marcada ? 'rgb(255 211 77 / .14)' : 'transparent'}"/>
+      <text x="4" y="${meio + 4}">${chave === 'BR' ? `${nome} (${uf})` : nome}</text>
+      <rect x="${nomes}" y="${meio - alt / 2}" width="${lp}" height="${alt}" fill="var(--presencial)"/>
+      <rect x="${nomes + lp + 1}" y="${meio - alt / 2}" width="${le}" height="${alt}" rx="2" fill="var(--ead)"/>
+      <text x="${nomes + lp + le + 7}" y="${meio + 4}">${num(total)}</text></g>`;
+  }).join('');
 }
 
 function desenhar() {
-  const lugar = escolha('lugar'), ano = Number(escolha('ano'));
-  const serie = ANOS.map(a => resumo(lugar, a));
-  const atual = serie[ANOS.indexOf(ano)], base = serie[0];
-  const em = lugar === 'Brasil' ? 'No Brasil' : lugar === 'Minas Gerais' ? 'Em Minas Gerais' : 'Em Belo Horizonte';
-
-  $('frase').textContent = ano === 2016
-    ? `${em}, em 2016 o EAD era ${dec(base.pEAD)}% das bolsas e as integrais, ${dec(base.pIntegral)}%.`
-    : `${em}, o EAD ${atual.pEAD >= base.pEAD ? 'subiu' : 'caiu'} de ${dec(base.pEAD)}% para ${dec(atual.pEAD)}% das bolsas entre 2016 e ${ano}.`;
-
-  const comparar = texto => ano === 2016 ? 'ano inicial da série' : texto;
-  $('indicadores').innerHTML = [
-    [`Bolsas em ${ano}`, num(atual.total), comparar(`${sinal(100 * (atual.total / base.total - 1))}% em relação a 2016`)],
-    [`Parte em EAD`, dec(atual.pEAD) + '%', comparar(`${sinal(atual.pEAD - base.pEAD)} pontos em relação a 2016`)],
-    [`Parte integral`, dec(atual.pIntegral) + '%', comparar(`${sinal(atual.pIntegral - base.pIntegral)} pontos em relação a 2016`)],
-  ].map(([nome, valor, nota]) => `<div><p>${nome}</p><strong>${valor}</strong><p>${nota}</p></div>`).join('');
-
-  empilhado($('modalidade'), serie, 'Presencial', 'EAD', 'var(--presencial)', 'var(--ead)', ano);
-  empilhado($('tipo'), serie, 'Integral', 'Parcial', 'var(--integral)', 'var(--parcial)', ano);
-  linhas(lugar, ano);
-
-  $('tituloCruzamento').textContent = `Modalidade por tipo em ${ano}`;
-  $('cruzamento').innerHTML = '<tr><th></th><th>Integral</th><th>Parcial</th></tr>' + ['Presencial', 'EAD'].map(m =>
-    `<tr><th>${m}</th>${['Integral', 'Parcial'].map(t => {
-      const n = atual.cruz[`${m}|${t}`] || 0, p = 100 * n / atual.total;
-      return `<td class="cor" style="--peso:${(p * 0.45).toFixed(0)}%">${num(n)}<small>${dec(p)}%</small></td>`;
-    }).join('')}</tr>`).join('');
-
-  $('tabela').innerHTML = '<tr><th>Ano</th><th>Bolsas</th><th>Presencial</th><th>EAD</th><th>Integral</th><th>Parcial</th></tr>' +
-    serie.map((r, i) => `<tr><td>${ANOS[i]}</td>${['total', 'Presencial', 'EAD', 'Integral', 'Parcial'].map(c => `<td>${num(r[c])}</td>`).join('')}</tr>`).join('');
+  const { lugar, ano, metrica, dim } = estado;
+  $('titulo').textContent = `${NOME(lugar)} em ${ano}`;
+  for (const [atributo, valor] of [['lugar', lugar], ['ano', String(ano)], ['metrica', metrica], ['dim', dim]])
+    document.querySelectorAll(`button[data-${atributo}]`).forEach(b => b.setAttribute('aria-pressed', b.dataset[atributo] === valor));
+  $('estado').value = ['BR', 'MG', 'BH'].includes(lugar) ? '' : lugar;
+  $('legendaEvolucao').innerHTML = legenda(DIMENSOES[dim]);
+  $('tituloComposicao').textContent = `Composição em ${ano}`;
+  $('legendaComposicao').innerHTML = legenda([...DIMENSOES.mod, ...DIMENSOES.tipo]);
+  indicadores();
+  desenho('mapa', mapa);
+  desenho('evolucao', evolucao);
+  desenho('composicao', composicao);
+  desenho('tendencia', tendencia);
+  desenho('ranking', ranking);
 }
 
-document.querySelector('.filtros').addEventListener('change', desenhar);
-document.querySelector('main').addEventListener('click', e => {
-  const barra = e.target.closest('[data-ano]');
-  if (!barra) return;
-  document.querySelector(`input[name=ano][value="${barra.dataset.ano}"]`).checked = true;
+$('anos').innerHTML = ANOS.map(a => `<button data-ano="${a}">${a}</button>`).join('');
+$('estado').innerHTML = '<option value="">Outro estado…</option>' +
+  Object.entries(UFS).filter(([uf]) => uf !== 'MG').sort((a, b) => a[1][0].localeCompare(b[1][0])).map(([uf, [nome]]) => `<option value="${uf}">${nome}</option>`).join('');
+
+function escolher(alvo) {
+  const e = alvo.closest('[data-lugar], [data-ano], [data-metrica], [data-dim], [data-uf]');
+  if (!e) return;
+  const d = e.dataset;
+  if (d.uf) estado.lugar = estado.lugar === d.uf ? 'BR' : d.uf;
+  if (d.lugar) estado.lugar = d.lugar;
+  if (d.ano) estado.ano = Number(d.ano);
+  if (d.metrica) estado.metrica = d.metrica;
+  if (d.dim) estado.dim = d.dim;
+  $('dica').hidden = true;
   desenhar();
+  if (d.uf) document.querySelector(`[data-uf="${d.uf}"]`)?.focus({ preventScroll: true });
+}
+document.addEventListener('click', ev => escolher(ev.target));
+document.addEventListener('keydown', ev => {
+  if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.dataset?.uf) { ev.preventDefault(); escolher(ev.target); }
 });
+$('estado').addEventListener('change', ev => { if (ev.target.value) { estado.lugar = ev.target.value; desenhar(); } });
+
+document.addEventListener('pointermove', ev => {
+  const e = ev.target.closest('[data-dica]'), dica = $('dica');
+  dica.hidden = !e;
+  if (!e) return;
+  dica.textContent = e.dataset.dica;
+  dica.style.left = Math.min(ev.clientX + 12, innerWidth - dica.offsetWidth - 8) + 'px';
+  dica.style.top = Math.min(ev.clientY + 12, innerHeight - dica.offsetHeight - 8) + 'px';
+});
+
+$('verTabela').addEventListener('click', () => {
+  $('tituloTabela').textContent = NOME(estado.lugar);
+  $('tabela').innerHTML = '<tr><th>Ano</th><th>Bolsas</th><th>Presencial</th><th>EAD</th><th>Integral</th><th>Parcial</th></tr>' +
+    ANOS.map(a => { const s = r(estado.lugar, a); return `<tr><th>${a}</th>${['total', 'Presencial', 'EAD', 'Integral', 'Parcial'].map(c => `<td>${num(s[c])}</td>`).join('')}</tr>`; }).join('');
+  $('janela').showModal();
+});
+
+let pendente;
+addEventListener('resize', () => { cancelAnimationFrame(pendente); pendente = requestAnimationFrame(desenhar); });
 desenhar();
 </script>
 </html>

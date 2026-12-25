@@ -26,7 +26,9 @@ A série completa está em [`dados/tratado/indicadores.csv`](dados/tratado/indic
 
 ## Relatório com filtros
 
-Abra [`relatorio.html`](relatorio.html) no navegador, depois de baixar o repositório. É um painel com filtros por lugar e ano, indicadores, composição por modalidade e tipo e comparação entre os três lugares, sem precisar de internet.
+Abra [`relatorio.html`](relatorio.html) no navegador, depois de baixar o repositório. É um dashboard de tela única, sem precisar de internet: filtros por lugar e ano, indicadores com tendência, mapa em blocos dos estados, evolução e composição por modalidade e tipo, comparação com o Brasil e ranking de cidades. Além de Brasil, MG e BH, ele permite explorar os demais estados.
+
+![Dashboard com Belo Horizonte em 2020](imagens/dashboard.jpg)
 
 ## Versão Power BI (pendente)
 

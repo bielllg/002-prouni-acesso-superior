@@ -12,6 +12,7 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 BRUTO = RAIZ / "dados" / "bruto"
 SAIDA = RAIZ / "dados" / "tratado" / "bolsas.csv"
+NOMES = SAIDA.with_name("municipios.csv")
 
 ARQUIVOS = {
     2016: "pda-prouni-2016.csv",
@@ -54,7 +55,14 @@ def coluna(linha, *nomes):
     raise KeyError(nomes)
 
 
-def tratar(ano, linhas):
+def nome_exibicao(grafias):
+    """Prefere a grafia com acento e põe em maiúsculas só o início das palavras."""
+    nome = sorted(grafias, key=lambda g: (g.isascii(), g))[0]
+    palavras = [p if p in ("de", "do", "da", "dos", "das", "e") else p[:1].upper() + p[1:] for p in nome.lower().split()]
+    return " ".join(palavras)
+
+
+def tratar(ano, linhas, grafias):
     """Conta bolsas por (ano, uf, município, modalidade, tipo). Valor desconhecido interrompe."""
     contagem = collections.Counter()
     vazias = 0
@@ -63,7 +71,9 @@ def tratar(ano, linhas):
             vazias += 1
             continue
         uf = normalizar(coluna(linha, "SIGLA_UF_BENEFICIARIO_BOLSA", "UF_BENEFICIARIO"))
-        municipio = normalizar(coluna(linha, "MUNICIPIO_BENEFICIARIO_BOLSA", "MUNICIPIO_BENEFICIARIO"))
+        original = coluna(linha, "MUNICIPIO_BENEFICIARIO_BOLSA", "MUNICIPIO_BENEFICIARIO")
+        municipio = normalizar(original)
+        grafias[(uf, municipio)].add(" ".join(original.split()))
         assert linha["ANO_CONCESSAO_BOLSA"] == str(ano), (ano, linha["ANO_CONCESSAO_BOLSA"])
         assert len(uf) == 2 and municipio, (ano, uf, municipio)
         chave = (
@@ -77,9 +87,10 @@ def tratar(ano, linhas):
 
 def main():
     total = collections.Counter()
+    grafias = collections.defaultdict(set)
     for ano, nome in ARQUIVOS.items():
         linhas = list(ler(BRUTO / nome))
-        contagem, vazias = tratar(ano, linhas)
+        contagem, vazias = tratar(ano, linhas, grafias)
         assert sum(contagem.values()) + vazias == len(linhas), ano
         print(f"{ano}: {len(linhas)} linhas lidas, {vazias} vazias, {sum(contagem.values())} bolsas")
         total += contagem
@@ -89,6 +100,11 @@ def main():
         escritor = csv.writer(f)
         escritor.writerow(["ano", "uf", "municipio", "modalidade", "tipo_bolsa", "bolsas"])
         escritor.writerows([*chave, n] for chave, n in sorted(total.items()))
+
+    with NOMES.open("w", encoding="utf-8", newline="") as f:
+        escritor = csv.writer(f)
+        escritor.writerow(["uf", "municipio", "nome"])
+        escritor.writerows([uf, municipio, nome_exibicao(g)] for (uf, municipio), g in sorted(grafias.items()))
 
     with SAIDA.open(encoding="utf-8", newline="") as f:
         assert sum(int(r["bolsas"]) for r in csv.DictReader(f)) == sum(total.values())
