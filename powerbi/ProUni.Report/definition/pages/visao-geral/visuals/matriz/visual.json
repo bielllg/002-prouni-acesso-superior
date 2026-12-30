@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "matriz",
+  "position": {
+    "x": 864,
+    "y": 196,
+    "z": 0,
+    "width": 396,
+    "height": 252,
+    "tabOrder": 9
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "bolsas"
+                    }
+                  },
+                  "Property": "modalidade"
+                }
+              },
+              "queryRef": "bolsas.modalidade",
+              "nativeQueryRef": "modalidade"
+            }
+          ]
+        },
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "bolsas"
+                    }
+                  },
+                  "Property": "tipo_bolsa"
+                }
+              },
+              "queryRef": "bolsas.tipo_bolsa",
+              "nativeQueryRef": "tipo_bolsa"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "bolsas"
+                    }
+                  },
+                  "Property": "Bolsas"
+                }
+              },
+              "queryRef": "bolsas.Bolsas",
+              "nativeQueryRef": "Bolsas"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Modalidade por tipo no ano'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Matriz de bolsas por modalidade e tipo no ano escolhido'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,7 +1,7 @@
 -- Tabela do modelo: bolsas (dados/tratado/bolsas.csv). Crie uma medida por vez, na ordem.
 -- Não testadas no Power BI: confira com a tabela do GUIA.md.
 
-Bolsas = SUM ( bolsas[bolsas] )
+Bolsas = SUM ( bolsas[quantidade] )
 
 % EAD =
 DIVIDE (
@@ -28,10 +28,10 @@ Integral: pontos desde 2016 =
 -- Para o gráfico que compara os três lugares (ignoram o filtro de lugar).
 
 % EAD Brasil =
-CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[uf], bolsas[municipio] ) )
+CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[uf], bolsas[municipio], bolsas[cidade] ) )
 
 % EAD Minas Gerais =
-CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[municipio] ), bolsas[uf] = "MG" )
+CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[municipio], bolsas[cidade] ), bolsas[uf] = "MG" )
 
 % EAD Belo Horizonte =
-CALCULATE ( [% EAD], bolsas[uf] = "MG", bolsas[municipio] = "BELO HORIZONTE" )
+CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[cidade] ), bolsas[uf] = "MG", bolsas[municipio] = "BELO HORIZONTE" )

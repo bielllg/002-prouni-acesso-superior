@@ -4,6 +4,15 @@
 
 Como a participação do EAD e das bolsas integrais e parciais concedidas pelo ProUni mudou no Brasil, em Minas Gerais e em Belo Horizonte entre 2016 e 2020?
 
+## Descobertas principais
+
+1. **Menos bolsas:** o total caiu 30,3% entre 2016 e 2020, e a maior parte da queda veio em 2020.
+2. **A queda foi no presencial:** as bolsas presenciais caíram 41,0% enquanto as de EAD cresceram 12,5%.
+3. **A fatia integral subiu, o número não:** as parciais caíram 55,9% e as integrais, 16,9%.
+4. **Belo Horizonte perdeu mais:** −46,6%, contra −24,8% em Minas Gerais e −30,3% no Brasil.
+
+![Tela de descobertas do dashboard](imagens/descobertas.png)
+
 ## Resultados
 
 Entre 2016 e 2020, nos três recortes, o total de bolsas caiu e a participação do EAD e das bolsas integrais subiu.
@@ -26,8 +35,9 @@ A série completa está em [`dados/tratado/indicadores.csv`](dados/tratado/indic
 
 ## Relatório com filtros
 
-Abra [`relatorio.html`](relatorio.html) no navegador, depois de baixar o repositório. É um dashboard que funciona sem internet, com três telas no menu lateral:
+Abra [`relatorio.html`](relatorio.html) no navegador, depois de baixar o repositório. É um dashboard que funciona sem internet, com quatro telas no menu lateral:
 
+- **Descobertas:** as quatro mudanças principais, cada uma com um atalho para o painel.
 - **Visão geral:** indicadores com tendência, bolsas por ano, composição, comparação entre Brasil, MG e BH e maiores estados.
 - **Estados e cidades:** mapa em blocos, mapa de calor por estado e ano e ranking de cidades.
 - **Dados:** série completa do lugar escolhido, com exportação em CSV.
@@ -36,9 +46,9 @@ Há filtros por lugar e ano e tema claro ou escuro.
 
 ![Visão geral do dashboard, Brasil em 2020](imagens/dashboard.png)
 
-## Versão Power BI (pendente)
+## Versão Power BI (falta conferir)
 
-O roteiro, as medidas DAX e o tema estão em [`powerbi/`](powerbi/GUIA.md). O arquivo `.pbix` ainda não foi montado.
+[`powerbi/ProUni.pbip`](powerbi/GUIA.md) é um projeto com três páginas, medidas DAX e tema, gerado por `src/powerbi.py`. Ainda **não foi aberto** no Power BI Desktop, então não há print nem `.pbix`. O passo a passo está no [guia](powerbi/GUIA.md).
 
 ## De onde vieram os dados
 
@@ -57,6 +67,7 @@ pip install -r requirements.txt
 python src/tratar.py
 python src/analise.py
 python src/relatorio.py
+python src/powerbi.py
 ```
 
 Sem os arquivos originais, `python src/analise.py` roda sozinho a partir de `dados/tratado/bolsas.csv`.
@@ -93,7 +104,7 @@ As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/
 
 - Conferir os totais com outra fonte oficial.
 - Publicar o relatório como site.
-- Montar e conferir a versão Power BI.
+- Abrir e conferir a versão Power BI.
 - Análise por curso, por habitante (IBGE) e por perfil dos beneficiários.
 
 ## Uso de IA

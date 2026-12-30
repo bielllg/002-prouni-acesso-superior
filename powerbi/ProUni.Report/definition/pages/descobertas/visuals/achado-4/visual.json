@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "achado-4",
+  "position": {
+    "x": 646,
+    "y": 394,
+    "z": 0,
+    "width": 610,
+    "height": 278,
+    "tabOrder": 4
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Belo Horizonte perdeu mais",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "color": "#161b33",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "−46,6%",
+                    "textStyle": {
+                      "fontSize": "34pt",
+                      "color": "#ea7a0c",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "em bolsas em BH",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#69718c"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "A queda em BH foi maior que em Minas Gerais (−24,8%) e no Brasil (−30,3%). Em 2020, o EAD era 20,4% das bolsas na cidade, contra 32,3% no país.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#161b33"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

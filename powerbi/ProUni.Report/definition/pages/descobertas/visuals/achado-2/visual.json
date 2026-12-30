@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "achado-2",
+  "position": {
+    "x": 646,
+    "y": 104,
+    "z": 0,
+    "width": 610,
+    "height": 278,
+    "tabOrder": 2
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "A queda foi no ensino presencial",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "color": "#161b33",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "−41,0%",
+                    "textStyle": {
+                      "fontSize": "34pt",
+                      "color": "#3b6ef5",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "em bolsas presenciais",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#69718c"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Enquanto isso, o EAD cresceu 12,5%. A fatia do EAD passou de 20,0% para 32,3% e subiu em 25 dos 27 estados.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#161b33"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

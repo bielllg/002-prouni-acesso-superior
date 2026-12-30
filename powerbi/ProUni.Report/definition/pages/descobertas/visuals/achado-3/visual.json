@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "achado-3",
+  "position": {
+    "x": 24,
+    "y": 394,
+    "z": 0,
+    "width": 610,
+    "height": 278,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "A fatia integral subiu, o número não",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "color": "#161b33",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "−55,9%",
+                    "textStyle": {
+                      "fontSize": "34pt",
+                      "color": "#0fa678",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "em bolsas parciais",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#69718c"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "As integrais passaram de 65,8% para 78,4% das bolsas porque as parciais caíram muito mais. As integrais também caíram, 16,9%.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#161b33"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "achado-1",
+  "position": {
+    "x": 24,
+    "y": 104,
+    "z": 0,
+    "width": 610,
+    "height": 278,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "textbox",
+    "drillFilterOtherVisuals": true,
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "O ProUni concedeu menos bolsas",
+                    "textStyle": {
+                      "fontSize": "14pt",
+                      "color": "#161b33",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "−30,3%",
+                    "textStyle": {
+                      "fontSize": "34pt",
+                      "color": "#3b6ef5",
+                      "fontWeight": "bold"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "no total de bolsas",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#69718c"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "De 239.262 em 2016 para 166.830 em 2020. A maior parte da queda veio em 2020, com −26,0% sobre 2019.",
+                    "textStyle": {
+                      "fontSize": "12pt",
+                      "color": "#161b33"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

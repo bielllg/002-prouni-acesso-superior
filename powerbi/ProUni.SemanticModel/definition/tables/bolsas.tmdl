@@ -1,0 +1,94 @@
+table bolsas
+
+	measure 'Bolsas' =
+			SUM ( bolsas[quantidade] )
+		formatString: #,0
+
+	measure '% EAD' =
+			DIVIDE (
+			    CALCULATE ( [Bolsas], KEEPFILTERS ( bolsas[modalidade] = "EAD" ) ),
+			    CALCULATE ( [Bolsas], REMOVEFILTERS ( bolsas[modalidade] ) )
+			)
+		formatString: 0.0%
+
+	measure '% Integral' =
+			DIVIDE (
+			    CALCULATE ( [Bolsas], KEEPFILTERS ( bolsas[tipo_bolsa] = "Integral" ) ),
+			    CALCULATE ( [Bolsas], REMOVEFILTERS ( bolsas[tipo_bolsa] ) )
+			)
+		formatString: 0.0%
+
+	measure 'Variação desde 2016' =
+			VAR Base = CALCULATE ( [Bolsas], bolsas[ano] = 2016 )
+			RETURN DIVIDE ( [Bolsas] - Base, Base )
+		formatString: +0.0%;-0.0%;0.0%
+
+	measure 'EAD: pontos desde 2016' =
+			100 * ( [% EAD] - CALCULATE ( [% EAD], bolsas[ano] = 2016 ) )
+		formatString: +0.0;-0.0;0.0
+
+	measure 'Integral: pontos desde 2016' =
+			100 * ( [% Integral] - CALCULATE ( [% Integral], bolsas[ano] = 2016 ) )
+		formatString: +0.0;-0.0;0.0
+
+	measure '% EAD Brasil' =
+			CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[uf], bolsas[municipio], bolsas[cidade] ) )
+		formatString: 0.0%
+
+	measure '% EAD Minas Gerais' =
+			CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[municipio], bolsas[cidade] ), bolsas[uf] = "MG" )
+		formatString: 0.0%
+
+	measure '% EAD Belo Horizonte' =
+			CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[cidade] ), bolsas[uf] = "MG", bolsas[municipio] = "BELO HORIZONTE" )
+		formatString: 0.0%
+
+	column ano
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: ano
+
+	column uf
+		dataType: string
+		summarizeBy: none
+		sourceColumn: uf
+
+	column municipio
+		dataType: string
+		summarizeBy: none
+		sourceColumn: municipio
+
+	column cidade
+		dataType: string
+		summarizeBy: none
+		sourceColumn: cidade
+
+	column modalidade
+		dataType: string
+		summarizeBy: none
+		sourceColumn: modalidade
+
+	column tipo_bolsa
+		dataType: string
+		summarizeBy: none
+		sourceColumn: tipo_bolsa
+
+	column quantidade
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: quantidade
+
+	partition bolsas = m
+		mode: import
+		source =
+				let
+				    Bolsas = Table.PromoteHeaders(Csv.Document(File.Contents(PastaDados & "\bolsas.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]),
+				    Nomes = Table.PromoteHeaders(Csv.Document(File.Contents(PastaDados & "\municipios.csv"), [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true]),
+				    Junta = Table.NestedJoin(Bolsas, {"uf", "municipio"}, Nomes, {"uf", "municipio"}, "n", JoinKind.LeftOuter),
+				    Abre = Table.ExpandTableColumn(Junta, "n", {"nome"}, {"cidade"}),
+				    Renomeia = Table.RenameColumns(Abre, {{"bolsas", "quantidade"}}),
+				    Tipos = Table.TransformColumnTypes(Renomeia, {{"ano", Int64.Type}, {"uf", type text}, {"municipio", type text}, {"cidade", type text}, {"modalidade", type text}, {"tipo_bolsa", type text}, {"quantidade", Int64.Type}})
+				in
+				    Tipos

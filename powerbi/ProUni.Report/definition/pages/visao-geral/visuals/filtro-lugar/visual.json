@@ -1,0 +1,82 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "filtro-lugar",
+  "position": {
+    "x": 700,
+    "y": 12,
+    "z": 0,
+    "width": 300,
+    "height": 60,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "slicer",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "bolsas"
+                    }
+                  },
+                  "Property": "uf"
+                }
+              },
+              "queryRef": "bolsas.uf",
+              "nativeQueryRef": "uf"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "bolsas"
+                    }
+                  },
+                  "Property": "cidade"
+                }
+              },
+              "queryRef": "bolsas.cidade",
+              "nativeQueryRef": "cidade"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Escolha do estado e da cidade'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

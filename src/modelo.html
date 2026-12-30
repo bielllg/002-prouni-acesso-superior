@@ -48,7 +48,7 @@
 
   .grade { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; }
   .cartao { min-width: 0; padding: 16px 18px; background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; box-shadow: var(--sombra); }
-  .c3 { grid-column: span 3; } .c4 { grid-column: span 4; } .c5 { grid-column: span 5; } .c7 { grid-column: span 7; } .c8 { grid-column: span 8; } .c12 { grid-column: span 12; }
+  .c3 { grid-column: span 3; } .c4 { grid-column: span 4; } .c5 { grid-column: span 5; } .c6 { grid-column: span 6; } .c7 { grid-column: span 7; } .c8 { grid-column: span 8; } .c12 { grid-column: span 12; }
   .cab { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
   h2 { font-size: 15px; font-weight: 650; }
   .legenda { display: flex; flex-wrap: wrap; gap: 14px; color: var(--fraca); font-size: 12px; }
@@ -93,10 +93,22 @@
   #maiores button { padding: 0; }
   .escala { display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--fraca); font-size: 12px; }
   .escala span { width: 130px; height: 8px; border-radius: 9px; background: linear-gradient(90deg, color-mix(in srgb, var(--azul) 10%, var(--cartao)), var(--azul)); }
+  .achado { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: center; padding: 22px; }
+  .achado h2 { font-size: 17px; line-height: 1.3; }
+  .achado strong { display: block; margin-top: 10px; font-size: 40px; line-height: 1.05; letter-spacing: -.02em; }
+  .achado .medida { color: var(--fraca); font-size: 12px; }
+  .achado .texto { margin: 10px 0 14px; font-size: 13.5px; }
+  .achado ul { list-style: none; display: grid; gap: 10px; }
+  .achado li { display: grid; grid-template-columns: 96px minmax(0, 1fr) 62px; align-items: center; gap: 8px; font-size: 12px; color: var(--fraca); }
+  .achado li b { color: var(--tinta); text-align: right; font-variant-numeric: tabular-nums; }
+  .achado li .barra { height: 10px; min-width: 0; }
+  .ressalva { color: var(--fraca); font-size: 12px; }
   #dica { position: fixed; z-index: 9; pointer-events: none; padding: 8px 11px; border-radius: 10px; background: #161b33; color: #fff; font-size: 12px; white-space: pre; box-shadow: 0 8px 24px rgb(0 0 0 / .25); }
 
-  @media (max-width: 1180px) { .c3 { grid-column: span 6; } .c4, .c5, .c7, .c8 { grid-column: span 12; } }
+  @media (max-width: 1180px) { .c3 { grid-column: span 6; } .c4, .c5, .c6, .c7, .c8 { grid-column: span 12; } }
+  @media (max-width: 1400px) { .achado { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
   @media (max-width: 800px) {
+    .achado { grid-template-columns: minmax(0, 1fr); }
     .app { display: block; }
     aside { position: static; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; padding: 12px; }
     .marca { padding: 0 8px 0 0; }
@@ -110,6 +122,7 @@
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ideia" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 1 3.500 10.900c-.7.600-1 1.200-1 2.100h-5c0-.9-.3-1.500-1-2.100A6 6 0 0 1 12 3z"/></symbol>
   <symbol id="i-geral" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></symbol>
   <symbol id="i-mapa" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></symbol>
   <symbol id="i-tabela" viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 10h16M10 10v9"/></symbol>
@@ -124,6 +137,7 @@
   <aside>
     <div class="marca"><svg class="icone" aria-hidden="true"><use href="#i-bolsa"/></svg>ProUni</div>
     <nav aria-label="Telas">
+      <button data-tela="descobertas"><svg class="icone"><use href="#i-ideia"/></svg>Descobertas</button>
       <button data-tela="geral"><svg class="icone"><use href="#i-geral"/></svg>Visão geral</button>
       <button data-tela="estados"><svg class="icone"><use href="#i-mapa"/></svg>Estados e cidades</button>
       <button data-tela="dados"><svg class="icone"><use href="#i-tabela"/></svg>Dados</button>
@@ -145,7 +159,12 @@
       </div>
     </header>
 
-    <div class="grade" data-vista="geral">
+    <div class="grade" data-vista="descobertas" hidden>
+      <div class="c12 grade" id="achados"></div>
+      <p class="c12 ressalva">Comparação entre 2016 e 2020. Mostram o que mudou, não por quê. Os totais ainda não foram comparados com outra fonte.</p>
+    </div>
+
+    <div class="grade" data-vista="geral" hidden>
       <article class="cartao kpi c3" id="k0"></article><article class="cartao kpi c3" id="k1"></article>
       <article class="cartao kpi c3" id="k2"></article><article class="cartao kpi c3" id="k3"></article>
 
@@ -209,9 +228,9 @@ const UFS = {
   RR: ['Roraima', 1, 0], RS: ['Rio Grande do Sul', 2, 7], SC: ['Santa Catarina', 2, 6], SE: ['Sergipe', 5, 3], SP: ['São Paulo', 3, 5],
   TO: ['Tocantins', 3, 2],
 };
-const TELAS = { geral: 'Visão geral', estados: 'Estados e cidades', dados: 'Dados' };
+const TELAS = { descobertas: 'Descobertas', geral: 'Visão geral', estados: 'Estados e cidades', dados: 'Dados' };
 const NOME = l => l === 'BR' ? 'Brasil' : l === 'BH' ? 'Belo Horizonte' : UFS[l][0];
-const estado = { tela: 'geral', lugar: 'BR', ano: 2020, dim: 'mod', campo: 'ead', metrica: 'n' };
+const estado = { tela: location.hash.slice(1) in TELAS ? location.hash.slice(1) : 'descobertas', lugar: 'BR', ano: 2020, dim: 'mod', campo: 'ead', metrica: 'n' };
 
 const $ = id => document.getElementById(id);
 const num = v => Math.round(v).toLocaleString('pt-BR');
@@ -424,16 +443,29 @@ function tabela() {
     linhasTabela().map(l => `<tr class="${l[0] === String(estado.ano) ? 'marcada' : ''}">${l.map((v, i) => `<td class="${i ? '' : 'esq'}">${v}</td>`).join('')}</tr>`).join('');
 }
 
+function achados() {
+  $('achados').innerHTML = DADOS.descobertas.map((d, i) => {
+    const max = Math.max(...d.barras.map(b => b[1]));
+    return `<article class="cartao achado c6"><div><h2>${d.titulo}</h2><strong>${d.numero}</strong><span class="medida">${d.medida}</span>
+      <p class="texto">${d.texto}</p><button class="botao" data-ir="${i}">Ver no painel →</button></div>
+      <ul>${d.barras.map(([rotulo, valor, texto, cor]) => `<li><span>${rotulo}</span><div class="barra"><div style="width:${100 * valor / max}%;background:var(--${cor})"></div></div><b>${texto}</b></li>`).join('')}</ul></article>`;
+  }).join('');
+}
+
 function desenhar() {
   const { tela, lugar, ano } = estado;
   $('titulo').textContent = TELAS[tela];
-  $('subtitulo').textContent = `${NOME(lugar)}, ${ano}`;
+  const fixa = tela === 'descobertas';
+  $('subtitulo').textContent = fixa ? 'O que mudou no ProUni no Brasil entre 2016 e 2020' : `${NOME(lugar)}, ${ano}`;
+  $('lugar').hidden = $('anos').hidden = fixa;
   document.querySelectorAll('[data-vista]').forEach(v => v.hidden = v.dataset.vista !== tela);
   document.querySelectorAll('nav button').forEach(b => b.dataset.tela === tela ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
   for (const chave of ['ano', 'dim', 'campo', 'metrica'])
     document.querySelectorAll(`button[data-${chave}]`).forEach(b => b.setAttribute('aria-pressed', b.dataset[chave] === String(estado[chave])));
   $('lugar').value = lugar;
-  if (tela === 'geral') {
+  if (fixa) {
+    achados();
+  } else if (tela === 'geral') {
     indicadores();
     $('legendaBarras').innerHTML = legenda(DIMENSOES[estado.dim]);
     $('tituloRosca').textContent = `Composição em ${ano}`;
@@ -456,10 +488,11 @@ $('lugar').innerHTML = [['BR', 'Brasil'], ['MG', 'Minas Gerais'], ['BH', 'Belo H
 $('lugar').addEventListener('change', ev => { estado.lugar = ev.target.value; desenhar(); });
 
 function escolher(alvo) {
-  const e = alvo.closest('[data-tela], [data-ano], [data-dim], [data-campo], [data-metrica], [data-uf]');
+  const e = alvo.closest('[data-tela], [data-ano], [data-dim], [data-campo], [data-metrica], [data-uf], [data-ir]');
   if (!e) return;
   const d = e.dataset;
   if (d.tela) estado.tela = d.tela;
+  if (d.ir) { Object.assign(estado, DADOS.descobertas[d.ir].ir); scrollTo(0, 0); }
   if (d.ano) estado.ano = Number(d.ano);
   if (d.dim) estado.dim = d.dim;
   if (d.campo) estado.campo = d.campo;

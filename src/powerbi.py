@@ -1,0 +1,279 @@
+"""Gera o projeto do Power BI (powerbi/ProUni.pbip) a partir das medidas, do tema e dos dados tratados.
+
+Uso (na pasta do projeto): python src/powerbi.py
+Atenção: sobrescreve powerbi/ProUni.Report e powerbi/ProUni.SemanticModel.
+"""
+import csv
+import json
+import shutil
+
+from analise import ENTRADA, RAIZ, descobertas
+
+PASTA = RAIZ / "powerbi"
+MODELO = PASTA / "ProUni.SemanticModel"
+RELATORIO = PASTA / "ProUni.Report"
+ESQUEMA = "https://developer.microsoft.com/json-schemas/fabric/"
+COLUNAS = {"ano": "int64", "uf": "string", "municipio": "string", "cidade": "string",
+           "modalidade": "string", "tipo_bolsa": "string", "quantidade": "int64"}
+CORES = {"Presencial": "#3b6ef5", "EAD": "#f26b2c", "Integral": "#7c5cfc", "Parcial": "#0fa678"}
+TINTA, FRACA = "#161b33", "#69718c"
+
+
+def gravar(caminho, conteudo):
+    caminho.parent.mkdir(parents=True, exist_ok=True)
+    if not isinstance(conteudo, str):
+        conteudo = json.dumps(conteudo, ensure_ascii=False, indent=2) + "\n"
+    caminho.write_text(conteudo, encoding="utf-8", newline="\n")
+
+
+# ---------------- modelo semântico (TMDL) ----------------
+
+def medidas():
+    """Lê powerbi/medidas.dax: um bloco por medida, separados por linha em branco."""
+    linhas = [l for l in (PASTA / "medidas.dax").read_text(encoding="utf-8").splitlines() if not l.startswith("--")]
+    saida = {}
+    for bloco in "\n".join(linhas).split("\n\n"):
+        if bloco.strip():
+            nome, expressao = bloco.strip().split("=", 1)
+            saida[nome.strip()] = expressao.strip("\n ")
+    return saida
+
+
+def formato(nome):
+    if "pontos" in nome:
+        return "+0.0;-0.0;0.0"
+    if nome.startswith("Variação"):
+        return "+0.0%;-0.0%;0.0%"
+    return "0.0%" if nome.startswith("%") else "#,0"
+
+
+def csv_m(arquivo):
+    return (f'Table.PromoteHeaders(Csv.Document(File.Contents(PastaDados & "\\{arquivo}"), '
+            '[Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]), [PromoteAllScalars=true])')
+
+
+def modelo(dax):
+    pasta = MODELO / "definition"
+    gravar(MODELO / "definition.pbism", {
+        "$schema": ESQUEMA + "item/semanticModel/definitionProperties/1.0.0/schema.json", "version": "4.2", "settings": {}})
+    gravar(pasta / "database.tmdl", "database\n\tcompatibilityLevel: 1567\n")
+    gravar(pasta / "model.tmdl", "model Model\n\tculture: pt-BR\n\tdefaultPowerBIDataSourceVersion: powerBI_V3\n"
+                                 "\tsourceQueryCulture: pt-BR\n\nref table bolsas\n")
+    # o caminho fica num parâmetro para não gravar no repositório a pasta de quem gerou
+    gravar(pasta / "expressions.tmdl", 'expression PastaDados = "C:\\ProUni\\dados\\tratado" '
+                                       'meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]\n')
+    partes = ["table bolsas\n"]
+    for nome, expressao in dax.items():
+        corpo = "".join(f"\t\t\t{l}\n" for l in expressao.splitlines())
+        partes.append(f"\n\tmeasure '{nome}' =\n{corpo}\t\tformatString: {formato(nome)}\n")
+    for nome, tipo in COLUNAS.items():
+        numero = "\t\tformatString: 0\n" if tipo == "int64" else ""
+        partes.append(f"\n\tcolumn {nome}\n\t\tdataType: {tipo}\n{numero}\t\tsummarizeBy: none\n\t\tsourceColumn: {nome}\n")
+    tipos = ", ".join(f'{{"{n}", {"Int64.Type" if t == "int64" else "type text"}}}' for n, t in COLUNAS.items())
+    consulta = [
+        "let",
+        f"    Bolsas = {csv_m('bolsas.csv')},",
+        f"    Nomes = {csv_m('municipios.csv')},",
+        '    Junta = Table.NestedJoin(Bolsas, {"uf", "municipio"}, Nomes, {"uf", "municipio"}, "n", JoinKind.LeftOuter),',
+        '    Abre = Table.ExpandTableColumn(Junta, "n", {"nome"}, {"cidade"}),',
+        # a coluna não pode se chamar "bolsas": o Power BI ignora maiúsculas e há a medida Bolsas
+        '    Renomeia = Table.RenameColumns(Abre, {{"bolsas", "quantidade"}}),',
+        f"    Tipos = Table.TransformColumnTypes(Renomeia, {{{tipos}}})",
+        "in",
+        "    Tipos",
+    ]
+    partes.append("\n\tpartition bolsas = m\n\t\tmode: import\n\t\tsource =\n" + "".join(f"\t\t\t\t{l}\n" for l in consulta))
+    gravar(pasta / "tables" / "bolsas.tmdl", "".join(partes))
+
+
+# ---------------- relatório (PBIR) ----------------
+
+def lit(valor):
+    if isinstance(valor, bool):
+        texto = "true" if valor else "false"
+    elif isinstance(valor, int):
+        texto = f"{valor}L"
+    else:
+        texto = "'" + valor.replace("'", "''") + "'"
+    return {"expr": {"Literal": {"Value": texto}}}
+
+
+def cor(hexa):
+    return {"solid": {"color": lit(hexa)}}
+
+
+def campo(nome):
+    tipo = "Column" if nome in COLUNAS else "Measure"
+    return {tipo: {"Expression": {"SourceRef": {"Entity": "bolsas"}}, "Property": nome}}
+
+
+def projecao(nome):
+    assert nome in COLUNAS or nome in MEDIDAS, nome
+    return {"field": campo(nome), "queryRef": f"bolsas.{nome}", "nativeQueryRef": nome}
+
+
+def visual(nome, tipo, caixa, papeis=None, titulo=None, alt=None, objetos=None, ordem=None, extra=None):
+    x, y, w, h = caixa
+    v = {"visualType": tipo, "drillFilterOtherVisuals": True}
+    if papeis:
+        v["query"] = {"queryState": {p: {"projections": [projecao(c) for c in cs]} for p, cs in papeis.items()}}
+        if ordem:
+            v["query"]["sortDefinition"] = {"sort": [{"field": campo(ordem), "direction": "Descending"}], "isDefaultSort": False}
+    if objetos:
+        v["objects"] = objetos
+    moldura = {}
+    if titulo:
+        moldura["title"] = [{"properties": {"show": lit(True), "text": lit(titulo)}}]
+    if alt:
+        moldura["general"] = [{"properties": {"altText": lit(alt)}}]
+    if moldura:
+        v["visualContainerObjects"] = moldura
+    v.update(extra or {})
+    return {"$schema": ESQUEMA + "item/report/definition/visualContainer/1.0.0/schema.json", "name": nome,
+            "position": {"x": x, "y": y, "z": 0, "width": w, "height": h}, "visual": v}
+
+
+def texto(nome, caixa, *paragrafos):
+    """paragrafos: (texto, tamanho em pt, cor, negrito)"""
+    blocos = [{"textRuns": [{"value": t, "textStyle": {"fontSize": f"{s}pt", "color": c,
+                                                       **({"fontWeight": "bold"} if n else {})}}]}
+              for t, s, c, n in paragrafos]
+    return visual(nome, "textbox", caixa, objetos={"general": [{"properties": {"paragraphs": blocos}}]})
+
+
+def cores_por_categoria(coluna, *valores):
+    return {"dataPoint": [{
+        "properties": {"fill": cor(CORES[v])},
+        "selector": {"data": [{"scopeId": {"Comparison": {"ComparisonKind": 0, "Left": campo(coluna),
+                                                          "Right": {"Literal": {"Value": f"'{v}'"}}}}}]},
+    } for v in valores]}
+
+
+def filtro_ano(nome, caixa):
+    objetos = {
+        "data": [{"properties": {"mode": lit("Dropdown")}}],
+        "selection": [{"properties": {"singleSelect": lit(True)}}],
+        "general": [{"properties": {"filter": {"filter": {
+            "Version": 2,
+            "From": [{"Name": "b", "Entity": "bolsas", "Type": 0}],
+            "Where": [{"Condition": {"In": {
+                "Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "b"}}, "Property": "ano"}}],
+                "Values": [[{"Literal": {"Value": "2020L"}}]]}}}],
+        }}}}],
+    }
+    return visual(nome, "slicer", caixa, {"Values": ["ano"]}, objetos=objetos, alt="Escolha do ano",
+                  extra={"syncGroup": {"groupName": "ano", "fieldChanges": True, "filterChanges": True}})
+
+
+def paginas(achados):
+    rodape = ("Fonte: MEC, ProUni, bolsas concedidas 2016–2020 (ODbL). MG e BH indicam a residência do beneficiário. "
+              "Estudo descritivo; totais ainda não comparados com outra fonte.", 9, FRACA, False)
+
+    descoberta = [texto("titulo", (24, 16, 1232, 76), ("O que mudou no ProUni entre 2016 e 2020", 22, TINTA, True),
+                        ("Brasil. Quatro pontos principais.", 11, FRACA, False))]
+    tons = ["#3b6ef5", "#3b6ef5", "#0fa678", "#ea7a0c"]
+    for i, (d, tom) in enumerate(zip(achados, tons)):
+        caixa = (24 + 622 * (i % 2), 104 + 290 * (i // 2), 610, 278)
+        descoberta.append(texto(f"achado-{i + 1}", caixa, (d["titulo"], 14, TINTA, True), (d["numero"], 34, tom, True),
+                                (d["medida"], 10, FRACA, False), (d["texto"], 12, TINTA, False)))
+    descoberta.append(texto("rodape", (24, 684, 1232, 30), rodape))
+
+    barras_ano = {"Category": ["ano"], "Y": ["Bolsas"]}
+    geral = [
+        texto("titulo", (20, 12, 640, 60), ("Visão geral", 20, TINTA, True), ("Sem lugar marcado, vale o Brasil.", 10, FRACA, False)),
+        visual("filtro-lugar", "slicer", (700, 12, 300, 60), {"Values": ["uf", "cidade"]},
+               objetos={"data": [{"properties": {"mode": lit("Dropdown")}}]}, alt="Escolha do estado e da cidade"),
+        filtro_ano("filtro-ano", (1012, 12, 248, 60)),
+        *[visual(f"cartao-{i + 1}", "card", (20 + 313 * i, 84, 301, 100), {"Values": [m]}, titulo=t, alt=t,
+                 objetos={"categoryLabels": [{"properties": {"show": lit(False)}}]})
+          for i, (m, t) in enumerate((("Bolsas", "Bolsas concedidas"), ("Variação desde 2016", "Variação desde 2016"),
+                                       ("% EAD", "Parte em EAD"), ("% Integral", "Parte integral")))],
+        visual("colunas-modalidade", "columnChart", (20, 196, 410, 252), {**barras_ano, "Series": ["modalidade"]},
+               titulo="Bolsas por ano e modalidade", alt="Colunas empilhadas: bolsas presenciais e EAD de 2016 a 2020",
+               objetos=cores_por_categoria("modalidade", "Presencial", "EAD")),
+        visual("colunas-tipo", "columnChart", (442, 196, 410, 252), {**barras_ano, "Series": ["tipo_bolsa"]},
+               titulo="Bolsas por ano e tipo", alt="Colunas empilhadas: bolsas integrais e parciais de 2016 a 2020",
+               objetos=cores_por_categoria("tipo_bolsa", "Integral", "Parcial")),
+        visual("matriz", "pivotTable", (864, 196, 396, 252),
+               {"Rows": ["modalidade"], "Columns": ["tipo_bolsa"], "Values": ["Bolsas"]},
+               titulo="Modalidade por tipo no ano", alt="Matriz de bolsas por modalidade e tipo no ano escolhido"),
+        visual("linhas-ead", "lineChart", (20, 460, 1240, 222),
+               {"Category": ["ano"], "Y": ["% EAD Brasil", "% EAD Minas Gerais", "% EAD Belo Horizonte"]},
+               titulo="Parte em EAD: Brasil, Minas Gerais e Belo Horizonte",
+               alt="Linhas com a parte das bolsas em EAD nos três lugares, de 2016 a 2020"),
+        texto("rodape", (20, 688, 1240, 28), rodape),
+    ]
+
+    estados = [
+        texto("titulo", (20, 12, 640, 60), ("Estados e cidades", 20, TINTA, True), ("No ano escolhido.", 10, FRACA, False)),
+        filtro_ano("filtro-ano-estados", (1012, 12, 248, 60)),
+        visual("uf-bolsas", "barChart", (20, 84, 410, 596), {"Category": ["uf"], "Y": ["Bolsas"]}, ordem="Bolsas",
+               titulo="Bolsas por estado", alt="Barras com o total de bolsas de cada estado, do maior para o menor"),
+        visual("uf-ead", "barChart", (442, 84, 410, 596), {"Category": ["uf"], "Y": ["% EAD"]}, ordem="% EAD",
+               titulo="Parte em EAD por estado", alt="Barras com a parte em EAD de cada estado, da maior para a menor"),
+        visual("cidades", "tableEx", (864, 84, 396, 596), {"Values": ["cidade", "uf", "Bolsas", "% EAD"]}, ordem="Bolsas",
+               titulo="Cidades", alt="Tabela de cidades com total de bolsas e parte em EAD"),
+        texto("rodape", (20, 688, 1240, 28), rodape),
+    ]
+
+    fixos = ["colunas-modalidade", "colunas-tipo", "linhas-ead"]  # mostram a série inteira
+    return [("descobertas", "Descobertas", descoberta, []), ("visao-geral", "Visão geral", geral, fixos),
+            ("estados", "Estados e cidades", estados, [])]
+
+
+def relatorio(achados):
+    pasta = RELATORIO / "definition"
+    base = ESQUEMA + "item/report/definition/"
+    gravar(RELATORIO / "definition.pbir", {"$schema": ESQUEMA + "item/report/definitionProperties/1.0.0/schema.json",
+                                           "version": "4.0", "datasetReference": {"byPath": {"path": "../ProUni.SemanticModel"}}})
+    gravar(pasta / "version.json", {"$schema": base + "versionMetadata/1.0.0/schema.json", "version": "2.0.0"})
+    gravar(pasta / "report.json", {
+        "$schema": base + "report/1.0.0/schema.json",
+        "themeCollection": {
+            "baseTheme": {"name": "CY24SU10", "reportVersionAtImport": "5.55", "type": "SharedResources"},
+            "customTheme": {"name": "ProUni.json", "reportVersionAtImport": "5.55", "type": "RegisteredResources"},
+        },
+        "layoutOptimization": "None",
+        "resourcePackages": [{"name": "RegisteredResources", "type": "RegisteredResources",
+                              "items": [{"name": "ProUni.json", "path": "ProUni.json", "type": "CustomTheme"}]}],
+    })
+    tema = RELATORIO / "StaticResources" / "RegisteredResources" / "ProUni.json"
+    tema.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(PASTA / "tema.json", tema)
+
+    todas = paginas(achados)
+    gravar(pasta / "pages" / "pages.json", {"$schema": base + "pagesMetadata/1.0.0/schema.json",
+                                            "pageOrder": [p[0] for p in todas], "activePageName": todas[0][0]})
+    for nome, titulo, visuais, fixos in todas:
+        pagina = {"$schema": base + "page/1.0.0/schema.json", "name": nome, "displayName": titulo,
+                  "displayOption": "FitToPage", "height": 720, "width": 1280}
+        if fixos:
+            pagina["visualInteractions"] = [{"source": "filtro-ano", "target": t, "type": "NoFilter"} for t in fixos]
+        assert set(fixos) <= {v["name"] for v in visuais}, fixos
+        assert len({v["name"] for v in visuais}) == len(visuais), nome
+        gravar(pasta / "pages" / nome / "page.json", pagina)
+        for ordem, v in enumerate(visuais):
+            p = v["position"]
+            assert p["x"] + p["width"] <= 1280 and p["y"] + p["height"] <= 720, (nome, v["name"])
+            p["tabOrder"] = ordem  # teclado segue a ordem de leitura
+            gravar(pasta / "pages" / nome / "visuals" / v["name"] / "visual.json", v)
+
+
+def main():
+    global MEDIDAS
+    MEDIDAS = medidas()
+    assert not {m.lower() for m in MEDIDAS} & set(COLUNAS), "medida com nome de coluna"
+    with ENTRADA.open(encoding="utf-8", newline="") as f:
+        achados = descobertas(list(csv.DictReader(f)))
+    for pasta in (MODELO / "definition", RELATORIO / "definition"):
+        shutil.rmtree(pasta, ignore_errors=True)
+    modelo(MEDIDAS)
+    relatorio(achados)
+    gravar(PASTA / "ProUni.pbip", {"$schema": ESQUEMA + "pbip/pbipProperties/1.0.0/schema.json", "version": "1.0",
+                                   "artifacts": [{"report": {"path": "ProUni.Report"}}],
+                                   "settings": {"enableAutoRecovery": True}})
+    print(len(MEDIDAS), "medidas;", sum(1 for _ in RELATORIO.rglob("visual.json")), "visuais")
+
+
+if __name__ == "__main__":
+    main()

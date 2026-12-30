@@ -1,0 +1,25 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/1.0.0/schema.json",
+  "name": "visao-geral",
+  "displayName": "Visão geral",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "filtro-ano",
+      "target": "colunas-modalidade",
+      "type": "NoFilter"
+    },
+    {
+      "source": "filtro-ano",
+      "target": "colunas-tipo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "filtro-ano",
+      "target": "linhas-ead",
+      "type": "NoFilter"
+    }
+  ]
+}

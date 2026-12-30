@@ -1,55 +1,44 @@
-# Versão Power BI: roteiro de montagem
+# Versão Power BI
 
-Situação: **pendente**. O arquivo `.pbix` ainda não foi montado.
+Situação: **projeto gerado, ainda não aberto no Power BI Desktop**. Os arquivos passam nos esquemas JSON da Microsoft, mas isso não garante que as páginas e as medidas funcionem. O `.pbix` e o print ainda não existem.
 
-**Decisão que a página apoia:** entender como modalidade e tipo de bolsa mudaram no lugar escolhido, para o público geral.
+**Decisão que o relatório apoia:** entender como modalidade e tipo de bolsa mudaram no lugar escolhido, para o público geral.
 
-## 1. Preparar
+## Abrir
 
 1. Instale o Power BI Desktop (gratuito, pela Microsoft Store).
-2. **Obter dados > Texto/CSV** > `dados/tratado/bolsas.csv`. Origem do arquivo: UTF-8.
-3. Em **Transformar dados**, confira os tipos: `ano` e `bolsas` como número inteiro; o resto como texto. Nome da tabela: `bolsas`.
-4. **Exibição > Temas > Procurar temas** > `powerbi/tema.json`.
-5. Crie as medidas de [`medidas.dax`](medidas.dax). Formate as `%` como percentual com 1 casa.
+2. Abra `powerbi/ProUni.pbip`. Se o programa recusar o formato, ative os recursos de projeto do Power BI em **Arquivo > Opções > Recursos de visualização**.
+3. **Página inicial > Transformar dados > Editar parâmetros**: em `PastaDados`, cole o caminho completo da pasta `dados\tratado` deste projeto.
+4. Clique em **Atualizar** e confira a tabela abaixo.
 
-## 2. Montar a página (16:9)
+## Páginas
 
-```
-| Título                        [Lugar: uf > municipio] [Ano]      |
-| [Bolsas]            [% EAD]              [% Integral]           |
-| [Colunas: modalidade por ano]   [Colunas: tipo por ano]          |
-| [Linhas: EAD nos três lugares]  [Matriz: modalidade x tipo]      |
-| Fonte e ressalvas                                                |
-```
-
-| Visual | Campos | Ajuste |
+| Página | Pergunta que responde | Conteúdo |
 | --- | --- | --- |
-| Segmentação Lugar | `uf`, `municipio` (hierarquia) | nada marcado = Brasil; MG; MG > BELO HORIZONTE |
-| Segmentação Ano | `ano` | seleção única, começa em 2020 |
-| 3 cartões | `Bolsas`, `% EAD`, `% Integral` | linha de apoio com a medida de mudança desde 2016 |
-| Colunas empilhadas | eixo `ano`, valor `Bolsas`, legenda `modalidade` | em **Editar interações**, a segmentação Ano não filtra |
-| Colunas empilhadas | eixo `ano`, valor `Bolsas`, legenda `tipo_bolsa` | idem |
-| Linhas | eixo `ano`, as três medidas `% EAD <lugar>` | a segmentação Ano não filtra |
-| Matriz | linhas `modalidade`, colunas `tipo_bolsa`, valor `Bolsas` | mostrar também como % do total geral |
+| Descobertas | O que mudou? | Quatro textos com o número principal de cada descoberta |
+| Visão geral | Como mudou no meu lugar? | Filtros de lugar e ano, 4 cartões, colunas por modalidade e por tipo, matriz, linhas de EAD |
+| Estados e cidades | Onde? | Bolsas e parte em EAD por estado, tabela de cidades |
 
-Cores: Presencial `#2a78d6`, EAD `#eb6834`, Integral `#4a3aa7`, Parcial `#1baf7a`.
+Na Visão geral, os gráficos com todos os anos ignoram o filtro de ano. Os textos da página Descobertas são fixos (Brasil, 2016 contra 2020).
 
-Rodapé: "Fonte: MEC, ProUni, bolsas concedidas 2016–2020. MG e BH indicam a residência do beneficiário. Estudo descritivo."
-
-## 3. Conferir (ano 2020)
+## Conferir (ano 2020)
 
 | Lugar | Bolsas | % EAD | % Integral | Variação desde 2016 |
 | --- | --- | --- | --- | --- |
-| Brasil | 166.830 | 32,3% | 78,4% | −30,3% |
-| Minas Gerais | 18.938 | 28,2% | 73,0% | −24,8% |
-| Belo Horizonte | 3.064 | 20,4% | 68,9% | −46,6% |
+| Brasil (nada marcado) | 166.830 | 32,3% | 78,4% | −30,3% |
+| Minas Gerais (`MG`) | 18.938 | 28,2% | 73,0% | −24,8% |
+| Belo Horizonte (`MG` > `Belo Horizonte`) | 3.064 | 20,4% | 68,9% | −46,6% |
 
 Se algum número divergir, pare e revise os filtros antes de continuar.
 
-## 4. Antes de dar por pronto
+## Antes de dar por pronto
 
 - [ ] Os três lugares batem com a tabela acima.
-- [ ] Todo visual tem título e texto alternativo.
+- [ ] Nenhum visual mostra erro ou texto cortado.
 - [ ] A navegação por teclado segue a ordem de leitura.
 - [ ] Sem **Publicar na Web**, que deixa o relatório público.
-- [ ] Salvar como `powerbi/prouni.pbix` e um print em `imagens/`.
+- [ ] Salvar como `powerbi/prouni.pbix` e guardar um print em `imagens/`.
+
+## Alterar
+
+`src/powerbi.py` gera o projeto a partir de [`medidas.dax`](medidas.dax), [`tema.json`](tema.json) e dos dados tratados. Rodar de novo **apaga** ajustes feitos à mão no Power BI dentro de `ProUni.Report` e `ProUni.SemanticModel`.

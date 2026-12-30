@@ -1,0 +1,119 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "linhas-ead",
+  "position": {
+    "x": 20,
+    "y": 460,
+    "z": 0,
+    "width": 1240,
+    "height": 222,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "lineChart",
+    "drillFilterOtherVisuals": true,
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "bolsas"
+                    }
+                  },
+                  "Property": "ano"
+                }
+              },
+              "queryRef": "bolsas.ano",
+              "nativeQueryRef": "ano"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "bolsas"
+                    }
+                  },
+                  "Property": "% EAD Brasil"
+                }
+              },
+              "queryRef": "bolsas.% EAD Brasil",
+              "nativeQueryRef": "% EAD Brasil"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "bolsas"
+                    }
+                  },
+                  "Property": "% EAD Minas Gerais"
+                }
+              },
+              "queryRef": "bolsas.% EAD Minas Gerais",
+              "nativeQueryRef": "% EAD Minas Gerais"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "bolsas"
+                    }
+                  },
+                  "Property": "% EAD Belo Horizonte"
+                }
+              },
+              "queryRef": "bolsas.% EAD Belo Horizonte",
+              "nativeQueryRef": "% EAD Belo Horizonte"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Parte em EAD: Brasil, Minas Gerais e Belo Horizonte'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Linhas com a parte das bolsas em EAD nos três lugares, de 2016 a 2020'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

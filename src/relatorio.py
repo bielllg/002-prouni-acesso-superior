@@ -6,7 +6,7 @@ import collections
 import csv
 import json
 
-from analise import ENTRADA, RAIZ
+from analise import ENTRADA, RAIZ, descobertas
 
 NOMES = RAIZ / "dados" / "tratado" / "municipios.csv"
 MODELO = RAIZ / "src" / "modelo.html"
@@ -47,6 +47,7 @@ def main():
     with NOMES.open(encoding="utf-8", newline="") as f:
         nomes = {(r["uf"], r["municipio"]): r["nome"] for r in csv.DictReader(f)}
     dados = agregar(linhas, nomes)
+    dados["descobertas"] = descobertas(linhas)
     ufs = [u for u in dados["totais"] if u not in ("BR", "BH")]
     assert len(ufs) == 27, ufs
     for ano, brasil in dados["totais"]["BR"].items():
