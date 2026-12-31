@@ -23,8 +23,9 @@
   .app { display: grid; grid-template-columns: 224px minmax(0, 1fr); min-height: 100vh; }
 
   aside { display: flex; flex-direction: column; gap: 6px; padding: 20px 14px; background: var(--cartao); border-right: 1px solid var(--borda); position: sticky; top: 0; height: 100vh; overflow-y: auto; }
-  .marca { display: flex; align-items: center; gap: 10px; padding: 0 8px 18px; font-size: 19px; font-weight: 700; }
-  .marca svg { width: 30px; height: 30px; color: #fff; background: linear-gradient(135deg, #3b6ef5, #7c5cfc); border-radius: 9px; padding: 6px; }
+  .marca { padding: 0 8px 16px; }
+  .marca img { display: block; width: 100%; max-width: 180px; height: auto; }
+  :root[data-tema="escuro"] .marca img { padding: 8px 10px; background: #fff; border-radius: 10px; }  /* o logo tem letras pretas */
   nav { display: grid; gap: 4px; }
   nav button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; font: inherit; font-weight: 500; text-align: left; color: var(--fraca); background: none; border: 0; border-radius: 10px; cursor: pointer; }
   nav button:hover { color: var(--tinta); background: var(--trilho); }
@@ -112,7 +113,7 @@
     .achado { grid-template-columns: minmax(0, 1fr); }
     .app { display: block; }
     aside { position: static; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; padding: 12px; }
-    .marca { padding: 0 8px 0 0; }
+    .marca { flex: 0 0 150px; padding: 0 8px 0 0; }
     nav { display: flex; flex-wrap: wrap; }
     nav button { width: auto; padding: 7px 10px; }
     aside .sobre { display: none; }
@@ -137,7 +138,7 @@
 
 <div class="app">
   <aside>
-    <div class="marca"><svg class="icone" aria-hidden="true"><use href="#i-bolsa"/></svg>ProUni</div>
+    <div class="marca"><img src="__LOGO__" alt="Prouni, Programa Universidade para Todos" width="180"></div>
     <nav aria-label="Telas">
       <button data-tela="descobertas"><svg class="icone"><use href="#i-ideia"/></svg>Descobertas</button>
       <button data-tela="geral"><svg class="icone"><use href="#i-geral"/></svg>Visão geral</button>
@@ -146,7 +147,7 @@
     </nav>
     <div class="sobre">
       <strong>Sobre os dados</strong>
-      Bolsas concedidas (não ofertadas), 2016 a 2020, licença ODbL. O lugar é a residência do beneficiário. Total de 2016 igual ao do Sisprouni (via ABMES); 2017 e 2018 até 1,8% abaixo; 2019 e 2020 sem fonte independente.
+      Bolsas concedidas (não ofertadas), 2016 a 2020, licença ODbL. O lugar é a residência do beneficiário. Total de 2016 igual ao do Sisprouni (via ABMES); 2017 e 2018 até 1,8% abaixo; 2019 e 2020 sem fonte independente. Estudo independente, sem vínculo com o MEC.
       <a href="https://dados.gov.br/dados/conjuntos-dados/mec-prouni">Fonte: MEC</a>
     </div>
   </aside>

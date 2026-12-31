@@ -2,6 +2,7 @@
 
 Uso (na pasta do projeto): python src/relatorio.py
 """
+import base64
 import collections
 import csv
 import json
@@ -10,6 +11,7 @@ from analise import ENTRADA, RAIZ, descobertas
 
 NOMES = RAIZ / "dados" / "tratado" / "municipios.csv"
 MODELO = RAIZ / "src" / "modelo.html"
+LOGO = RAIZ / "imagens" / "logo-prouni.png"
 SAIDA = RAIZ / "relatorio.html"
 ORDEM = [("Presencial", "Integral"), ("Presencial", "Parcial"), ("EAD", "Integral"), ("EAD", "Parcial")]
 CIDADES_NO_RANKING = 8
@@ -53,10 +55,10 @@ def main():
     for ano, brasil in dados["totais"]["BR"].items():
         assert sum(brasil) == sum(sum(dados["totais"][u][ano]) for u in ufs), ano
     assert sum(map(sum, dados["totais"]["BR"].values())) == sum(int(r["bolsas"]) for r in linhas)
-    SAIDA.write_text(
-        MODELO.read_text(encoding="utf-8").replace("__DADOS__", json.dumps(dados, ensure_ascii=False, separators=(",", ":"))),
-        encoding="utf-8",
-    )
+    pagina = MODELO.read_text(encoding="utf-8")
+    pagina = pagina.replace("__LOGO__", "data:image/png;base64," + base64.b64encode(LOGO.read_bytes()).decode())
+    pagina = pagina.replace("__DADOS__", json.dumps(dados, ensure_ascii=False, separators=(",", ":")))
+    SAIDA.write_text(pagina, encoding="utf-8")
     print(SAIDA.name, SAIDA.stat().st_size, "bytes")
 
 
