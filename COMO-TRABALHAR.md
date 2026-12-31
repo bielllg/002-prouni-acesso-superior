@@ -82,6 +82,9 @@ Preencha com o que realmente foi feito.
 | 30/12/2026 | Totais comparados com o Sisprouni divulgado pela ABMES: 2016 igual; 2017 e 2018 aqui são 1,8% e 1,3% menores, sem explicação. 2019 e 2020 seguem sem fonte independente. | Dizer até onde os números estão confirmados. |
 | 30/12/2026 | Corrigido: 66 municípios apareciam com dois nomes (por exemplo, Embu das Artes em 2016 e Embu depois). Os totais não mudam. | Ao escolher uma dessas cidades no Power BI, a série ficava partida. |
 | 30/12/2026 | No HTML: contraste do texto no mapa, nota sobre os dados visível também no celular e título de BH mais preciso. | Problemas vistos na revisão das telas. |
+| 30/12/2026 | Power BI testado com mouse e teclado e salvo como `ProUni.pbix`. Corrigidos no teste: lista do filtro cortada, falta de busca por cidade e ordem do teclado invertida. | Esses problemas só apareceram ao usar o relatório. |
+| 30/12/2026 | Logo do Prouni no HTML e no Power BI, com aviso de estudo independente. | Identificar o programa sem parecer um painel oficial. |
+| 30/12/2026 | `PARCIAL` em 2020: mantido como 50%. O dicionário do MEC é de 2016 e não pôde ser lido; a lei da época também previa 25%. Pergunta incluída em `PEDIDO-LAI.md`. | Só o MEC pode confirmar. |
 
 ### Resultado ou demonstração
 

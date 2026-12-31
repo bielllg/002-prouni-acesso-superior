@@ -48,7 +48,7 @@ Há filtros por lugar e ano e tema claro ou escuro.
 
 ## Versão Power BI
 
-[`powerbi/ProUni.pbip`](powerbi/GUIA.md) é um projeto com três páginas, medidas DAX e tema, gerado por `src/powerbi.py`. Foi aberto e conferido no Power BI Desktop: as medidas batem com os números do HTML em todos os estados e anos. O passo a passo está no [guia](powerbi/GUIA.md); o `.pbix` ainda não foi salvo.
+[`powerbi/ProUni.pbix`](powerbi/ProUni.pbix) abre direto no Power BI Desktop, já com os dados. Tem três páginas, filtros por estado, cidade e ano e medidas DAX. As medidas batem com os números do HTML em todos os estados e anos, e os filtros foram testados com o mouse. O projeto editável é o `powerbi/ProUni.pbip`, gerado por `src/powerbi.py`; veja o [guia](powerbi/GUIA.md).
 
 ![Visão geral no Power BI](imagens/powerbi-visao-geral.png)
 
@@ -113,18 +113,22 @@ As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/
 
 - São bolsas **concedidas**, não ofertadas nem candidatos inscritos. Não dá para estimar chance de aprovação.
 - MG e BH são o local de **residência** do beneficiário, não da instituição.
-- O arquivo de 2020 informa apenas `PARCIAL`; foi assumido que equivale a `PARCIAL 50%`.
+- O arquivo de 2020 informa apenas `PARCIAL`; foi assumido que equivale a `PARCIAL 50%`. É provável, mas não confirmado: a [lei da época](https://www.unisinos.br/graduacao/images/docs/2024/prouni/Lei_11096_2005.pdf) também permitia bolsas de 25%, e a [notícia da oferta de 2020](https://agenciabrasil.ebc.com.br/educacao/noticia/2020-07/inscricoes-para-o-prouni-comecam-hoje-com-quase-170-mil-bolsas) fala só em integrais e em metade do valor.
 - O CSV de 2019 tem 15.477 linhas vazias, descartadas. Não foi possível saber se faltam registros.
 - Os totais de 2019 e 2020 não têm confirmação independente, e os de 2017 e 2018 ficam abaixo dos do Sisprouni.
 - A queda de 2020 não foi investigada.
-- O dicionário oficial do MEC não foi consultado.
+- O dicionário oficial do MEC não foi lido: o site bloqueou o acesso automático. Ele é de dezembro de 2016, anterior ao rótulo `PARCIAL` de 2020.
 
 ## Próximos passos (pendente)
 
-- Pedir ao MEC os totais anuais de 2017 a 2020, para explicar a diferença e confirmar os dois últimos anos.
+- Enviar o [pedido ao MEC](PEDIDO-LAI.md) sobre os totais de 2016 a 2020 e o significado de `PARCIAL`. O texto está pronto.
 - Publicar o relatório como site.
-- Testar os filtros do Power BI com o mouse e salvar o `.pbix`.
+- Incluir no Power BI a comparação da parte integral entre Brasil, MG e BH, que hoje só existe no HTML.
 - Análise por curso, por habitante (IBGE) e por perfil dos beneficiários.
+
+## Logo
+
+O logo do Prouni identifica o programa estudado. Este é um estudo independente, sem vínculo com o MEC.
 
 ## Uso de IA
 

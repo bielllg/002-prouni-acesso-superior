@@ -29,5 +29,6 @@ Nome de exibição de cada município (`uf`, `municipio`, `nome`). Usa a grafia 
 
 ## Pendências
 
-- O dicionário oficial (PDF do MEC) não foi baixado; o significado das colunas vem dos nomes e valores.
+- O dicionário oficial (PDF do MEC, de dezembro de 2016) não foi lido, porque o site bloqueou o acesso automático; o significado das colunas vem dos nomes e valores.
+- `PARCIAL` em 2020: 50% é provável, mas falta a confirmação do MEC. A pergunta está em `PEDIDO-LAI.md`.
 - 2017 e 2018 ficam 1,8% e 1,3% abaixo dos totais do Sisprouni divulgados pela ABMES, sem explicação; 2019 e 2020 não têm confirmação independente. Detalhes no README.
