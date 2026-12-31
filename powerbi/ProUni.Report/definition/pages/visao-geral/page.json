@@ -20,6 +20,11 @@
       "source": "filtro-ano",
       "target": "linhas-ead",
       "type": "NoFilter"
+    },
+    {
+      "source": "filtro-ano",
+      "target": "linhas-integral",
+      "type": "NoFilter"
     }
   ]
 }

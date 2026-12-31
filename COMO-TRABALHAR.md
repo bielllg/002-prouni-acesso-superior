@@ -85,6 +85,7 @@ Preencha com o que realmente foi feito.
 | 30/12/2026 | Power BI testado com mouse e teclado e salvo como `ProUni.pbix`. Corrigidos no teste: lista do filtro cortada, falta de busca por cidade e ordem do teclado invertida. | Esses problemas só apareceram ao usar o relatório. |
 | 30/12/2026 | Logo do Prouni no HTML e no Power BI, com aviso de estudo independente. | Identificar o programa sem parecer um painel oficial. |
 | 30/12/2026 | `PARCIAL` em 2020: mantido como 50%. O dicionário do MEC é de 2016 e não pôde ser lido; a lei da época também previa 25%. Pergunta incluída em `PEDIDO-LAI.md`. | Só o MEC pode confirmar. |
+| 30/12/2026 | Power BI passou a comparar também a parte integral entre Brasil, MG e BH, ao lado da parte em EAD. | A pergunta do projeto trata das duas; o Power BI só mostrava uma. |
 
 ### Resultado ou demonstração
 

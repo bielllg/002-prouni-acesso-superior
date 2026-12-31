@@ -123,7 +123,6 @@ As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/
 
 - Enviar o [pedido ao MEC](PEDIDO-LAI.md) sobre os totais de 2016 a 2020 e o significado de `PARCIAL`. O texto está pronto.
 - Publicar o relatório como site.
-- Incluir no Power BI a comparação da parte integral entre Brasil, MG e BH, que hoje só existe no HTML.
 - Análise por curso, por habitante (IBGE) e por perfil dos beneficiários.
 
 ## Logo

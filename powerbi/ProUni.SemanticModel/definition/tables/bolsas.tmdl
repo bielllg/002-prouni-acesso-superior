@@ -43,6 +43,18 @@ table bolsas
 			CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[cidade] ), bolsas[uf] = "MG", bolsas[municipio] = "BELO HORIZONTE" )
 		formatString: 0.0%
 
+	measure '% Integral Brasil' =
+			CALCULATE ( [% Integral], REMOVEFILTERS ( bolsas[uf], bolsas[municipio], bolsas[cidade] ) )
+		formatString: 0.0%
+
+	measure '% Integral Minas Gerais' =
+			CALCULATE ( [% Integral], REMOVEFILTERS ( bolsas[municipio], bolsas[cidade] ), bolsas[uf] = "MG" )
+		formatString: 0.0%
+
+	measure '% Integral Belo Horizonte' =
+			CALCULATE ( [% Integral], REMOVEFILTERS ( bolsas[cidade] ), bolsas[uf] = "MG", bolsas[municipio] = "BELO HORIZONTE" )
+		formatString: 0.0%
+
 	column ano
 		dataType: int64
 		formatString: 0

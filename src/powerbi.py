@@ -19,6 +19,8 @@ COLUNAS = {"ano": "int64", "uf": "string", "municipio": "string", "cidade": "str
 CORES = {"Presencial": "#3b6ef5", "EAD": "#f26b2c", "Integral": "#7c5cfc", "Parcial": "#0fa678"}
 TINTA, FRACA = "#161b33", "#69718c"
 ROTULOS = {"ano": "Ano", "uf": "UF", "cidade": "Cidade", "modalidade": "Modalidade", "tipo_bolsa": "Tipo"}
+LUGARES = {"Brasil": "#2f55d4", "Minas Gerais": "#ea7a0c", "Belo Horizonte": "#0fa678"}
+ROTULOS |= {f"{m} {l}": l for m in ("% EAD", "% Integral") for l in LUGARES}  # legenda curta
 
 
 def gravar(caminho, conteudo):
@@ -187,6 +189,14 @@ def filtro_ano(nome, caixa):
                   extra={"syncGroup": {"groupName": "ano", "fieldChanges": True, "filterChanges": True}})
 
 
+def linhas(nome, x, medida, titulo, teto):
+    """Uma medida nos três lugares da pergunta, ano a ano."""
+    return visual(nome, "lineChart", (x, 460, 614, 220), {"Category": ["ano"], "Y": [f"{medida} {l}" for l in LUGARES]},
+                  titulo=titulo, alt=f"Linhas: {titulo[0].lower() + titulo[1:]} (Brasil, Minas Gerais e Belo Horizonte), de 2016 a 2020",
+                  objetos={**eixos(start=0.0, end=teto), "dataPoint": [
+                      {"properties": {"fill": cor(c)}, "selector": {"metadata": f"bolsas.{medida} {l}"}} for l, c in LUGARES.items()]})
+
+
 def paginas(achados):
     estados_cabem = {"categoryAxis": props(showAxisTitle=False, fontSize=8.0), "valueAxis": props(show=False, showAxisTitle=False),
                      "labels": props(show=True, fontSize=8.0, labelDisplayUnits=1.0)}  # sem o eixo de baixo, os 27 cabem
@@ -225,13 +235,8 @@ def paginas(achados):
         visual("matriz", "pivotTable", (864, 196, 396, 252),
                {"Rows": ["modalidade"], "Columns": ["tipo_bolsa"], "Values": ["Bolsas"]},
                titulo="Modalidade por tipo no ano", alt="Matriz de bolsas por modalidade e tipo no ano escolhido"),
-        visual("linhas-ead", "lineChart", (20, 460, 1240, 220),
-               {"Category": ["ano"], "Y": ["% EAD Brasil", "% EAD Minas Gerais", "% EAD Belo Horizonte"]},
-               titulo="Parte em EAD: Brasil, Minas Gerais e Belo Horizonte",
-               alt="Linhas com a parte das bolsas em EAD nos três lugares, de 2016 a 2020",
-               objetos={**eixos(), "dataPoint": [
-                   {"properties": {"fill": cor(c)}, "selector": {"metadata": f"bolsas.% EAD {lugar}"}}
-                   for lugar, c in (("Brasil", "#2f55d4"), ("Minas Gerais", "#ea7a0c"), ("Belo Horizonte", "#0fa678"))]}),
+        linhas("linhas-ead", 20, "% EAD", "Parte em EAD por lugar", 0.4),
+        linhas("linhas-integral", 646, "% Integral", "Parte integral por lugar", 1.0),
         texto("rodape", (20, 682, 1240, 38), rodape),
     ]
 
@@ -252,7 +257,7 @@ def paginas(achados):
         if v["name"].startswith("uf-"):  # sem margem interna, sobra altura para mais estados
             v["visual"]["visualContainerObjects"]["padding"] = props(top=0.0, bottom=0.0)
 
-    fixos = ["colunas-modalidade", "colunas-tipo", "linhas-ead"]  # mostram a série inteira
+    fixos = ["colunas-modalidade", "colunas-tipo", "linhas-ead", "linhas-integral"]  # mostram a série inteira
     return [("descobertas", "Descobertas", descoberta, []), ("visao-geral", "Visão geral", geral, fixos),
             ("estados", "Estados e cidades", estados, [])]
 

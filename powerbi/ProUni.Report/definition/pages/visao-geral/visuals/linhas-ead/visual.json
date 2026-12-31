@@ -5,9 +5,9 @@
     "x": 20,
     "y": 460,
     "z": 0,
-    "width": 1240,
+    "width": 614,
     "height": 220,
-    "tabOrder": 1
+    "tabOrder": 2
   },
   "visual": {
     "visualType": "lineChart",
@@ -47,7 +47,8 @@
                 }
               },
               "queryRef": "bolsas.% EAD Brasil",
-              "nativeQueryRef": "% EAD Brasil"
+              "nativeQueryRef": "% EAD Brasil",
+              "displayName": "Brasil"
             },
             {
               "field": {
@@ -61,7 +62,8 @@
                 }
               },
               "queryRef": "bolsas.% EAD Minas Gerais",
-              "nativeQueryRef": "% EAD Minas Gerais"
+              "nativeQueryRef": "% EAD Minas Gerais",
+              "displayName": "Minas Gerais"
             },
             {
               "field": {
@@ -75,7 +77,8 @@
                 }
               },
               "queryRef": "bolsas.% EAD Belo Horizonte",
-              "nativeQueryRef": "% EAD Belo Horizonte"
+              "nativeQueryRef": "% EAD Belo Horizonte",
+              "displayName": "Belo Horizonte"
             }
           ]
         }
@@ -102,6 +105,20 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            },
+            "start": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "end": {
+              "expr": {
+                "Literal": {
+                  "Value": "0.4D"
                 }
               }
             }
@@ -179,7 +196,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Parte em EAD: Brasil, Minas Gerais e Belo Horizonte'"
+                  "Value": "'Parte em EAD por lugar'"
                 }
               }
             }
@@ -192,7 +209,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Linhas com a parte das bolsas em EAD nos três lugares, de 2016 a 2020'"
+                  "Value": "'Linhas: parte em EAD por lugar (Brasil, Minas Gerais e Belo Horizonte), de 2016 a 2020'"
                 }
               }
             }

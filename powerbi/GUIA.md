@@ -21,7 +21,7 @@ Para editar o projeto gerado pelo código:
 | Página | Pergunta que responde | Conteúdo |
 | --- | --- | --- |
 | Descobertas | O que mudou? | Quatro textos com o número principal de cada descoberta |
-| Visão geral | Como mudou no meu lugar? | Filtros de lugar e ano, 4 cartões, colunas por modalidade e por tipo, matriz, linhas de EAD |
+| Visão geral | Como mudou no meu lugar? | Filtros de lugar e ano, 4 cartões, colunas por modalidade e por tipo, matriz, linhas da parte em EAD e da parte integral no Brasil, em MG e em BH |
 | Estados e cidades | Onde? | Bolsas e parte em EAD por estado, tabela de cidades |
 
 O filtro de lugar tem busca: digite a cidade, abra o estado e marque. O ano escolhido vale também na página Estados e cidades; o lugar, não.
@@ -36,7 +36,7 @@ Na Visão geral, os gráficos com todos os anos ignoram o filtro de ano. Os text
 | Minas Gerais (`MG`) | 18.938 | 28,2% | 73,0% | −24,8% |
 | Belo Horizonte (`MG` > `Belo Horizonte`) | 3.064 | 20,4% | 68,9% | −46,6% |
 
-Em 30/12/2026, as nove medidas foram consultadas no modelo aberto, por estado e ano, e comparadas com uma recontagem dos arquivos originais: 1.305 valores, nenhuma diferença.
+Em 30/12/2026, as 12 medidas foram consultadas no modelo aberto, por estado e ano, e comparadas com uma recontagem dos arquivos originais: 1.740 valores, nenhuma diferença.
 
 Se algum número divergir, pare e revise os filtros antes de continuar.
 

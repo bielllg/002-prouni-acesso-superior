@@ -35,3 +35,12 @@ CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[municipio], bolsas[cidade] ), bolsas
 
 % EAD Belo Horizonte =
 CALCULATE ( [% EAD], REMOVEFILTERS ( bolsas[cidade] ), bolsas[uf] = "MG", bolsas[municipio] = "BELO HORIZONTE" )
+
+% Integral Brasil =
+CALCULATE ( [% Integral], REMOVEFILTERS ( bolsas[uf], bolsas[municipio], bolsas[cidade] ) )
+
+% Integral Minas Gerais =
+CALCULATE ( [% Integral], REMOVEFILTERS ( bolsas[municipio], bolsas[cidade] ), bolsas[uf] = "MG" )
+
+% Integral Belo Horizonte =
+CALCULATE ( [% Integral], REMOVEFILTERS ( bolsas[cidade] ), bolsas[uf] = "MG", bolsas[municipio] = "BELO HORIZONTE" )
