@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "bolsas.ano",
-              "nativeQueryRef": "ano"
+              "nativeQueryRef": "ano",
+              "displayName": "Ano"
             }
           ]
         }

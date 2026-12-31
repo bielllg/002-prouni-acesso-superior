@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "bolsas.ano",
-              "nativeQueryRef": "ano"
+              "nativeQueryRef": "ano",
+              "displayName": "Ano"
             }
           ]
         },
@@ -64,7 +65,8 @@
                 }
               },
               "queryRef": "bolsas.tipo_bolsa",
-              "nativeQueryRef": "tipo_bolsa"
+              "nativeQueryRef": "tipo_bolsa",
+              "displayName": "Tipo"
             }
           ]
         }
@@ -152,6 +154,52 @@
                 }
               }
             ]
+          }
+        }
+      ],
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1000D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "legend": [
+        {
+          "properties": {
+            "showTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
           }
         }
       ]

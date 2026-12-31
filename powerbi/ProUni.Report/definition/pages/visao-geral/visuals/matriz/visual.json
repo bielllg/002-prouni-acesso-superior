@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "bolsas.modalidade",
-              "nativeQueryRef": "modalidade"
+              "nativeQueryRef": "modalidade",
+              "displayName": "Modalidade"
             }
           ]
         },
@@ -46,7 +47,8 @@
                 }
               },
               "queryRef": "bolsas.tipo_bolsa",
-              "nativeQueryRef": "tipo_bolsa"
+              "nativeQueryRef": "tipo_bolsa",
+              "displayName": "Tipo"
             }
           ]
         },

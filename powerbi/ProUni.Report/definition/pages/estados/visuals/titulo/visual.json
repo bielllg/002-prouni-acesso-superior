@@ -3,10 +3,10 @@
   "name": "titulo",
   "position": {
     "x": 20,
-    "y": 12,
+    "y": 4,
     "z": 0,
     "width": 640,
-    "height": 60,
+    "height": 78,
     "tabOrder": 0
   },
   "visual": {

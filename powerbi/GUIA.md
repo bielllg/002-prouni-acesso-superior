@@ -1,6 +1,8 @@
 # Versão Power BI
 
-Situação: **projeto gerado, ainda não aberto no Power BI Desktop**. Os arquivos passam nos esquemas JSON da Microsoft, mas isso não garante que as páginas e as medidas funcionem. O `.pbix` e o print ainda não existem.
+Situação: **aberto e conferido no Power BI Desktop 2.161** em 30/12/2026. As três páginas abrem, os dados carregam e os números abaixo batem. O `.pbix` ainda não foi salvo.
+
+![Visão geral no Power BI](../imagens/powerbi-visao-geral.png)
 
 **Decisão que o relatório apoia:** entender como modalidade e tipo de bolsa mudaram no lugar escolhido, para o público geral.
 
@@ -9,7 +11,7 @@ Situação: **projeto gerado, ainda não aberto no Power BI Desktop**. Os arquiv
 1. Instale o Power BI Desktop (gratuito, pela Microsoft Store).
 2. Abra `powerbi/ProUni.pbip`. Se o programa recusar o formato, ative os recursos de projeto do Power BI em **Arquivo > Opções > Recursos de visualização**.
 3. **Página inicial > Transformar dados > Editar parâmetros**: em `PastaDados`, cole o caminho completo da pasta `dados\tratado` deste projeto.
-4. Clique em **Atualizar** e confira a tabela abaixo.
+4. Clique em **Atualizar agora** e, se aparecer o aviso de alterações pendentes, em **Aplicar alterações**.
 
 ## Páginas
 
@@ -33,11 +35,13 @@ Se algum número divergir, pare e revise os filtros antes de continuar.
 
 ## Antes de dar por pronto
 
-- [ ] Os três lugares batem com a tabela acima.
-- [ ] Nenhum visual mostra erro ou texto cortado.
+- [x] Os três lugares batem com a tabela acima.
+- [x] Nenhum visual mostra erro ou texto cortado; os 27 estados aparecem sem rolagem.
+- [x] Print em `imagens/`.
+- [ ] Usar os filtros com o mouse (lugar, ano e a troca de página). MG e BH foram conferidos com o filtro já marcado no arquivo.
 - [ ] A navegação por teclado segue a ordem de leitura.
-- [ ] Sem **Publicar na Web**, que deixa o relatório público.
-- [ ] Salvar como `powerbi/prouni.pbix` e guardar um print em `imagens/`.
+- [ ] Salvar em **Arquivo > Salvar como** `powerbi/prouni.pbix`.
+- Não usar **Publicar na Web**, que deixa o relatório público.
 
 ## Alterar
 

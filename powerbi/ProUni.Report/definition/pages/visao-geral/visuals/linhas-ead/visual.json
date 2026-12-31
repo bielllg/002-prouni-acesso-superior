@@ -6,7 +6,7 @@
     "y": 460,
     "z": 0,
     "width": 1240,
-    "height": 222,
+    "height": 220,
     "tabOrder": 10
   },
   "visual": {
@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "bolsas.ano",
-              "nativeQueryRef": "ano"
+              "nativeQueryRef": "ano",
+              "displayName": "Ano"
             }
           ]
         },
@@ -79,6 +80,90 @@
           ]
         }
       }
+    },
+    "objects": {
+      "categoryAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "valueAxis": [
+        {
+          "properties": {
+            "showAxisTitle": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dataPoint": [
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#2f55d4'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "bolsas.% EAD Brasil"
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#ea7a0c'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "bolsas.% EAD Minas Gerais"
+          }
+        },
+        {
+          "properties": {
+            "fill": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#0fa678'"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "bolsas.% EAD Belo Horizonte"
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "title": [

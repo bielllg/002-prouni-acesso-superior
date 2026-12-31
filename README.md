@@ -46,9 +46,11 @@ Há filtros por lugar e ano e tema claro ou escuro.
 
 ![Visão geral do dashboard, Brasil em 2020](imagens/dashboard.png)
 
-## Versão Power BI (falta conferir)
+## Versão Power BI
 
-[`powerbi/ProUni.pbip`](powerbi/GUIA.md) é um projeto com três páginas, medidas DAX e tema, gerado por `src/powerbi.py`. Ainda **não foi aberto** no Power BI Desktop, então não há print nem `.pbix`. O passo a passo está no [guia](powerbi/GUIA.md).
+[`powerbi/ProUni.pbip`](powerbi/GUIA.md) é um projeto com três páginas, medidas DAX e tema, gerado por `src/powerbi.py`. Foi aberto e conferido no Power BI Desktop: os totais de 2020 de Brasil, Minas Gerais e Belo Horizonte batem com os do HTML. O passo a passo está no [guia](powerbi/GUIA.md); o `.pbix` ainda não foi salvo.
+
+![Visão geral no Power BI](imagens/powerbi-visao-geral.png)
 
 ## De onde vieram os dados
 
@@ -104,7 +106,7 @@ As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/
 
 - Conferir os totais com outra fonte oficial.
 - Publicar o relatório como site.
-- Abrir e conferir a versão Power BI.
+- Testar os filtros do Power BI com o mouse e salvar o `.pbix`.
 - Análise por curso, por habitante (IBGE) e por perfil dos beneficiários.
 
 ## Uso de IA

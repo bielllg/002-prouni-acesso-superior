@@ -78,6 +78,7 @@ Preencha com o que realmente foi feito.
 | 25/12/2026 | Painel refeito como dashboard de tela única, com mapa de estados e ranking de cidades; `src/tratar.py` passou a gerar `municipios.csv`. | A versão anterior parecia um artigo, não um dashboard. O mapa amplia a exploração para todos os estados; a pergunta do projeto continua sendo Brasil, MG e BH. |
 | 25/12/2026 | Dashboard refeito a partir de referências escolhidas pelo autor: tema claro e escuro, menu com três telas, cartões com variação, mapa de calor e exportação em CSV. | A versão escura estava apertada e repetia o mesmo percentual em vários gráficos. |
 | 30/12/2026 | Incluída a tela de descobertas no HTML e gerado o projeto Power BI (`.pbip`), ainda sem abrir no Power BI Desktop. | O painel mostrava números, mas não dizia o que mudou. |
+| 30/12/2026 | Projeto Power BI aberto no Power BI Desktop: os totais de 2020 de Brasil, MG e BH batem com o HTML. Corrigidos texto cortado, nomes de campos, eixos, cores das linhas e estados escondidos na rolagem. | Arquivos válidos nos esquemas ainda não mostravam como a tela ficava. |
 
 ### Resultado ou demonstração
 

@@ -28,7 +28,8 @@
                 }
               },
               "queryRef": "bolsas.cidade",
-              "nativeQueryRef": "cidade"
+              "nativeQueryRef": "cidade",
+              "displayName": "Cidade"
             },
             {
               "field": {
@@ -42,7 +43,8 @@
                 }
               },
               "queryRef": "bolsas.uf",
-              "nativeQueryRef": "uf"
+              "nativeQueryRef": "uf",
+              "displayName": "UF"
             },
             {
               "field": {

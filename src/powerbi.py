@@ -17,6 +17,7 @@ COLUNAS = {"ano": "int64", "uf": "string", "municipio": "string", "cidade": "str
            "modalidade": "string", "tipo_bolsa": "string", "quantidade": "int64"}
 CORES = {"Presencial": "#3b6ef5", "EAD": "#f26b2c", "Integral": "#7c5cfc", "Parcial": "#0fa678"}
 TINTA, FRACA = "#161b33", "#69718c"
+ROTULOS = {"ano": "Ano", "uf": "UF", "cidade": "Cidade", "modalidade": "Modalidade", "tipo_bolsa": "Tipo"}
 
 
 def gravar(caminho, conteudo):
@@ -93,6 +94,8 @@ def lit(valor):
         texto = "true" if valor else "false"
     elif isinstance(valor, int):
         texto = f"{valor}L"
+    elif isinstance(valor, float):
+        texto = f"{valor:g}D"
     else:
         texto = "'" + valor.replace("'", "''") + "'"
     return {"expr": {"Literal": {"Value": texto}}}
@@ -109,7 +112,10 @@ def campo(nome):
 
 def projecao(nome):
     assert nome in COLUNAS or nome in MEDIDAS, nome
-    return {"field": campo(nome), "queryRef": f"bolsas.{nome}", "nativeQueryRef": nome}
+    saida = {"field": campo(nome), "queryRef": f"bolsas.{nome}", "nativeQueryRef": nome}
+    if nome in ROTULOS:
+        saida["displayName"] = ROTULOS[nome]
+    return saida
 
 
 def visual(nome, tipo, caixa, papeis=None, titulo=None, alt=None, objetos=None, ordem=None, extra=None):
@@ -149,6 +155,15 @@ def cores_por_categoria(coluna, *valores):
     } for v in valores]}
 
 
+def props(**valores):
+    return [{"properties": {k: lit(v) for k, v in valores.items()}}]
+
+
+def eixos(**valor):
+    """Sem título nos eixos: o título do visual já diz o que é."""
+    return {"categoryAxis": props(showAxisTitle=False), "valueAxis": props(showAxisTitle=False, **valor)}
+
+
 def filtro_ano(nome, caixa):
     objetos = {
         "data": [{"properties": {"mode": lit("Dropdown")}}],
@@ -166,55 +181,66 @@ def filtro_ano(nome, caixa):
 
 
 def paginas(achados):
+    estados_cabem = {"categoryAxis": props(showAxisTitle=False, fontSize=8.0), "valueAxis": props(show=False, showAxisTitle=False),
+                     "labels": props(show=True, fontSize=8.0, labelDisplayUnits=1.0)}  # sem o eixo de baixo, os 27 cabem
     rodape = ("Fonte: MEC, ProUni, bolsas concedidas 2016–2020 (ODbL). MG e BH indicam a residência do beneficiário. "
               "Estudo descritivo; totais ainda não comparados com outra fonte.", 9, FRACA, False)
 
-    descoberta = [texto("titulo", (24, 16, 1232, 76), ("O que mudou no ProUni entre 2016 e 2020", 22, TINTA, True),
+    descoberta = [texto("titulo", (24, 10, 1232, 90), ("O que mudou no ProUni entre 2016 e 2020", 22, TINTA, True),
                         ("Brasil. Quatro pontos principais.", 11, FRACA, False))]
     tons = ["#3b6ef5", "#3b6ef5", "#0fa678", "#ea7a0c"]
     for i, (d, tom) in enumerate(zip(achados, tons)):
         caixa = (24 + 622 * (i % 2), 104 + 290 * (i // 2), 610, 278)
         descoberta.append(texto(f"achado-{i + 1}", caixa, (d["titulo"], 14, TINTA, True), (d["numero"], 34, tom, True),
                                 (d["medida"], 10, FRACA, False), (d["texto"], 12, TINTA, False)))
-    descoberta.append(texto("rodape", (24, 684, 1232, 30), rodape))
+    descoberta.append(texto("rodape", (24, 676, 1232, 42), rodape))
 
     barras_ano = {"Category": ["ano"], "Y": ["Bolsas"]}
     geral = [
-        texto("titulo", (20, 12, 640, 60), ("Visão geral", 20, TINTA, True), ("Sem lugar marcado, vale o Brasil.", 10, FRACA, False)),
+        texto("titulo", (20, 4, 640, 78), ("Visão geral", 20, TINTA, True), ("Sem lugar marcado, vale o Brasil.", 10, FRACA, False)),
         visual("filtro-lugar", "slicer", (700, 12, 300, 60), {"Values": ["uf", "cidade"]},
                objetos={"data": [{"properties": {"mode": lit("Dropdown")}}]}, alt="Escolha do estado e da cidade"),
         filtro_ano("filtro-ano", (1012, 12, 248, 60)),
         *[visual(f"cartao-{i + 1}", "card", (20 + 313 * i, 84, 301, 100), {"Values": [m]}, titulo=t, alt=t,
-                 objetos={"categoryLabels": [{"properties": {"show": lit(False)}}]})
+                 objetos={"categoryLabels": props(show=False), "labels": props(labelDisplayUnits=1.0)})
           for i, (m, t) in enumerate((("Bolsas", "Bolsas concedidas"), ("Variação desde 2016", "Variação desde 2016"),
                                        ("% EAD", "Parte em EAD"), ("% Integral", "Parte integral")))],
         visual("colunas-modalidade", "columnChart", (20, 196, 410, 252), {**barras_ano, "Series": ["modalidade"]},
                titulo="Bolsas por ano e modalidade", alt="Colunas empilhadas: bolsas presenciais e EAD de 2016 a 2020",
-               objetos=cores_por_categoria("modalidade", "Presencial", "EAD")),
+               objetos={**cores_por_categoria("modalidade", "Presencial", "EAD"), **eixos(labelDisplayUnits=1000.0),
+                        "legend": props(showTitle=False)}),
         visual("colunas-tipo", "columnChart", (442, 196, 410, 252), {**barras_ano, "Series": ["tipo_bolsa"]},
                titulo="Bolsas por ano e tipo", alt="Colunas empilhadas: bolsas integrais e parciais de 2016 a 2020",
-               objetos=cores_por_categoria("tipo_bolsa", "Integral", "Parcial")),
+               objetos={**cores_por_categoria("tipo_bolsa", "Integral", "Parcial"), **eixos(labelDisplayUnits=1000.0),
+                        "legend": props(showTitle=False)}),
         visual("matriz", "pivotTable", (864, 196, 396, 252),
                {"Rows": ["modalidade"], "Columns": ["tipo_bolsa"], "Values": ["Bolsas"]},
                titulo="Modalidade por tipo no ano", alt="Matriz de bolsas por modalidade e tipo no ano escolhido"),
-        visual("linhas-ead", "lineChart", (20, 460, 1240, 222),
+        visual("linhas-ead", "lineChart", (20, 460, 1240, 220),
                {"Category": ["ano"], "Y": ["% EAD Brasil", "% EAD Minas Gerais", "% EAD Belo Horizonte"]},
                titulo="Parte em EAD: Brasil, Minas Gerais e Belo Horizonte",
-               alt="Linhas com a parte das bolsas em EAD nos três lugares, de 2016 a 2020"),
-        texto("rodape", (20, 688, 1240, 28), rodape),
+               alt="Linhas com a parte das bolsas em EAD nos três lugares, de 2016 a 2020",
+               objetos={**eixos(), "dataPoint": [
+                   {"properties": {"fill": cor(c)}, "selector": {"metadata": f"bolsas.% EAD {lugar}"}}
+                   for lugar, c in (("Brasil", "#2f55d4"), ("Minas Gerais", "#ea7a0c"), ("Belo Horizonte", "#0fa678"))]}),
+        texto("rodape", (20, 682, 1240, 38), rodape),
     ]
 
     estados = [
-        texto("titulo", (20, 12, 640, 60), ("Estados e cidades", 20, TINTA, True), ("No ano escolhido.", 10, FRACA, False)),
+        texto("titulo", (20, 4, 640, 78), ("Estados e cidades", 20, TINTA, True), ("No ano escolhido.", 10, FRACA, False)),
         filtro_ano("filtro-ano-estados", (1012, 12, 248, 60)),
-        visual("uf-bolsas", "barChart", (20, 84, 410, 596), {"Category": ["uf"], "Y": ["Bolsas"]}, ordem="Bolsas",
+        visual("uf-bolsas", "barChart", (20, 84, 410, 596), {"Category": ["uf"], "Y": ["Bolsas"]}, ordem="Bolsas", objetos=estados_cabem,
                titulo="Bolsas por estado", alt="Barras com o total de bolsas de cada estado, do maior para o menor"),
-        visual("uf-ead", "barChart", (442, 84, 410, 596), {"Category": ["uf"], "Y": ["% EAD"]}, ordem="% EAD",
+        visual("uf-ead", "barChart", (442, 84, 410, 596), {"Category": ["uf"], "Y": ["% EAD"]}, ordem="% EAD", objetos=estados_cabem,
                titulo="Parte em EAD por estado", alt="Barras com a parte em EAD de cada estado, da maior para a menor"),
         visual("cidades", "tableEx", (864, 84, 396, 596), {"Values": ["cidade", "uf", "Bolsas", "% EAD"]}, ordem="Bolsas",
                titulo="Cidades", alt="Tabela de cidades com total de bolsas e parte em EAD"),
-        texto("rodape", (20, 688, 1240, 28), rodape),
+        texto("rodape", (20, 682, 1240, 38), rodape),
     ]
+
+    for v in estados:
+        if v["name"].startswith("uf-"):  # sem margem interna, sobra altura para mais estados
+            v["visual"]["visualContainerObjects"]["padding"] = props(top=0.0, bottom=0.0)
 
     fixos = ["colunas-modalidade", "colunas-tipo", "linhas-ead"]  # mostram a série inteira
     return [("descobertas", "Descobertas", descoberta, []), ("visao-geral", "Visão geral", geral, fixos),

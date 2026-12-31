@@ -3,10 +3,10 @@
   "name": "rodape",
   "position": {
     "x": 20,
-    "y": 688,
+    "y": 682,
     "z": 0,
     "width": 1240,
-    "height": 28,
+    "height": 38,
     "tabOrder": 11
   },
   "visual": {
