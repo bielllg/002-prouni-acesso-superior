@@ -173,6 +173,32 @@ def eixos(**valor):
     return {"categoryAxis": props(showAxisTitle=False), "valueAxis": props(showAxisTitle=False, **valor)}
 
 
+def tabela(fonte, folga):
+    """Linhas finas no lugar das listras, cabeçalho discreto e total em destaque."""
+    def bloco(numeros=None, **cores):
+        return [{"properties": {**{k: cor(c) for k, c in cores.items()}, **{k: lit(v) for k, v in (numeros or {}).items()}}}]
+    return {
+        "grid": bloco({"gridVertical": False, "gridHorizontal": True, "gridHorizontalWeight": 1.0, "rowPadding": folga},
+                      gridHorizontalColor="#e8ebf5", outlineColor="#e8ebf5"),
+        "columnHeaders": bloco({"fontSize": fonte, "bold": True}, fontColor=FRACA, backColor="#f4f6fc"),
+        "rowHeaders": bloco({"fontSize": fonte}, fontColor=TINTA),
+        "values": bloco({"fontSize": fonte}, fontColorPrimary=TINTA, fontColorSecondary=TINTA,
+                        backColorPrimary="#ffffff", backColorSecondary="#ffffff"),
+        "total": bloco({"fontSize": fonte, "bold": True}, fontColor=TINTA, backColor="#f4f6fc"),
+    }
+
+
+def tabela_cidades():
+    objetos = tabela(10.0, 2.0)
+    objetos["columnHeaders"][0]["properties"]["autoSizeColumnWidth"] = lit(False)
+    objetos["columnWidth"] = [{"properties": {"value": lit(w)}, "selector": {"metadata": f"bolsas.{c}"}}
+                              for c, w in (("cidade", 150.0), ("uf", 38.0), ("Bolsas", 110.0), ("% EAD", 62.0))]
+    objetos["columnFormatting"] = [{"properties": {"dataBars": {
+        "positiveColor": cor("#c9d7fd"), "negativeColor": cor("#c9d7fd"), "axisColor": cor("#ffffff"),
+        "reverseDirection": lit(False), "hideText": lit(False)}}, "selector": {"metadata": "bolsas.Bolsas"}}]
+    return objetos
+
+
 def filtro_ano(nome, caixa):
     objetos = {
         "data": [{"properties": {"mode": lit("Dropdown")}}],
@@ -234,7 +260,7 @@ def paginas(achados):
                         "legend": props(showTitle=False)}),
         visual("matriz", "pivotTable", (864, 196, 396, 252),
                {"Rows": ["modalidade"], "Columns": ["tipo_bolsa"], "Values": ["Bolsas"]},
-               titulo="Modalidade por tipo no ano", alt="Matriz de bolsas por modalidade e tipo no ano escolhido"),
+               titulo="Modalidade por tipo no ano", objetos=tabela(12.0, 8.0), alt="Matriz de bolsas por modalidade e tipo no ano escolhido"),
         linhas("linhas-ead", 20, "% EAD", "Parte em EAD por lugar", 0.4),
         linhas("linhas-integral", 646, "% Integral", "Parte integral por lugar", 1.0),
         texto("rodape", (20, 682, 1240, 38), rodape),
@@ -242,13 +268,13 @@ def paginas(achados):
 
     estados = [
         logo(4),
-        texto("titulo", (268, 4, 420, 78), ("Estados e cidades", 20, TINTA, True), ("No ano escolhido.", 10, FRACA, False)),
+        texto("titulo", (268, 4, 420, 78), ("Estados e cidades", 20, TINTA, True), ("Clique em um estado para ver só as cidades dele.", 10, FRACA, False)),
         filtro_ano("filtro-ano-estados", (1012, 4, 248, 78)),
         visual("uf-bolsas", "barChart", (20, 84, 410, 596), {"Category": ["uf"], "Y": ["Bolsas"]}, ordem="Bolsas", objetos=estados_cabem,
                titulo="Bolsas por estado", alt="Barras com o total de bolsas de cada estado, do maior para o menor"),
         visual("uf-ead", "barChart", (442, 84, 410, 596), {"Category": ["uf"], "Y": ["% EAD"]}, ordem="% EAD", objetos=estados_cabem,
                titulo="Parte em EAD por estado", alt="Barras com a parte em EAD de cada estado, da maior para a menor"),
-        visual("cidades", "tableEx", (864, 84, 396, 596), {"Values": ["cidade", "uf", "Bolsas", "% EAD"]}, ordem="Bolsas",
+        visual("cidades", "tableEx", (864, 84, 396, 596), {"Values": ["cidade", "uf", "Bolsas", "% EAD"]}, ordem="Bolsas", objetos=tabela_cidades(),
                titulo="Cidades", alt="Tabela de cidades com total de bolsas e parte em EAD"),
         texto("rodape", (20, 682, 1240, 38), rodape),
     ]
@@ -257,9 +283,12 @@ def paginas(achados):
         if v["name"].startswith("uf-"):  # sem margem interna, sobra altura para mais estados
             v["visual"]["visualContainerObjects"]["padding"] = props(top=0.0, bottom=0.0)
 
-    fixos = ["colunas-modalidade", "colunas-tipo", "linhas-ead", "linhas-integral"]  # mostram a série inteira
+    graficos = ["colunas-modalidade", "colunas-tipo", "linhas-ead", "linhas-integral"]
+    # pares (origem, destino) em que o clique não filtra: os gráficos mostram todos os anos e as tabelas são só leitura
+    fixos = [("filtro-ano", g) for g in graficos]
+    fixos += [("matriz", v) for v in graficos + [f"cartao-{i}" for i in range(1, 5)]]
     return [("descobertas", "Descobertas", descoberta, []), ("visao-geral", "Visão geral", geral, fixos),
-            ("estados", "Estados e cidades", estados, [])]
+            ("estados", "Estados e cidades", estados, [("cidades", "uf-bolsas"), ("cidades", "uf-ead")])]
 
 
 def relatorio(achados):
@@ -291,8 +320,8 @@ def relatorio(achados):
         pagina = {"$schema": base + "page/1.0.0/schema.json", "name": nome, "displayName": titulo,
                   "displayOption": "FitToPage", "height": 720, "width": 1280}
         if fixos:
-            pagina["visualInteractions"] = [{"source": "filtro-ano", "target": t, "type": "NoFilter"} for t in fixos]
-        assert set(fixos) <= {v["name"] for v in visuais}, fixos
+            pagina["visualInteractions"] = [{"source": o, "target": d, "type": "NoFilter"} for o, d in fixos]
+        assert {n for par in fixos for n in par} <= {v["name"] for v in visuais}, fixos
         assert len({v["name"] for v in visuais}) == len(visuais), nome
         gravar(pasta / "pages" / nome / "page.json", pagina)
         for ordem, v in enumerate(visuais):

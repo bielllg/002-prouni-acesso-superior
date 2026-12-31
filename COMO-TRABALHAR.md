@@ -86,6 +86,7 @@ Preencha com o que realmente foi feito.
 | 30/12/2026 | Logo do Prouni no HTML e no Power BI, com aviso de estudo independente. | Identificar o programa sem parecer um painel oficial. |
 | 30/12/2026 | `PARCIAL` em 2020: mantido como 50%. O dicionário do MEC é de 2016 e não pôde ser lido; a lei da época também previa 25%. Pergunta incluída em `PEDIDO-LAI.md`. | Só o MEC pode confirmar. |
 | 30/12/2026 | Power BI passou a comparar também a parte integral entre Brasil, MG e BH, ao lado da parte em EAD. | A pergunta do projeto trata das duas; o Power BI só mostrava uma. |
+| 30/12/2026 | Tabelas do Power BI redesenhadas, com barras na coluna de bolsas. O clique nas linhas deixou de filtrar os outros visuais; o clique no estado continua filtrando as cidades. | As tabelas pareciam botões e o clique nelas não ajudava a leitura. |
 
 ### Resultado ou demonstração
 

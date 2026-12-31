@@ -26,6 +26,8 @@ Para editar o projeto gerado pelo código:
 
 O filtro de lugar tem busca: digite a cidade, abra o estado e marque. O ano escolhido vale também na página Estados e cidades; o lugar, não.
 
+Em Estados e cidades, clicar na barra de um estado mostra só as cidades dele; clicar de novo desfaz. As tabelas são só leitura: clicar numa linha não muda os outros visuais, e clicar no cabeçalho ordena.
+
 Na Visão geral, os gráficos com todos os anos ignoram o filtro de ano. Os textos da página Descobertas são fixos (Brasil, 2016 contra 2020).
 
 ## Conferir (ano 2020)

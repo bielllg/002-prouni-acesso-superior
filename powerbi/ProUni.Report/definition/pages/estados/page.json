@@ -4,5 +4,17 @@
   "displayName": "Estados e cidades",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "cidades",
+      "target": "uf-bolsas",
+      "type": "NoFilter"
+    },
+    {
+      "source": "cidades",
+      "target": "uf-ead",
+      "type": "NoFilter"
+    }
+  ]
 }

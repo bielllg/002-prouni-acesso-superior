@@ -25,6 +25,46 @@
       "source": "filtro-ano",
       "target": "linhas-integral",
       "type": "NoFilter"
+    },
+    {
+      "source": "matriz",
+      "target": "colunas-modalidade",
+      "type": "NoFilter"
+    },
+    {
+      "source": "matriz",
+      "target": "colunas-tipo",
+      "type": "NoFilter"
+    },
+    {
+      "source": "matriz",
+      "target": "linhas-ead",
+      "type": "NoFilter"
+    },
+    {
+      "source": "matriz",
+      "target": "linhas-integral",
+      "type": "NoFilter"
+    },
+    {
+      "source": "matriz",
+      "target": "cartao-1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "matriz",
+      "target": "cartao-2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "matriz",
+      "target": "cartao-3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "matriz",
+      "target": "cartao-4",
+      "type": "NoFilter"
     }
   ]
 }
