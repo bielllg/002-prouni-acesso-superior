@@ -44,19 +44,19 @@ imagens/           gráficos e telas do SEU resultado
 
 ## Checklist de documentação
 
-- [ ] Objetivo, público, escopo e critério de sucesso: completo
-- [ ] Fluxograma geral: sim (4–6 etapas)
-- [ ] Fluxograma técnico ou de método: sim
-- [ ] Origem, período, versão, licença e granularidade dos dados: documentação completa
-- [ ] Tratamento e dicionário de dados: detalhado, quando aplicável
+- [x] Objetivo, público, escopo e critério de sucesso: completo
+- [x] Fluxograma geral: sim (4–6 etapas)
+- [x] Fluxograma técnico ou de método: sim
+- [x] Origem, período, versão, licença e granularidade dos dados: documentação completa
+- [x] Tratamento e dicionário de dados: detalhado, quando aplicável
 - [ ] Metodologia e ferramentas: decisões e alternativas
 - [ ] Documentação humana e técnica: duas camadas completas
-- [ ] Validação e limitações: testes e evidências completos
+- [x] Validação e limitações: testes e evidências completos
 - [ ] Impacto e recomendações: conforme objetivo e público
-- [ ] Diário de erros e decisões: registrar durante o desenvolvimento
-- [ ] Uso de IA: registro de uso, decisões e validação
-- [ ] GitHub e execução: repositório organizado e instruções
-- [ ] Demonstração: relatório, aplicação, notebook ou simulação
+- [x] Diário de erros e decisões: registrar durante o desenvolvimento
+- [x] Uso de IA: registro de uso, decisões e validação
+- [x] GitHub e execução: repositório organizado e instruções
+- [x] Demonstração: relatório, aplicação, notebook ou simulação
 - [ ] Site, vídeo ou GIF: quando melhorar a demonstração
 - [ ] LinkedIn: recomendado
 - [ ] Conclusão e próximos passos: completa
@@ -79,18 +79,21 @@ Preencha com o que realmente foi feito.
 | 25/12/2026 | Dashboard refeito a partir de referências escolhidas pelo autor: tema claro e escuro, menu com três telas, cartões com variação, mapa de calor e exportação em CSV. | A versão escura estava apertada e repetia o mesmo percentual em vários gráficos. |
 | 30/12/2026 | Incluída a tela de descobertas no HTML e gerado o projeto Power BI (`.pbip`), ainda sem abrir no Power BI Desktop. | O painel mostrava números, mas não dizia o que mudou. |
 | 30/12/2026 | Projeto Power BI aberto no Power BI Desktop: os totais de 2020 de Brasil, MG e BH batem com o HTML. Corrigidos texto cortado, nomes de campos, eixos, cores das linhas e estados escondidos na rolagem. | Arquivos válidos nos esquemas ainda não mostravam como a tela ficava. |
+| 30/12/2026 | Totais comparados com o Sisprouni divulgado pela ABMES: 2016 igual; 2017 e 2018 aqui são 1,8% e 1,3% menores, sem explicação. 2019 e 2020 seguem sem fonte independente. | Dizer até onde os números estão confirmados. |
+| 30/12/2026 | Corrigido: 66 municípios apareciam com dois nomes (por exemplo, Embu das Artes em 2016 e Embu depois). Os totais não mudam. | Ao escolher uma dessas cidades no Power BI, a série ficava partida. |
+| 30/12/2026 | No HTML: contraste do texto no mapa, nota sobre os dados visível também no celular e título de BH mais preciso. | Problemas vistos na revisão das telas. |
 
 ### Resultado ou demonstração
 
-_A preencher._
+`relatorio.html`, o projeto Power BI em `powerbi/` e os gráficos em `imagens/`. Os números estão no [README](README.md).
 
 ### Validação
 
-_A preencher._
+No [README](README.md#validação): recontagem dos arquivos originais e comparação com o Sisprouni.
 
 ### Limitações
 
-_A preencher._
+No [README](README.md#limitações).
 
 ### Uso de IA
 

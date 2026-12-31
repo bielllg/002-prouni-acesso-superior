@@ -183,8 +183,8 @@ def filtro_ano(nome, caixa):
 def paginas(achados):
     estados_cabem = {"categoryAxis": props(showAxisTitle=False, fontSize=8.0), "valueAxis": props(show=False, showAxisTitle=False),
                      "labels": props(show=True, fontSize=8.0, labelDisplayUnits=1.0)}  # sem o eixo de baixo, os 27 cabem
-    rodape = ("Fonte: MEC, ProUni, bolsas concedidas 2016–2020 (ODbL). MG e BH indicam a residência do beneficiário. "
-              "Estudo descritivo; totais ainda não comparados com outra fonte.", 9, FRACA, False)
+    rodape = ("Fonte: MEC, ProUni, bolsas concedidas 2016–2020 (ODbL). MG e BH: residência do beneficiário. "
+              "2016 confere com o Sisprouni (via ABMES); 2017–2018 até 1,8% abaixo; 2019–2020 sem fonte independente.", 9, FRACA, False)
 
     descoberta = [texto("titulo", (24, 10, 1232, 90), ("O que mudou no ProUni entre 2016 e 2020", 22, TINTA, True),
                         ("Brasil. Quatro pontos principais.", 11, FRACA, False))]

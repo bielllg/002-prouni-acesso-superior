@@ -32,7 +32,7 @@
   .icone { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .sobre { margin-top: auto; padding: 14px; border-radius: 14px; background: var(--trilho); font-size: 11.5px; color: var(--fraca); }
   .sobre strong { display: block; margin-bottom: 4px; font-size: 13px; color: var(--tinta); }
-  .sobre a { display: inline-block; margin-top: 8px; padding: 6px 12px; border-radius: 999px; background: var(--azul); color: #fff; text-decoration: none; font-weight: 600; }
+  .sobre a { display: block; width: max-content; margin-top: 8px; padding: 6px 12px; border-radius: 999px; background: var(--azul); color: #fff; text-decoration: none; font-weight: 600; }
 
   main { min-width: 0; padding: 18px 22px 22px; }
   header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 16px; }
@@ -102,6 +102,7 @@
   .achado li { display: grid; grid-template-columns: 96px minmax(0, 1fr) 62px; align-items: center; gap: 8px; font-size: 12px; color: var(--fraca); }
   .achado li b { color: var(--tinta); text-align: right; font-variant-numeric: tabular-nums; }
   .achado li .barra { height: 10px; min-width: 0; }
+  .movel { display: none; }
   .ressalva { color: var(--fraca); font-size: 12px; }
   #dica { position: fixed; z-index: 9; pointer-events: none; padding: 8px 11px; border-radius: 10px; background: #161b33; color: #fff; font-size: 12px; white-space: pre; box-shadow: 0 8px 24px rgb(0 0 0 / .25); }
 
@@ -114,7 +115,8 @@
     .marca { padding: 0 8px 0 0; }
     nav { display: flex; flex-wrap: wrap; }
     nav button { width: auto; padding: 7px 10px; }
-    .sobre { display: none; }
+    aside .sobre { display: none; }
+    .movel { display: block; margin-top: 16px; }
     main { padding: 14px 12px; }
     .controles { margin-left: 0; }
     .grade > * { grid-column: 1 / -1; }
@@ -144,7 +146,7 @@
     </nav>
     <div class="sobre">
       <strong>Sobre os dados</strong>
-      Bolsas concedidas (não ofertadas), 2016 a 2020, licença ODbL. O lugar é a residência do beneficiário. Totais ainda não comparados com outra fonte.
+      Bolsas concedidas (não ofertadas), 2016 a 2020, licença ODbL. O lugar é a residência do beneficiário. Total de 2016 igual ao do Sisprouni (via ABMES); 2017 e 2018 até 1,8% abaixo; 2019 e 2020 sem fonte independente.
       <a href="https://dados.gov.br/dados/conjuntos-dados/mec-prouni">Fonte: MEC</a>
     </div>
   </aside>
@@ -161,7 +163,7 @@
 
     <div class="grade" data-vista="descobertas" hidden>
       <div class="c12 grade" id="achados"></div>
-      <p class="c12 ressalva">Comparação entre 2016 e 2020. Mostram o que mudou, não por quê. Os totais ainda não foram comparados com outra fonte.</p>
+      <p class="c12 ressalva">Comparação entre 2016 e 2020. Mostram o que mudou, não por quê. O total de 2016 confere com o Sisprouni, divulgado pela ABMES; para 2020 não foi encontrada fonte independente.</p>
     </div>
 
     <div class="grade" data-vista="geral" hidden>
@@ -213,6 +215,7 @@
         <div class="rolagem"><table id="tabela"></table></div>
       </section>
     </div>
+    <div class="sobre movel"></div>
   </main>
 </div>
 <div id="dica" hidden></div>
@@ -395,7 +398,7 @@ function mapa(w, h) {
   const lado = Math.min(w / 7, h / 8), x0 = (w - lado * 7) / 2, y0 = (h - lado * 8) / 2, sel = ufDe(estado.lugar);
   $('escala').innerHTML = `${formatoUF(min)}<span></span>${formatoUF(max)}`;
   return Object.entries(UFS).map(([uf, [nome, col, lin]]) => {
-    const v = valorUF(uf), t = f(v), x = x0 + col * lado, y = y0 + lin * lado, tinta = t > 0.5 ? '#fff' : 'var(--tinta)';
+    const v = valorUF(uf), t = f(v), x = x0 + col * lado, y = y0 + lin * lado, tinta = t > 0.85 ? '#fff' : 'var(--tinta)';
     return `<g data-uf="${uf}" tabindex="0" role="button" aria-label="${nome}: ${formatoUF(v)}" data-dica="${nome}\n${formatoUF(v)}">
       <rect x="${x + 2}" y="${y + 2}" width="${lado - 4}" height="${lado - 4}" rx="9" fill="${mistura(t)}" stroke="${uf === sel ? 'var(--ead)' : 'none'}" stroke-width="3"/>
       <text x="${x + lado / 2}" y="${y + lado / 2 + (lado > 44 ? -2 : 4)}" text-anchor="middle" style="fill:${tinta};font-weight:700">${uf}</text>
@@ -416,7 +419,7 @@ function calor(w, h) {
         ANOS.map((a, i) => {
           const v = celula(uf, a), t = f(v);
           return `<rect x="${esq + i * larg + 1.500}" y="${y + 1}" width="${larg - 3}" height="${alt - 2}" rx="4" fill="${mistura(t)}" data-dica="${NOME(uf)}, ${a}\n${formatoUF(v)}"/>
-            <text x="${esq + i * larg + larg / 2}" y="${y + alt / 2 + 3.500}" text-anchor="middle" pointer-events="none" style="fill:${t > 0.5 ? '#fff' : 'var(--tinta)'};font-size:10px">${formatoUF(v)}</text>`;
+            <text x="${esq + i * larg + larg / 2}" y="${y + alt / 2 + 3.500}" text-anchor="middle" pointer-events="none" style="fill:${t > 0.85 ? '#fff' : 'var(--tinta)'};font-size:10px">${formatoUF(v)}</text>`;
         }).join('') + '</g>';
     }).join('');
 }
@@ -482,6 +485,8 @@ function desenhar() {
   }
 }
 
+// no celular o menu fica no topo; a nota dos dados vai para o fim da página
+document.querySelector('.movel').innerHTML = document.querySelector('aside .sobre').innerHTML;
 $('anos').innerHTML = ANOS.map(a => `<button data-ano="${a}">${a}</button>`).join('');
 $('lugar').innerHTML = [['BR', 'Brasil'], ['MG', 'Minas Gerais'], ['BH', 'Belo Horizonte']].map(([v, n]) => `<option value="${v}">${n}</option>`).join('') +
   '<optgroup label="Outros estados">' + Object.keys(UFS).filter(u => u !== 'MG').sort((a, b) => NOME(a).localeCompare(NOME(b))).map(u => `<option value="${u}">${NOME(u)}</option>`).join('') + '</optgroup>';

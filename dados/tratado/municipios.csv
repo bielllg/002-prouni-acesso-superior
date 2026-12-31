@@ -81,12 +81,9 @@ AL,MINADOR DO NEGRAO,Minador do Negrao
 AL,MONTEIROPOLIS,Monteiropolis
 AL,MURICI,Murici
 AL,NOVO LINO,Novo Lino
-AL,"OLHO D""AGUA DAS FLORES","Olho D""agua das Flores"
-AL,"OLHO D""AGUA DO CASADO","Olho D""agua do Casado"
-AL,"OLHO D""AGUA GRANDE","Olho D""agua Grande"
-AL,OLHO D'AGUA DAS FLORES,Olho D'água das Flores
-AL,OLHO D'AGUA DO CASADO,Olho D'água do Casado
-AL,OLHO D'AGUA GRANDE,Olho D'água Grande
+AL,OLHO D AGUA DAS FLORES,Olho d'Água das Flores
+AL,OLHO D AGUA DO CASADO,Olho d'Água do Casado
+AL,OLHO D AGUA GRANDE,Olho d'Água Grande
 AL,OLIVENCA,Olivença
 AL,OURO BRANCO,Ouro Branco
 AL,PALESTINA,Palestina
@@ -119,7 +116,7 @@ AL,SAO MIGUEL DOS MILAGRES,São Miguel dos Milagres
 AL,SAO SEBASTIAO,São Sebastião
 AL,SATUBA,Satuba
 AL,SENADOR RUI PALMEIRA,Senador Rui Palmeira
-AL,"TANQUE D""ARCA","Tanque D""arca"
+AL,TANQUE D ARCA,Tanque d'Arca
 AL,TAQUARANA,Taquarana
 AL,TEOTONIO VILELA,Teotônio Vilela
 AL,TRAIPU,Traipu
@@ -321,8 +318,7 @@ BA,CRISTOPOLIS,Cristópolis
 BA,CRUZ DAS ALMAS,Cruz das Almas
 BA,CURACA,Curaçá
 BA,DARIO MEIRA,Dário Meira
-BA,"DIAS D""AVILA","Dias D""avila"
-BA,DIAS D'AVILA,Dias D'ávila
+BA,DIAS D AVILA,Dias d'Ávila
 BA,DOM BASILIO,Dom Basílio
 BA,DOM MACEDO COSTA,Dom Macedo Costa
 BA,ELISIO MEDRADO,Elísio Medrado
@@ -344,7 +340,6 @@ BA,GAVIAO,Gavião
 BA,GENTIO DO OURO,Gentio do Ouro
 BA,GLORIA,Glória
 BA,GONGOGI,Gongogi
-BA,GOVERNADOR LOMANTO JUNIOR,Governador Lomanto Junior
 BA,GOVERNADOR MANGABEIRA,Governador Mangabeira
 BA,GUAJERU,Guajeru
 BA,GUANAMBI,Guanambi
@@ -621,7 +616,7 @@ BA,VITORIA DA CONQUISTA,Vitória da Conquista
 BA,WAGNER,Wagner
 BA,WANDERLEY,Wanderley
 BA,WENCESLAU GUIMARAES,Wenceslau Guimarães
-BA,XIQUE-XIQUE,Xique-xique
+BA,XIQUE XIQUE,Xique-Xique
 CE,ABAIARA,Abaiara
 CE,ACARAPE,Acarape
 CE,ACARAU,Acaraú
@@ -1098,8 +1093,7 @@ GO,SANTO ANTONIO DE GOIAS,Santo Antônio de Goiás
 GO,SANTO ANTONIO DO DESCOBERTO,Santo Antônio do Descoberto
 GO,SAO DOMINGOS,São Domingos
 GO,SAO FRANCISCO DE GOIAS,São Francisco de Goiás
-GO,"SAO JOAO D""ALIANCA","Sao Joao D""alianca"
-GO,SAO JOAO D'ALIANCA,São João D'aliança
+GO,SAO JOAO D ALIANCA,São João d'Aliança
 GO,SAO JOAO DA PARAUNA,Sao Joao da Parauna
 GO,SAO LUIS DE MONTES BELOS,São Luís de Montes Belos
 GO,SAO LUIZ DO NORTE,São Luíz do Norte
@@ -1110,7 +1104,7 @@ GO,SENADOR CANEDO,Senador Canedo
 GO,SERRANOPOLIS,Serranópolis
 GO,SILVANIA,Silvânia
 GO,SIMOLANDIA,Simolândia
-GO,"SITIO D""ABADIA","Sitio D""abadia"
+GO,SITIO D ABADIA,Sitio d'Abadia
 GO,TAQUARAL DE GOIAS,Taquaral de Goiás
 GO,TERESINA DE GOIAS,Teresina de Goiás
 GO,TEREZOPOLIS DE GOIAS,Terezópolis de Goiás
@@ -1142,7 +1136,7 @@ MA,AMAPA DO MARANHAO,Amapa do Maranhao
 MA,AMARANTE DO MARANHAO,Amarante do Maranhão
 MA,ANAJATUBA,Anajatuba
 MA,ANAPURUS,Anapurus
-MA,APICUM-ACU,Apicum-açu
+MA,APICUM ACU,Apicum-Açu
 MA,ARAGUANA,Araguana
 MA,ARAIOSES,Araioses
 MA,ARAME,Arame
@@ -1190,7 +1184,7 @@ MA,CIDELANDIA,Cidelândia
 MA,CODO,Codó
 MA,COELHO NETO,Coelho Neto
 MA,COLINAS,Colinas
-MA,CONCEICAO DO LAGO-ACU,Conceição do Lago-açu
+MA,CONCEICAO DO LAGO ACU,Conceição do Lago-Açu
 MA,COROATA,Coroatá
 MA,CURURUPU,Cururupu
 MA,DAVINOPOLIS,Davinópolis
@@ -1256,8 +1250,7 @@ MA,NINA RODRIGUES,Nina Rodrigues
 MA,NOVA COLINAS,Nova Colinas
 MA,NOVA IORQUE,Nova Iorque
 MA,NOVA OLINDA DO MARANHAO,Nova Olinda do Maranhão
-MA,"OLHO D""AGUA DAS CUNHAS","Olho D""agua das Cunhas"
-MA,OLHO D'AGUA DAS CUNHAS,Olho D'água das Cunhãs
+MA,OLHO D AGUA DAS CUNHAS,Olho d'Água das Cunhãs
 MA,OLINDA NOVA DO MARANHAO,Olinda Nova do Maranhão
 MA,PACO DO LUMIAR,Paço do Lumiar
 MA,PALMEIRANDIA,Palmeirândia
@@ -1272,8 +1265,7 @@ MA,PEDRO DO ROSARIO,Pedro do Rosário
 MA,PENALVA,Penalva
 MA,PERI MIRIM,Peri Mirim
 MA,PERITORO,Peritoró
-MA,PINDARE MIRIM,Pindare Mirim
-MA,PINDARE-MIRIM,Pindaré-mirim
+MA,PINDARE MIRIM,Pindaré-Mirim
 MA,PINHEIRO,Pinheiro
 MA,PIO XII,Pio Xii
 MA,PIRAPEMAS,Pirapemas
@@ -1670,7 +1662,7 @@ MG,GUARACIAMA,Guaraciama
 MG,GUARANESIA,Guaranésia
 MG,GUARANI,Guarani
 MG,GUARARA,Guarará
-MG,GUARDA-MOR,Guarda-mor
+MG,GUARDA MOR,Guarda-Mor
 MG,GUAXUPE,Guaxupé
 MG,GUIDOVAL,Guidoval
 MG,GUIMARANIA,Guimarânia
@@ -1708,7 +1700,6 @@ MG,IPUIUNA,Ipuiúna
 MG,IRAI DE MINAS,Iraí de Minas
 MG,ITABIRA,Itabira
 MG,ITABIRINHA,Itabirinha
-MG,ITABIRINHA DE MANTENA,Itabirinha de Mantena
 MG,ITABIRITO,Itabirito
 MG,ITACAMBIRA,Itacambira
 MG,ITACARAMBI,Itacarambi
@@ -1877,8 +1868,7 @@ MG,NOVO CRUZEIRO,Novo Cruzeiro
 MG,NOVO ORIENTE DE MINAS,Novo Oriente de Minas
 MG,NOVORIZONTE,Novorizonte
 MG,OLARIA,Olaria
-MG,OLHOS-D AGUA,Olhos-d Agua
-MG,OLHOS-D'AGUA,Olhos-d'água
+MG,OLHOS D AGUA,Olhos-d'Água
 MG,OLIMPIO NORONHA,Olímpio Noronha
 MG,OLIVEIRA,Oliveira
 MG,OLIVEIRA FORTES,Oliveira Fortes
@@ -1939,8 +1929,7 @@ MG,PIEDADE DE PONTE NOVA,Piedade de Ponte Nova
 MG,PIEDADE DO RIO GRANDE,Piedade do Rio Grande
 MG,PIEDADE DOS GERAIS,Piedade dos Gerais
 MG,PIMENTA,Pimenta
-MG,PINGO D AGUA,Pingo D Agua
-MG,PINGO-D'AGUA,Pingo-d'água
+MG,PINGO D AGUA,Pingo-d'Água
 MG,PINTOPOLIS,Pintópolis
 MG,PIRACEMA,Piracema
 MG,PIRAJUBA,Pirajuba
@@ -2116,7 +2105,7 @@ MG,SAO THOME DAS LETRAS,São Thomé das Letras
 MG,SAO TIAGO,São Tiago
 MG,SAO TOMAS DE AQUINO,São Tomás de Aquino
 MG,SAO VICENTE DE MINAS,São Vicente de Minas
-MG,SAPUCAI-MIRIM,Sapucaí-mirim
+MG,SAPUCAI MIRIM,Sapucaí-Mirim
 MG,SARDOA,Sardoá
 MG,SARZEDO,Sarzedo
 MG,SEM PEIXE,Sem Peixe
@@ -2159,7 +2148,6 @@ MG,TIMOTEO,Timóteo
 MG,TIRADENTES,Tiradentes
 MG,TIROS,Tiros
 MG,TOCANTINS,Tocantins
-MG,TOCOS DO MOGI,Tocos do Mogi
 MG,TOCOS DO MOJI,Tocos do Moji
 MG,TOLEDO,Toledo
 MG,TOMBOS,Tombos
@@ -2215,7 +2203,6 @@ MS,AQUIDAUANA,Aquidauana
 MS,ARAL MOREIRA,Aral Moreira
 MS,BANDEIRANTES,Bandeirantes
 MS,BATAGUASSU,Bataguassu
-MS,BATAIPORA,Bataipora
 MS,BATAYPORA,Batayporã
 MS,BELA VISTA,Bela Vista
 MS,BODOQUENA,Bodoquena
@@ -2318,21 +2305,18 @@ MT,COLIDER,Colíder
 MT,COLNIZA,Colniza
 MT,COMODORO,Comodoro
 MT,CONFRESA,Confresa
-MT,"CONQUISTA D""OESTE","Conquista D""oeste"
-MT,CONQUISTA D'OESTE,Conquista D'oeste
+MT,CONQUISTA D OESTE,Conquista d'Oeste
 MT,COTRIGUACU,Cotriguaçu
 MT,CUIABA,Cuiabá
 MT,CURVELANDIA,Curvelândia
-MT,CUVERLANDIA,Cuverlandia
 MT,DENISE,Denise
 MT,DIAMANTINO,Diamantino
 MT,DOM AQUINO,Dom Aquino
 MT,FELIZ NATAL,Feliz Natal
-MT,"FIGUEIROPOLIS D""OESTE","Figueiropolis D""oeste"
+MT,FIGUEIROPOLIS D OESTE,Figueiropolis d'Oeste
 MT,GAUCHA DO NORTE,Gaúcha do Norte
 MT,GENERAL CARNEIRO,General Carneiro
-MT,"GLORIA D""OESTE","Gloria D""oeste"
-MT,GLORIA D'OESTE,Glória D'oeste
+MT,GLORIA D OESTE,Glória d'Oeste
 MT,GUARANTA DO NORTE,Guarantã do Norte
 MT,GUIRATINGA,Guiratinga
 MT,IPIRANGA DO NORTE,Ipiranga do Norte
@@ -2346,13 +2330,11 @@ MT,JUARA,Juara
 MT,JUINA,Juína
 MT,JURUENA,Juruena
 MT,JUSCIMEIRA,Juscimeira
-MT,"LAMBARI D""OESTE","Lambari D""oeste"
-MT,LAMBARI D'OESTE,Lambari D'oeste
+MT,LAMBARI D OESTE,Lambari d'Oeste
 MT,LUCAS DO RIO VERDE,Lucas do Rio Verde
 MT,MARCELANDIA,Marcelândia
 MT,MATUPA,Matupá
-MT,"MIRASSOL D""OESTE","Mirassol D""oeste"
-MT,MIRASSOL D'OESTE,Mirassol D'oeste
+MT,MIRASSOL D OESTE,Mirassol d'Oeste
 MT,NOBRES,Nobres
 MT,NORTELANDIA,Nortelândia
 MT,NOSSA SENHORA DO LIVRAMENTO,Nossa Senhora do Livramento
@@ -2476,8 +2458,8 @@ PA,FLORESTA DO ARAGUAIA,Floresta do Araguaia
 PA,GARRAFAO DO NORTE,Garrafão do Norte
 PA,GOIANESIA DO PARA,Goianésia do Pará
 PA,GURUPA,Gurupa
-PA,IGARAPE-ACU,Igarapé-açu
-PA,IGARAPE-MIRI,Igarapé-miri
+PA,IGARAPE ACU,Igarapé-Açu
+PA,IGARAPE MIRI,Igarapé-Miri
 PA,INHANGAPI,Inhangapi
 PA,IPIXUNA DO PARA,Ipixuna do Pará
 PA,IRITUIA,Irituia
@@ -2514,9 +2496,8 @@ PA,PACAJA,Pacajá
 PA,PALESTINA DO PARA,Palestina do Para
 PA,PARAGOMINAS,Paragominas
 PA,PARAUAPEBAS,Parauapebas
-PA,"PAU D""ARCO","Pau D""arco"
-PA,PAU D'ARCO,Pau D'arco
-PA,PEIXE-BOI,Peixe-boi
+PA,PAU D ARCO,Pau d'Arco
+PA,PEIXE BOI,Peixe-Boi
 PA,PICARRA,Piçarra
 PA,PLACAS,Placas
 PA,PONTA DE PEDRAS,Ponta de Pedras
@@ -2558,7 +2539,7 @@ PA,SOURE,Soure
 PA,TAILANDIA,Tailândia
 PA,TERRA ALTA,Terra Alta
 PA,TERRA SANTA,Terra Santa
-PA,TOME-ACU,Tomé-açu
+PA,TOME ACU,Tomé-Açu
 PA,TRACUATEUA,Tracuateua
 PA,TRAIRAO,Trairão
 PA,TUCUMA,Tucumã
@@ -2619,7 +2600,6 @@ PB,CAJAZEIRINHAS,Cajazeirinhas
 PB,CALDAS BRANDAO,Caldas Brandão
 PB,CAMALAU,Camalaú
 PB,CAMPINA GRANDE,Campina Grande
-PB,CAMPO DE SANTANA,Campo de Santana
 PB,CAPIM,Capim
 PB,CARAUBAS,Caraúbas
 PB,CARRAPATEIRA,Carrapateira
@@ -2676,8 +2656,7 @@ PB,LASTRO,Lastro
 PB,LIVRAMENTO,Livramento
 PB,LOGRADOURO,Logradouro
 PB,LUCENA,Lucena
-PB,"MAE D""AGUA","Mae D""agua"
-PB,MAE D'AGUA,Mãe D'água
+PB,MAE D AGUA,Mãe d'Água
 PB,MALTA,Malta
 PB,MAMANGUAPE,Mamanguape
 PB,MANAIRA,Manaíra
@@ -2699,8 +2678,7 @@ PB,NAZAREZINHO,Nazarezinho
 PB,NOVA FLORESTA,Nova Floresta
 PB,NOVA OLINDA,Nova Olinda
 PB,NOVA PALMEIRA,Nova Palmeira
-PB,"OLHO D""AGUA","Olho D""agua"
-PB,OLHO D'AGUA,Olho D'água
+PB,OLHO D AGUA,Olho d'Água
 PB,OLIVEDOS,Olivedos
 PB,OURO VELHO,Ouro Velho
 PB,PARARI,Parari
@@ -2749,7 +2727,6 @@ PB,SANTAREM,Santarem
 PB,SANTO ANDRE,Santo Andre
 PB,SAO BENTINHO,São Bentinho
 PB,SAO BENTO,São Bento
-PB,SAO BENTO DE POMBAL,Sao Bento de Pombal
 PB,SAO DOMINGOS DE POMBAL,Sao Domingos de Pombal
 PB,SAO DOMINGOS DO CARIRI,São Domingos do Cariri
 PB,SAO FRANCISCO,São Francisco
@@ -2772,7 +2749,6 @@ PB,SAO SEBASTIAO DE LAGOA DE ROCA,São Sebastião de Lagoa de Roça
 PB,SAO SEBASTIAO DO UMBUZEIRO,Sao Sebastiao do Umbuzeiro
 PB,SAO VICENTE DO SERIDO,Sao Vicente do Serido
 PB,SAPE,Sapé
-PB,SERIDO,Seridó
 PB,SERRA BRANCA,Serra Branca
 PB,SERRA DA RAIZ,Serra da Raiz
 PB,SERRA GRANDE,Serra Grande
@@ -2814,7 +2790,6 @@ PE,ARCOVERDE,Arcoverde
 PE,BARRA DE GUABIRABA,Barra de Guabiraba
 PE,BARREIROS,Barreiros
 PE,BELEM DE MARIA,Belém de Maria
-PE,BELEM DE SAO FRANCISCO,Belem de Sao Francisco
 PE,BELEM DO SAO FRANCISCO,Belém do São Francisco
 PE,BELO JARDIM,Belo Jardim
 PE,BETANIA,Betânia
@@ -2881,7 +2856,6 @@ PE,IPOJUCA,Ipojuca
 PE,IPUBI,Ipubi
 PE,ITACURUBA,Itacuruba
 PE,ITAIBA,Itaíba
-PE,ITAMARACA,Itamaraca
 PE,ITAMBE,Itambé
 PE,ITAPETIM,Itapetim
 PE,ITAPISSUMA,Itapissuma
@@ -2897,7 +2871,6 @@ PE,JUPI,Jupi
 PE,JUREMA,Jurema
 PE,LAGOA DE ITAENGA,Lagoa de Itaenga
 PE,LAGOA DO CARRO,Lagoa do Carro
-PE,LAGOA DO ITAENGA,Lagoa do Itaenga
 PE,LAGOA DO OURO,Lagoa do Ouro
 PE,LAGOA DOS GATOS,Lagoa dos Gatos
 PE,LAGOA GRANDE,Lagoa Grande
@@ -3003,8 +2976,7 @@ PI,ARRAIAL,Arraial
 PI,ASSUNCAO DO PIAUI,Assuncao do Piaui
 PI,AVELINO LOPES,Avelino Lopes
 PI,BAIXA GRANDE DO RIBEIRO,Baixa Grande do Ribeiro
-PI,BARRA D ALCANTARA,Barra D Alcantara
-PI,BARRA D'ALCANTARA,Barra D'alcântara
+PI,BARRA D ALCANTARA,Barra d'Alcântara
 PI,BARRAS,Barras
 PI,BARREIRAS DO PIAUI,Barreiras do Piauí
 PI,BARRO DURO,Barro Duro
@@ -3128,8 +3100,7 @@ PI,NOVA SANTA RITA,Nova Santa Rita
 PI,NOVO ORIENTE DO PIAUI,Novo Oriente do Piaui
 PI,NOVO SANTO ANTONIO,Novo Santo Antônio
 PI,OEIRAS,Oeiras
-PI,OLHO D AGUA DO PIAUI,Olho D Agua do Piaui
-PI,OLHO D'AGUA DO PIAUI,Olho D'água do Piauí
+PI,OLHO D AGUA DO PIAUI,Olho d'Água do Piauí
 PI,PADRE MARCOS,Padre Marcos
 PI,PAES LANDIM,Paes Landim
 PI,PAJEU DO PIAUI,Pajeu do Piaui
@@ -3140,7 +3111,7 @@ PI,PARNAGUA,Parnaguá
 PI,PARNAIBA,Parnaíba
 PI,PASSAGEM FRANCA DO PIAUI,Passagem Franca do Piaui
 PI,PATOS DO PIAUI,Patos do Piaui
-PI,PAU D'ARCO DO PIAUI,Pau D'arco do Piauí
+PI,PAU D ARCO DO PIAUI,Pau d'Arco do Piauí
 PI,PAULISTANA,Paulistana
 PI,PAVUSSU,Pavussu
 PI,PEDRO II,Pedro Ii
@@ -3240,7 +3211,6 @@ PR,BARBOSA FERRAZ,Barbosa Ferraz
 PR,BARRA DO JACARE,Barra do Jacaré
 PR,BARRACAO,Barracão
 PR,BELA VISTA DA CAROBA,Bela Vista da Caroba
-PR,BELA VISTA DO CAROBA,Bela Vista do Caroba
 PR,BELA VISTA DO PARAISO,Bela Vista do Paraíso
 PR,BITURUNA,Bituruna
 PR,BOA ESPERANCA,Boa Esperança
@@ -3303,8 +3273,7 @@ PR,CRUZEIRO DO SUL,Cruzeiro do Sul
 PR,CRUZMALTINA,Cruzmaltina
 PR,CURITIBA,Curitiba
 PR,CURIUVA,Curiúva
-PR,"DIAMANTE D""OESTE","Diamante D""oeste"
-PR,DIAMANTE D'OESTE,Diamante D'oeste
+PR,DIAMANTE D OESTE,Diamante d'Oeste
 PR,DIAMANTE DO NORTE,Diamante do Norte
 PR,DIAMANTE DO SUL,Diamante do Sul
 PR,DOIS VIZINHOS,Dois Vizinhos
@@ -3368,8 +3337,7 @@ PR,ITAGUAJE,Itaguajé
 PR,ITAIPULANDIA,Itaipulândia
 PR,ITAMBARACA,Itambaracá
 PR,ITAMBE,Itambé
-PR,"ITAPEJARA D""OESTE","Itapejara D""oeste"
-PR,ITAPEJARA D'OESTE,Itapejara D'oeste
+PR,ITAPEJARA D OESTE,Itapejara d'Oeste
 PR,ITAPERUCU,Itaperuçu
 PR,ITAUNA DO SUL,Itaúna do Sul
 PR,IVAI,Ivaí
@@ -3473,8 +3441,7 @@ PR,PAULO FRONTIN,Paulo Frontin
 PR,PEABIRU,Peabiru
 PR,PEROBAL,Perobal
 PR,PEROLA,Pérola
-PR,"PEROLA D""OESTE","Perola D""oeste"
-PR,PEROLA D'OESTE,Pérola D'oeste
+PR,PEROLA D OESTE,Pérola d'Oeste
 PR,PIEN,Piên
 PR,PINHAIS,Pinhais
 PR,PINHAL DE SAO BENTO,Pinhal de São Bento
@@ -3508,8 +3475,7 @@ PR,QUINTA DO SOL,Quinta do Sol
 PR,QUITANDINHA,Quitandinha
 PR,RAMILANDIA,Ramilândia
 PR,RANCHO ALEGRE,Rancho Alegre
-PR,"RANCHO ALEGRE D""OESTE","Rancho Alegre D""oeste"
-PR,RANCHO ALEGRE D'OESTE,Rancho Alegre D'oeste
+PR,RANCHO ALEGRE D OESTE,Rancho Alegre d'Oeste
 PR,REALEZA,Realeza
 PR,REBOUCAS,Rebouças
 PR,RENASCENCA,Renascença
@@ -3557,8 +3523,7 @@ PR,SAO JOAO,São João
 PR,SAO JOAO DO CAIUA,São João do Caiuá
 PR,SAO JOAO DO IVAI,São João do Ivaí
 PR,SAO JOAO DO TRIUNFO,São João do Triunfo
-PR,"SAO JORGE D""OESTE","Sao Jorge D""oeste"
-PR,SAO JORGE D'OESTE,São Jorge D'oeste
+PR,SAO JORGE D OESTE,São Jorge d'Oeste
 PR,SAO JORGE DO IVAI,São Jorge do Ivaí
 PR,SAO JORGE DO PATROCINIO,São Jorge do Patrocínio
 PR,SAO JOSE DA BOA VISTA,São José da Boa Vista
@@ -3664,7 +3629,6 @@ RJ,NOVA FRIBURGO,Nova Friburgo
 RJ,NOVA IGUACU,Nova Iguaçu
 RJ,PARACAMBI,Paracambi
 RJ,PARAIBA DO SUL,Paraíba do Sul
-RJ,PARATI,Parati
 RJ,PARATY,Paraty
 RJ,PATY DO ALFERES,Paty do Alferes
 RJ,PETROPOLIS,Petrópolis
@@ -3700,10 +3664,9 @@ RJ,SUMIDOURO,Sumidouro
 RJ,TANGUA,Tanguá
 RJ,TERESOPOLIS,Teresópolis
 RJ,TRAJANO DE MORAES,Trajano de Moraes
-RJ,TRAJANO DE MORAIS,Trajano de Morais
 RJ,TRES RIOS,Três Rios
 RJ,VALENCA,Valença
-RJ,VARRE-SAI,Varre-sai
+RJ,VARRE SAI,Varre-Sai
 RJ,VASSOURAS,Vassouras
 RJ,VOLTA REDONDA,Volta Redonda
 RN,ACARI,Acari
@@ -3734,7 +3697,7 @@ RN,CANGUARETAMA,Canguaretama
 RN,CARAUBAS,Caraúbas
 RN,CARNAUBA DOS DANTAS,Carnaúba dos Dantas
 RN,CARNAUBAIS,Carnaubais
-RN,CEARA-MIRIM,Ceará-mirim
+RN,CEARA MIRIM,Ceará-Mirim
 RN,CERRO CORA,Cerro Corá
 RN,CORONEL EZEQUIEL,Coronel Ezequiel
 RN,CORONEL JOAO PESSOA,Coronel Joao Pessoa
@@ -3752,7 +3715,7 @@ RN,FRANCISCO DANTAS,Francisco Dantas
 RN,FRUTUOSO GOMES,Frutuoso Gomes
 RN,GALINHOS,Galinhos
 RN,GOIANINHA,Goianinha
-RN,GOVERNADOR DIX-SEPT ROSADO,Governador Dix-sept Rosado
+RN,GOVERNADOR DIX SEPT ROSADO,Governador Dix-Sept Rosado
 RN,GROSSOS,Grossos
 RN,GUAMARE,Guamaré
 RN,IELMO MARINHO,Ielmo Marinho
@@ -3773,8 +3736,7 @@ RN,JOAO DIAS,Joao Dias
 RN,JOSE DA PENHA,José da Penha
 RN,JUCURUTU,Jucurutu
 RN,JUNDIA,Jundia
-RN,"LAGOA D""ANTA","Lagoa D""anta"
-RN,LAGOA D'ANTA,Lagoa D'anta
+RN,LAGOA D ANTA,Lagoa d'Anta
 RN,LAGOA DE PEDRAS,Lagoa de Pedras
 RN,LAGOA DE VELHOS,Lagoa de Velhos
 RN,LAGOA NOVA,Lagoa Nova
@@ -3797,8 +3759,7 @@ RN,MOSSORO,Mossoró
 RN,NATAL,Natal
 RN,NISIA FLORESTA,Nísia Floresta
 RN,NOVA CRUZ,Nova Cruz
-RN,"OLHO-D""AGUA DO BORGES","Olho-d""agua do Borges"
-RN,OLHO-D'AGUA DO BORGES,Olho-d'água do Borges
+RN,OLHO D AGUA DO BORGES,Olho-d'Água do Borges
 RN,OURO BRANCO,Ouro Branco
 RN,PARANA,Parana
 RN,PARAU,Paraú
@@ -3843,7 +3804,6 @@ RN,SAO JOSE DE MIPIBU,São José de Mipibu
 RN,SAO JOSE DO CAMPESTRE,São José do Campestre
 RN,SAO JOSE DO SERIDO,São José do Seridó
 RN,SAO MIGUEL,São Miguel
-RN,SAO MIGUEL DE TOUROS,Sao Miguel de Touros
 RN,SAO MIGUEL DO GOSTOSO,São Miguel do Gostoso
 RN,SAO PAULO DO POTENGI,São Paulo do Potengi
 RN,SAO PEDRO,São Pedro
@@ -3872,15 +3832,13 @@ RN,TRIUNFO POTIGUAR,Triunfo Potiguar
 RN,UMARIZAL,Umarizal
 RN,UPANEMA,Upanema
 RN,VARZEA,Várzea
-RN,VENHA-VER,Venha-ver
+RN,VENHA VER,Venha-Ver
 RN,VERA CRUZ,Vera Cruz
 RN,VICOSA,Viçosa
-RO,ALTA FLORESTA D OESTE,Alta Floresta D Oeste
-RO,ALTA FLORESTA D'OESTE,Alta Floresta D'oeste
+RO,ALTA FLORESTA D OESTE,Alta Floresta d'Oeste
 RO,ALTO ALEGRE DOS PARECIS,Alto Alegre dos Parecis
 RO,ALTO PARAISO,Alto Paraíso
-RO,ALVORADA D OESTE,Alvorada D Oeste
-RO,ALVORADA D'OESTE,Alvorada D'oeste
+RO,ALVORADA D OESTE,Alvorada d'Oeste
 RO,ARIQUEMES,Ariquemes
 RO,BURITIS,Buritis
 RO,CABIXI,Cabixi
@@ -3895,20 +3853,17 @@ RO,COLORADO DO OESTE,Colorado do Oeste
 RO,CORUMBIARA,Corumbiara
 RO,COSTA MARQUES,Costa Marques
 RO,CUJUBIM,Cujubim
-RO,"ESPIGAO D""OESTE","Espigao D""oeste"
-RO,ESPIGAO D'OESTE,Espigão D'oeste
+RO,ESPIGAO D OESTE,Espigão d'Oeste
 RO,GOVERNADOR JORGE TEIXEIRA,Governador Jorge Teixeira
-RO,GUAJARA-MIRIM,Guajará-mirim
+RO,GUAJARA MIRIM,Guajará-Mirim
 RO,ITAPUA DO OESTE,Itapuã do Oeste
 RO,JARU,Jaru
-RO,JI-PARANA,Ji-paraná
-RO,"MACHADINHO D""OESTE","Machadinho D""oeste"
-RO,MACHADINHO D'OESTE,Machadinho D'oeste
+RO,JI PARANA,Ji-Paraná
+RO,MACHADINHO D OESTE,Machadinho d'Oeste
 RO,MINISTRO ANDREAZZA,Ministro Andreazza
 RO,MIRANTE DA SERRA,Mirante da Serra
 RO,MONTE NEGRO,Monte Negro
-RO,NOVA BRASILANDIA D OESTE,Nova Brasilandia D Oeste
-RO,NOVA BRASILANDIA D'OESTE,Nova Brasilândia D'oeste
+RO,NOVA BRASILANDIA D OESTE,Nova Brasilândia d'Oeste
 RO,NOVA MAMORE,Nova Mamoré
 RO,NOVA UNIAO,Nova União
 RO,NOVO HORIZONTE DO OESTE,Novo Horizonte do Oeste
@@ -3921,10 +3876,8 @@ RO,PRESIDENTE MEDICI,Presidente Médici
 RO,PRIMAVERA DE RONDONIA,Primavera de Rondônia
 RO,RIO CRESPO,Rio Crespo
 RO,ROLIM DE MOURA,Rolim de Moura
-RO,"SANTA LUZIA D""OESTE","Santa Luzia D""oeste"
-RO,SANTA LUZIA D'OESTE,Santa Luzia D'oeste
-RO,SAO FELIPE D OESTE,Sao Felipe D Oeste
-RO,SAO FELIPE D'OESTE,São Felipe D'oeste
+RO,SANTA LUZIA D OESTE,Santa Luzia d'Oeste
+RO,SAO FELIPE D OESTE,São Felipe d'Oeste
 RO,SAO FRANCISCO DO GUAPORE,São Francisco do Guaporé
 RO,SAO MIGUEL DO GUAPORE,São Miguel do Guaporé
 RO,SERINGUEIRAS,Seringueiras
@@ -4052,7 +4005,6 @@ RS,CERRO LARGO,Cerro Largo
 RS,CHAPADA,Chapada
 RS,CHARQUEADAS,Charqueadas
 RS,CHARRUA,Charrua
-RS,CHIAPETA,Chiapeta
 RS,CHIAPETTA,Chiapetta
 RS,CHUI,Chuí
 RS,CHUVISCA,Chuvisca
@@ -4091,8 +4043,8 @@ RS,ELDORADO DO SUL,Eldorado do Sul
 RS,ENCANTADO,Encantado
 RS,ENCRUZILHADA DO SUL,Encruzilhada do Sul
 RS,ENGENHO VELHO,Engenho Velho
+RS,ENTRE IJUIS,Entre-Ijuís
 RS,ENTRE RIOS DO SUL,Entre Rios do Sul
-RS,ENTRE-IJUIS,Entre-ijuís
 RS,EREBANGO,Erebango
 RS,ERECHIM,Erechim
 RS,ERNESTINA,Ernestina
@@ -4214,7 +4166,7 @@ RS,MOSTARDAS,Mostardas
 RS,MUCUM,Muçum
 RS,MUITOS CAPOES,Muitos Capões
 RS,MULITERNO,Muliterno
-RS,NAO-ME-TOQUE,Não-me-toque
+RS,NAO ME TOQUE,Não-Me-Toque
 RS,NICOLAU VERGUEIRO,Nicolau Vergueiro
 RS,NONOAI,Nonoai
 RS,NOVA ALVORADA,Nova Alvorada
@@ -4306,7 +4258,7 @@ RS,SALTO DO JACUI,Salto do Jacuí
 RS,SALVADOR DAS MISSOES,Salvador das Missões
 RS,SALVADOR DO SUL,Salvador do Sul
 RS,SANANDUVA,Sananduva
-RS,SANT'ANA DO LIVRAMENTO,Sant'ana do Livramento
+RS,SANT ANA DO LIVRAMENTO,Sant'Ana do Livramento
 RS,SANTA BARBARA DO SUL,Santa Bárbara do Sul
 RS,SANTA CECILIA DO SUL,Santa Cecília do Sul
 RS,SANTA CLARA DO SUL,Santa Clara do Sul
@@ -4318,7 +4270,6 @@ RS,SANTA ROSA,Santa Rosa
 RS,SANTA TEREZA,Santa Tereza
 RS,SANTA VITORIA DO PALMAR,Santa Vitória do Palmar
 RS,SANTANA DA BOA VISTA,Santana da Boa Vista
-RS,SANTANA DO LIVRAMENTO,Santana do Livramento
 RS,SANTIAGO,Santiago
 RS,SANTO ANGELO,Santo Ângelo
 RS,SANTO ANTONIO DA PATRULHA,Santo Antônio da Patrulha
@@ -4443,7 +4394,7 @@ RS,VISTA ALEGRE DO PRATA,Vista Alegre do Prata
 RS,VISTA GAUCHA,Vista Gaúcha
 RS,VITORIA DAS MISSOES,Vitória das Missões
 RS,WESTFALIA,Westfalia
-RS,XANGRI-LA,Xangri-lá
+RS,XANGRI LA,Xangri-Lá
 SC,ABDON BATISTA,Abdon Batista
 SC,ABELARDO LUZ,Abelardo Luz
 SC,AGROLANDIA,Agrolândia
@@ -4550,8 +4501,7 @@ SC,GUARACIABA,Guaraciaba
 SC,GUARAMIRIM,Guaramirim
 SC,GUARUJA DO SUL,Guarujá do Sul
 SC,GUATAMBU,Guatambú
-SC,"HERVAL D""OESTE","Herval D""oeste"
-SC,HERVAL D'OESTE,Herval D'oeste
+SC,HERVAL D OESTE,Herval d'Oeste
 SC,IBIAM,Ibiam
 SC,IBICARE,Ibicaré
 SC,IBIRAMA,Ibirama
@@ -4641,7 +4591,6 @@ SC,PENHA,Penha
 SC,PERITIBA,Peritiba
 SC,PESCARIA BRAVA,Pescaria Brava
 SC,PETROLANDIA,Petrolândia
-SC,PICARRAS,Picarras
 SC,PINHALZINHO,Pinhalzinho
 SC,PINHEIRO PRETO,Pinheiro Preto
 SC,PIRATUBA,Piratuba
@@ -4655,7 +4604,6 @@ SC,PORTO UNIAO,Porto União
 SC,POUSO REDONDO,Pouso Redondo
 SC,PRAIA GRANDE,Praia Grande
 SC,PRESIDENTE CASTELLO BRANCO,Presidente Castello Branco
-SC,PRESIDENTE CASTELO BRANCO,Presidente Castelo Branco
 SC,PRESIDENTE GETULIO,Presidente Getúlio
 SC,PRESIDENTE NEREU,Presidente Nereu
 SC,PRINCESA,Princesa
@@ -4771,8 +4719,7 @@ SE,INDIAROBA,Indiaroba
 SE,ITABAIANA,Itabaiana
 SE,ITABAIANINHA,Itabaianinha
 SE,ITABI,Itabi
-SE,"ITAPORANGA D""AJUDA","Itaporanga D""ajuda"
-SE,ITAPORANGA D'AJUDA,Itaporanga D'ajuda
+SE,ITAPORANGA D AJUDA,Itaporanga d'Ajuda
 SE,JAPARATUBA,Japaratuba
 SE,JAPOATA,Japoatã
 SE,LAGARTO,Lagarto
@@ -4846,8 +4793,7 @@ SP,ANGATUBA,Angatuba
 SP,ANHEMBI,Anhembi
 SP,ANHUMAS,Anhumas
 SP,APARECIDA,Aparecida
-SP,"APARECIDA D""OESTE","Aparecida D""oeste"
-SP,APARECIDA D'OESTE,Aparecida D'oeste
+SP,APARECIDA D OESTE,Aparecida d'Oeste
 SP,APIAI,Apiaí
 SP,ARACARIGUAMA,Araçariguama
 SP,ARACATUBA,Araçatuba
@@ -4857,7 +4803,7 @@ SP,ARANDU,Arandu
 SP,ARAPEI,Arapeí
 SP,ARARAQUARA,Araraquara
 SP,ARARAS,Araras
-SP,ARCO-IRIS,Arco-iris
+SP,ARCO IRIS,Arco-Iris
 SP,AREALVA,Arealva
 SP,AREIAS,Areias
 SP,AREIOPOLIS,Areiópolis
@@ -4893,7 +4839,7 @@ SP,BERNARDINO DE CAMPOS,Bernardino de Campos
 SP,BERTIOGA,Bertioga
 SP,BILAC,Bilac
 SP,BIRIGUI,Birigui
-SP,BIRITIBA-MIRIM,Biritiba-mirim
+SP,BIRITIBA MIRIM,Biritiba-Mirim
 SP,BOA ESPERANCA DO SUL,Boa Esperança do Sul
 SP,BOCAINA,Bocaina
 SP,BOFETE,Bofete
@@ -4987,16 +4933,14 @@ SP,ELDORADO,Eldorado
 SP,ELIAS FAUSTO,Elias Fausto
 SP,ELISIARIO,Elisiario
 SP,EMBAUBA,Embaúba
-SP,EMBU,Embu
 SP,EMBU DAS ARTES,Embu das Artes
-SP,EMBU-GUACU,Embu-guaçu
+SP,EMBU GUACU,Embu-Guaçu
 SP,EMILIANOPOLIS,Emilianópolis
 SP,ENGENHEIRO COELHO,Engenheiro Coelho
 SP,ESPIRITO SANTO DO PINHAL,Espírito Santo do Pinhal
 SP,ESPIRITO SANTO DO TURVO,Espírito Santo do Turvo
 SP,ESTIVA GERBI,Estiva Gerbi
-SP,"ESTRELA D""OESTE","Estrela D""oeste"
-SP,ESTRELA D'OESTE,Estrela D'oeste
+SP,ESTRELA D OESTE,Estrela d'Oeste
 SP,ESTRELA DO NORTE,Estrela do Norte
 SP,EUCLIDES DA CUNHA PAULISTA,Euclides da Cunha Paulista
 SP,FARTURA,Fartura
@@ -5027,8 +4971,7 @@ SP,GUAPIARA,Guapiara
 SP,GUARA,Guará
 SP,GUARACAI,Guaraçaí
 SP,GUARACI,Guaraci
-SP,"GUARANI D""OESTE","Guarani D""oeste"
-SP,GUARANI D'OESTE,Guarani D'oeste
+SP,GUARANI D OESTE,Guarani d'Oeste
 SP,GUARANTA,Guarantã
 SP,GUARARAPES,Guararapes
 SP,GUARAREMA,Guararema
@@ -5063,7 +5006,6 @@ SP,INDAIATUBA,Indaiatuba
 SP,INDIANA,Indiana
 SP,INDIAPORA,Indiaporã
 SP,INUBIA PAULISTA,Inúbia Paulista
-SP,IPAUCU,Ipaucu
 SP,IPAUSSU,Ipaussu
 SP,IPERO,Iperó
 SP,IPEUNA,Ipeúna
@@ -5170,9 +5112,7 @@ SP,MIRASSOLANDIA,Mirassolândia
 SP,MOCOCA,Mococa
 SP,MOGI DAS CRUZES,Mogi das Cruzes
 SP,MOGI GUACU,Mogi Guaçu
-SP,MOGI-GUACU,Mogi-guacu
-SP,MOGI-MIRIM,Mogi-mirim
-SP,MOJI MIRIM,Moji Mirim
+SP,MOGI MIRIM,Mogi-Mirim
 SP,MOMBUCA,Mombuca
 SP,MONCOES,Monções
 SP,MONGAGUA,Mongaguá
@@ -5223,8 +5163,7 @@ SP,OUROESTE,Ouroeste
 SP,PACAEMBU,Pacaembu
 SP,PALESTINA,Palestina
 SP,PALMARES PAULISTA,Palmares Paulista
-SP,"PALMEIRA D""OESTE","Palmeira D""oeste"
-SP,PALMEIRA D'OESTE,Palmeira D'oeste
+SP,PALMEIRA D OESTE,Palmeira d'Oeste
 SP,PALMITAL,Palmital
 SP,PANORAMA,Panorama
 SP,PARAGUACU PAULISTA,Paraguaçu Paulista
@@ -5234,7 +5173,7 @@ SP,PARANAPANEMA,Paranapanema
 SP,PARANAPUA,Paranapua
 SP,PARAPUA,Parapuã
 SP,PARDINHO,Pardinho
-SP,PARIQUERA-ACU,Pariquera-açu
+SP,PARIQUERA ACU,Pariquera-Açu
 SP,PARISI,Parisi
 SP,PATROCINIO PAULISTA,Patrocínio Paulista
 SP,PAULICEIA,Pauliceia
@@ -5341,11 +5280,9 @@ SP,SALTO GRANDE,Salto Grande
 SP,SANDOVALINA,Sandovalina
 SP,SANTA ADELIA,Santa Adélia
 SP,SANTA ALBERTINA,Santa Albertina
-SP,SANTA BARBARA D'OESTE,Santa Bárbara D'oeste
-SP,SANTA BARBARA D`OESTE,Santa Barbara D`oeste
+SP,SANTA BARBARA D OESTE,Santa Bárbara d'Oeste
 SP,SANTA BRANCA,Santa Branca
-SP,"SANTA CLARA D""OESTE","Santa Clara D""oeste"
-SP,SANTA CLARA D'OESTE,Santa Clara D'oeste
+SP,SANTA CLARA D OESTE,Santa Clara d'Oeste
 SP,SANTA CRUZ DA CONCEICAO,Santa Cruz da Conceição
 SP,SANTA CRUZ DA ESPERANCA,Santa Cruz da Esperanca
 SP,SANTA CRUZ DAS PALMEIRAS,Santa Cruz das Palmeiras
@@ -5380,8 +5317,7 @@ SP,SAO FRANCISCO,São Francisco
 SP,SAO JOAO DA BOA VISTA,São João da Boa Vista
 SP,SAO JOAO DAS DUAS PONTES,São João das Duas Pontes
 SP,SAO JOAO DE IRACEMA,Sao Joao de Iracema
-SP,"SAO JOAO DO PAU D""ALHO","Sao Joao do Pau D""alho"
-SP,SAO JOAO DO PAU D'ALHO,São João do Pau D'alho
+SP,SAO JOAO DO PAU D ALHO,São João do Pau d'Alho
 SP,SAO JOAQUIM DA BARRA,São Joaquim da Barra
 SP,SAO JOSE DA BELA VISTA,São José da Bela Vista
 SP,SAO JOSE DO BARREIRO,São José do Barreiro
@@ -5512,7 +5448,6 @@ TO,COLINAS DO TOCANTINS,Colinas do Tocantins
 TO,COLMEIA,Colméia
 TO,COMBINADO,Combinado
 TO,CONCEICAO DO TOCANTINS,Conceição do Tocantins
-TO,COUTO DE MAGALHAES,Couto de Magalhaes
 TO,COUTO MAGALHAES,Couto Magalhães
 TO,CRISTALANDIA,Cristalândia
 TO,CRIXAS DO TOCANTINS,Crixás do Tocantins
@@ -5564,8 +5499,7 @@ TO,PALMEIRAS DO TOCANTINS,Palmeiras do Tocantins
 TO,PALMEIROPOLIS,Palmeirópolis
 TO,PARAISO DO TOCANTINS,Paraíso do Tocantins
 TO,PARANA,Paranã
-TO,"PAU D""ARCO","Pau D""arco"
-TO,PAU D'ARCO,Pau D'arco
+TO,PAU D ARCO,Pau d'Arco
 TO,PEDRO AFONSO,Pedro Afonso
 TO,PEIXE,Peixe
 TO,PEQUIZEIRO,Pequizeiro

@@ -9,7 +9,7 @@ Como a participação do EAD e das bolsas integrais e parciais concedidas pelo P
 1. **Menos bolsas:** o total caiu 30,3% entre 2016 e 2020, e a maior parte da queda veio em 2020.
 2. **A queda foi no presencial:** as bolsas presenciais caíram 41,0% enquanto as de EAD cresceram 12,5%.
 3. **A fatia integral subiu, o número não:** as parciais caíram 55,9% e as integrais, 16,9%.
-4. **Belo Horizonte perdeu mais:** −46,6%, contra −24,8% em Minas Gerais e −30,3% no Brasil.
+4. **Belo Horizonte perdeu mais que o país:** −46,6%, contra −24,8% em Minas Gerais e −30,3% no Brasil.
 
 ![Tela de descobertas do dashboard](imagens/descobertas.png)
 
@@ -48,7 +48,7 @@ Há filtros por lugar e ano e tema claro ou escuro.
 
 ## Versão Power BI
 
-[`powerbi/ProUni.pbip`](powerbi/GUIA.md) é um projeto com três páginas, medidas DAX e tema, gerado por `src/powerbi.py`. Foi aberto e conferido no Power BI Desktop: os totais de 2020 de Brasil, Minas Gerais e Belo Horizonte batem com os do HTML. O passo a passo está no [guia](powerbi/GUIA.md); o `.pbix` ainda não foi salvo.
+[`powerbi/ProUni.pbip`](powerbi/GUIA.md) é um projeto com três páginas, medidas DAX e tema, gerado por `src/powerbi.py`. Foi aberto e conferido no Power BI Desktop: as medidas batem com os números do HTML em todos os estados e anos. O passo a passo está no [guia](powerbi/GUIA.md); o `.pbix` ainda não foi salvo.
 
 ![Visão geral no Power BI](imagens/powerbi-visao-geral.png)
 
@@ -91,7 +91,23 @@ flowchart TD
 
 As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/DICIONARIO.md).
 
-**Validação:** o total tratado de cada ano é igual ao número de linhas preenchidas do arquivo original, e EAD + presencial e integral + parcial somam o total em todos os recortes. São verificações internas. Busquei totais anuais de bolsas concedidas em outra fonte para comparar e não encontrei, então essa conferência segue pendente.
+## Validação
+
+**Contra os próprios arquivos:** o total tratado de cada ano é igual ao número de linhas preenchidas do original, e EAD + presencial e integral + parcial somam o total em todos os recortes. Uma recontagem separada, direto dos arquivos originais, deu os mesmos números do HTML e do Power BI em todos os estados e anos.
+
+**Contra outra fonte:** a [ABMES](https://abmes.org.br/arquivos/pesquisas/ABMESPesquisa_PROUNI2019.pdf) (associação do setor) publicou totais do Sisprouni, o sistema do MEC, até 2018.
+
+| Ano | Este projeto | Sisprouni, via ABMES | Diferença | EAD aqui | EAD na ABMES |
+| --- | --- | --- | --- | --- | --- |
+| 2016 | 239.262 | 239.262 | 0 | 20,0% | 20% |
+| 2017 | 236.636 | 240.883 | −4.247 (−1,8%) | 22,1% | 25% |
+| 2018 | 241.032 | 244.117 | −3.085 (−1,3%) | 23,8% | 28% |
+| 2019 | 225.555 | não encontrado | | 29,8% | |
+| 2020 | 166.830 | não encontrado | | 32,3% | |
+
+- A diferença de 2017 e 2018 não foi explicada. As descobertas comparam 2016 com 2020 e não dependem desses dois anos.
+- Uma [dissertação da Unioeste](https://tede.unioeste.br/bitstream/tede/8204/2/Juliana%20P.%20Vasconcelos.pdf) chegou aos mesmos cinco totais e percentuais. Ela usa os mesmos dados abertos do MEC: confirma o processamento, não a fonte.
+- O [MEC informou ao Senado](https://legis.senado.leg.br/sdleg-getter/documento/download/0eebc373-4bae-4fe3-8422-c1279c1ffe8f) 2.978.686 bolsas ocupadas de 2005 a 2021. O número é compatível com os totais daqui, mas não permite conferir cada ano.
 
 ## Limitações
 
@@ -99,12 +115,13 @@ As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/
 - MG e BH são o local de **residência** do beneficiário, não da instituição.
 - O arquivo de 2020 informa apenas `PARCIAL`; foi assumido que equivale a `PARCIAL 50%`.
 - O CSV de 2019 tem 15.477 linhas vazias, descartadas. Não foi possível saber se faltam registros.
+- Os totais de 2019 e 2020 não têm confirmação independente, e os de 2017 e 2018 ficam abaixo dos do Sisprouni.
 - A queda de 2020 não foi investigada.
 - O dicionário oficial do MEC não foi consultado.
 
 ## Próximos passos (pendente)
 
-- Conferir os totais com outra fonte oficial.
+- Pedir ao MEC os totais anuais de 2017 a 2020, para explicar a diferença e confirmar os dois últimos anos.
 - Publicar o relatório como site.
 - Testar os filtros do Power BI com o mouse e salvar o `.pbix`.
 - Análise por curso, por habitante (IBGE) e por perfil dos beneficiários.

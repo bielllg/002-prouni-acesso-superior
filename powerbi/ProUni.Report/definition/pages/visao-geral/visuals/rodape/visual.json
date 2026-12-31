@@ -20,7 +20,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Fonte: MEC, ProUni, bolsas concedidas 2016–2020 (ODbL). MG e BH indicam a residência do beneficiário. Estudo descritivo; totais ainda não comparados com outra fonte.",
+                    "value": "Fonte: MEC, ProUni, bolsas concedidas 2016–2020 (ODbL). MG e BH: residência do beneficiário. 2016 confere com o Sisprouni (via ABMES); 2017–2018 até 1,8% abaixo; 2019–2020 sem fonte independente.",
                     "textStyle": {
                       "fontSize": "9pt",
                       "color": "#69718c"

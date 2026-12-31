@@ -5,6 +5,7 @@ Uso (na pasta do projeto): python src/tratar.py
 import collections
 import csv
 import io
+import re
 import unicodedata
 import zipfile
 from pathlib import Path
@@ -26,6 +27,32 @@ MODALIDADE = {"PRESENCIAL": "Presencial", "EAD": "EAD", "EDUCACAO A DISTANCIA": 
 TIPO = {
     "BOLSA INTEGRAL": "Integral", "INTEGRAL": "Integral",
     "BOLSA PARCIAL 50%": "Parcial", "PARCIAL": "Parcial",
+}
+# o mesmo município com nomes diferentes em 2016 e de 2017 em diante; os dois nunca aparecem no mesmo ano
+RENOMEADOS = {
+    ("BA", "GOVERNADOR LOMANTO JUNIOR"): "BARRO PRETO",
+    ("MG", "ITABIRINHA DE MANTENA"): "ITABIRINHA",
+    ("MG", "TOCOS DO MOGI"): "TOCOS DO MOJI",
+    ("MS", "BATAIPORA"): "BATAYPORA",
+    ("MT", "CUVERLANDIA"): "CURVELANDIA",
+    ("PB", "CAMPO DE SANTANA"): "TACIMA",
+    ("PB", "SAO BENTO DE POMBAL"): "SAO BENTINHO",
+    ("PB", "SERIDO"): "SAO VICENTE DO SERIDO",
+    ("PE", "BELEM DE SAO FRANCISCO"): "BELEM DO SAO FRANCISCO",
+    ("PE", "ITAMARACA"): "ILHA DE ITAMARACA",
+    ("PE", "LAGOA DO ITAENGA"): "LAGOA DE ITAENGA",
+    ("PR", "BELA VISTA DO CAROBA"): "BELA VISTA DA CAROBA",
+    ("RJ", "PARATI"): "PARATY",
+    ("RJ", "TRAJANO DE MORAIS"): "TRAJANO DE MORAES",
+    ("RN", "SAO MIGUEL DE TOUROS"): "SAO MIGUEL DO GOSTOSO",
+    ("RS", "CHIAPETA"): "CHIAPETTA",
+    ("RS", "SANTANA DO LIVRAMENTO"): "SANT ANA DO LIVRAMENTO",
+    ("SC", "PICARRAS"): "BALNEARIO PICARRAS",
+    ("SC", "PRESIDENTE CASTELO BRANCO"): "PRESIDENTE CASTELLO BRANCO",
+    ("SP", "EMBU"): "EMBU DAS ARTES",
+    ("SP", "IPAUCU"): "IPAUSSU",
+    ("SP", "MOJI MIRIM"): "MOGI MIRIM",
+    ("TO", "COUTO DE MAGALHAES"): "COUTO MAGALHAES",
 }
 
 
@@ -56,15 +83,17 @@ def coluna(linha, *nomes):
 
 
 def nome_exibicao(grafias):
-    """Prefere a grafia com acento e põe em maiúsculas só o início das palavras."""
-    nome = sorted(grafias, key=lambda g: (g.isascii(), g))[0]
-    palavras = [p if p in ("de", "do", "da", "dos", "das", "e") else p[:1].upper() + p[1:] for p in nome.lower().split()]
-    return " ".join(palavras)
+    """Prefere a grafia com acento e apóstrofo e põe em maiúsculas só o início das palavras."""
+    grafias = {re.sub('["`´]', "'", g) for g in grafias}
+    nome = sorted(grafias, key=lambda g: (g.isascii(), "'" not in g, g))[0].lower()
+    nome = re.sub(r"(^|[\s'-])(\w)", lambda m: m[1] + m[2].upper(), nome)
+    return re.sub(r"(?<= )(De|Do|Da|Dos|Das|E)(?= )|\bD(?=')", lambda m: m[0].lower(), nome)
 
 
 def tratar(ano, linhas, grafias):
     """Conta bolsas por (ano, uf, município, modalidade, tipo). Valor desconhecido interrompe."""
     contagem = collections.Counter()
+    originais = set()
     vazias = 0
     for linha in linhas:
         if not any(linha.values()):
@@ -72,8 +101,13 @@ def tratar(ano, linhas, grafias):
             continue
         uf = normalizar(coluna(linha, "SIGLA_UF_BENEFICIARIO_BOLSA", "UF_BENEFICIARIO"))
         original = coluna(linha, "MUNICIPIO_BENEFICIARIO_BOLSA", "MUNICIPIO_BENEFICIARIO")
-        municipio = normalizar(original)
-        grafias[(uf, municipio)].add(" ".join(original.split()))
+        # aspas, hífen e apóstrofo mudam de um ano para outro: viram espaço
+        municipio = " ".join(re.sub("[^A-Z]", " ", normalizar(original)).split())
+        originais.add((uf, normalizar(original)))
+        if (uf, municipio) in RENOMEADOS:
+            municipio = RENOMEADOS[uf, municipio]
+        else:
+            grafias[(uf, municipio)].add(" ".join(original.split()))
         assert linha["ANO_CONCESSAO_BOLSA"] == str(ano), (ano, linha["ANO_CONCESSAO_BOLSA"])
         assert len(uf) == 2 and municipio, (ano, uf, municipio)
         chave = (
@@ -82,6 +116,8 @@ def tratar(ano, linhas, grafias):
             TIPO[normalizar(linha["TIPO_BOLSA"])],
         )
         contagem[chave] += 1
+    # unificar grafias não pode juntar dois municípios diferentes
+    assert len(originais) == len({chave[1:3] for chave in contagem}), ano
     return contagem, vazias
 
 

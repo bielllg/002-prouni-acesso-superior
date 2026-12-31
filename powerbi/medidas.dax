@@ -1,5 +1,5 @@
 -- Tabela do modelo: bolsas (dados/tratado/bolsas.csv). Crie uma medida por vez, na ordem.
--- Não testadas no Power BI: confira com a tabela do GUIA.md.
+-- Conferidas em 30/12/2026 no Power BI Desktop com a recontagem dos arquivos originais, por estado e ano.
 
 Bolsas = SUM ( bolsas[quantidade] )
 

@@ -31,6 +31,8 @@ Na Visão geral, os gráficos com todos os anos ignoram o filtro de ano. Os text
 | Minas Gerais (`MG`) | 18.938 | 28,2% | 73,0% | −24,8% |
 | Belo Horizonte (`MG` > `Belo Horizonte`) | 3.064 | 20,4% | 68,9% | −46,6% |
 
+Em 30/12/2026, as nove medidas foram consultadas no modelo aberto, por estado e ano, e comparadas com uma recontagem dos arquivos originais: 1.305 valores, nenhuma diferença.
+
 Se algum número divergir, pare e revise os filtros antes de continuar.
 
 ## Antes de dar por pronto

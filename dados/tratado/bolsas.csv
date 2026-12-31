@@ -159,11 +159,11 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,AL,MURICI,Presencial,Integral,4
 2016,AL,NOVO LINO,EAD,Integral,1
 2016,AL,NOVO LINO,Presencial,Integral,1
-2016,AL,OLHO D'AGUA DAS FLORES,EAD,Integral,3
-2016,AL,OLHO D'AGUA DAS FLORES,EAD,Parcial,1
-2016,AL,OLHO D'AGUA DO CASADO,EAD,Parcial,1
-2016,AL,OLHO D'AGUA DO CASADO,Presencial,Integral,1
-2016,AL,OLHO D'AGUA GRANDE,EAD,Integral,1
+2016,AL,OLHO D AGUA DAS FLORES,EAD,Integral,3
+2016,AL,OLHO D AGUA DAS FLORES,EAD,Parcial,1
+2016,AL,OLHO D AGUA DO CASADO,EAD,Parcial,1
+2016,AL,OLHO D AGUA DO CASADO,Presencial,Integral,1
+2016,AL,OLHO D AGUA GRANDE,EAD,Integral,1
 2016,AL,OLIVENCA,EAD,Integral,1
 2016,AL,OLIVENCA,Presencial,Integral,1
 2016,AL,OURO BRANCO,EAD,Integral,2
@@ -669,10 +669,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,BA,CURACA,Presencial,Integral,3
 2016,BA,CURACA,Presencial,Parcial,2
 2016,BA,DARIO MEIRA,Presencial,Parcial,1
-2016,BA,DIAS D'AVILA,EAD,Integral,17
-2016,BA,DIAS D'AVILA,EAD,Parcial,8
-2016,BA,DIAS D'AVILA,Presencial,Integral,10
-2016,BA,DIAS D'AVILA,Presencial,Parcial,20
+2016,BA,DIAS D AVILA,EAD,Integral,17
+2016,BA,DIAS D AVILA,EAD,Parcial,8
+2016,BA,DIAS D AVILA,Presencial,Integral,10
+2016,BA,DIAS D AVILA,Presencial,Parcial,20
 2016,BA,DOM BASILIO,Presencial,Integral,6
 2016,BA,DOM MACEDO COSTA,Presencial,Parcial,3
 2016,BA,ELISIO MEDRADO,Presencial,Integral,1
@@ -1379,9 +1379,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,BA,WANDERLEY,Presencial,Parcial,3
 2016,BA,WENCESLAU GUIMARAES,Presencial,Integral,2
 2016,BA,WENCESLAU GUIMARAES,Presencial,Parcial,1
-2016,BA,XIQUE-XIQUE,EAD,Integral,4
-2016,BA,XIQUE-XIQUE,Presencial,Integral,4
-2016,BA,XIQUE-XIQUE,Presencial,Parcial,4
+2016,BA,XIQUE XIQUE,EAD,Integral,4
+2016,BA,XIQUE XIQUE,Presencial,Integral,4
+2016,BA,XIQUE XIQUE,Presencial,Parcial,4
 2016,CE,ABAIARA,Presencial,Integral,3
 2016,CE,ACARAPE,EAD,Integral,2
 2016,CE,ACARAPE,Presencial,Integral,5
@@ -2464,9 +2464,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,GO,SAO DOMINGOS,Presencial,Parcial,1
 2016,GO,SAO FRANCISCO DE GOIAS,Presencial,Integral,3
 2016,GO,SAO FRANCISCO DE GOIAS,Presencial,Parcial,2
-2016,GO,SAO JOAO D'ALIANCA,EAD,Integral,3
-2016,GO,SAO JOAO D'ALIANCA,EAD,Parcial,2
-2016,GO,SAO JOAO D'ALIANCA,Presencial,Parcial,2
+2016,GO,SAO JOAO D ALIANCA,EAD,Integral,3
+2016,GO,SAO JOAO D ALIANCA,EAD,Parcial,2
+2016,GO,SAO JOAO D ALIANCA,Presencial,Parcial,2
 2016,GO,SAO LUIS DE MONTES BELOS,EAD,Integral,1
 2016,GO,SAO LUIS DE MONTES BELOS,Presencial,Integral,2
 2016,GO,SAO LUIS DE MONTES BELOS,Presencial,Parcial,1
@@ -2546,8 +2546,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MA,ANAJATUBA,Presencial,Parcial,6
 2016,MA,ANAPURUS,Presencial,Integral,2
 2016,MA,ANAPURUS,Presencial,Parcial,3
-2016,MA,APICUM-ACU,Presencial,Integral,3
-2016,MA,APICUM-ACU,Presencial,Parcial,3
+2016,MA,APICUM ACU,Presencial,Integral,3
+2016,MA,APICUM ACU,Presencial,Parcial,3
 2016,MA,ARAIOSES,Presencial,Integral,4
 2016,MA,ARAIOSES,Presencial,Parcial,1
 2016,MA,ARAME,EAD,Integral,1
@@ -2639,7 +2639,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MA,COELHO NETO,Presencial,Parcial,11
 2016,MA,COLINAS,Presencial,Integral,2
 2016,MA,COLINAS,Presencial,Parcial,7
-2016,MA,CONCEICAO DO LAGO-ACU,Presencial,Parcial,1
+2016,MA,CONCEICAO DO LAGO ACU,Presencial,Parcial,1
 2016,MA,COROATA,EAD,Integral,1
 2016,MA,COROATA,Presencial,Integral,15
 2016,MA,COROATA,Presencial,Parcial,34
@@ -2776,9 +2776,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MA,NOVA IORQUE,EAD,Parcial,1
 2016,MA,NOVA OLINDA DO MARANHAO,Presencial,Integral,1
 2016,MA,NOVA OLINDA DO MARANHAO,Presencial,Parcial,5
-2016,MA,OLHO D'AGUA DAS CUNHAS,EAD,Parcial,1
-2016,MA,OLHO D'AGUA DAS CUNHAS,Presencial,Integral,1
-2016,MA,OLHO D'AGUA DAS CUNHAS,Presencial,Parcial,9
+2016,MA,OLHO D AGUA DAS CUNHAS,EAD,Parcial,1
+2016,MA,OLHO D AGUA DAS CUNHAS,Presencial,Integral,1
+2016,MA,OLHO D AGUA DAS CUNHAS,Presencial,Parcial,9
 2016,MA,OLINDA NOVA DO MARANHAO,EAD,Integral,1
 2016,MA,OLINDA NOVA DO MARANHAO,Presencial,Parcial,3
 2016,MA,PACO DO LUMIAR,EAD,Integral,12
@@ -2811,10 +2811,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MA,PERITORO,EAD,Parcial,1
 2016,MA,PERITORO,Presencial,Integral,1
 2016,MA,PERITORO,Presencial,Parcial,4
-2016,MA,PINDARE-MIRIM,EAD,Integral,2
-2016,MA,PINDARE-MIRIM,EAD,Parcial,1
-2016,MA,PINDARE-MIRIM,Presencial,Integral,5
-2016,MA,PINDARE-MIRIM,Presencial,Parcial,18
+2016,MA,PINDARE MIRIM,EAD,Integral,2
+2016,MA,PINDARE MIRIM,EAD,Parcial,1
+2016,MA,PINDARE MIRIM,Presencial,Integral,5
+2016,MA,PINDARE MIRIM,Presencial,Parcial,18
 2016,MA,PINHEIRO,EAD,Integral,5
 2016,MA,PINHEIRO,Presencial,Integral,18
 2016,MA,PINHEIRO,Presencial,Parcial,115
@@ -3709,7 +3709,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MG,GUARANI,Presencial,Integral,1
 2016,MG,GUARANI,Presencial,Parcial,2
 2016,MG,GUARARA,Presencial,Integral,2
-2016,MG,GUARDA-MOR,Presencial,Integral,4
+2016,MG,GUARDA MOR,Presencial,Integral,4
 2016,MG,GUAXUPE,EAD,Integral,1
 2016,MG,GUAXUPE,Presencial,Integral,29
 2016,MG,GUAXUPE,Presencial,Parcial,4
@@ -4193,8 +4193,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MG,NOVO ORIENTE DE MINAS,Presencial,Parcial,1
 2016,MG,NOVORIZONTE,Presencial,Integral,4
 2016,MG,OLARIA,EAD,Integral,1
-2016,MG,OLHOS-D'AGUA,Presencial,Integral,1
-2016,MG,OLHOS-D'AGUA,Presencial,Parcial,3
+2016,MG,OLHOS D AGUA,Presencial,Integral,1
+2016,MG,OLHOS D AGUA,Presencial,Parcial,3
 2016,MG,OLIMPIO NORONHA,EAD,Parcial,1
 2016,MG,OLIMPIO NORONHA,Presencial,Integral,1
 2016,MG,OLIMPIO NORONHA,Presencial,Parcial,1
@@ -4330,8 +4330,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MG,PIMENTA,EAD,Integral,2
 2016,MG,PIMENTA,Presencial,Integral,5
 2016,MG,PIMENTA,Presencial,Parcial,2
-2016,MG,PINGO-D'AGUA,Presencial,Integral,4
-2016,MG,PINGO-D'AGUA,Presencial,Parcial,2
+2016,MG,PINGO D AGUA,Presencial,Integral,4
+2016,MG,PINGO D AGUA,Presencial,Parcial,2
 2016,MG,PINTOPOLIS,EAD,Integral,2
 2016,MG,PINTOPOLIS,Presencial,Parcial,1
 2016,MG,PIRACEMA,EAD,Integral,1
@@ -4722,8 +4722,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MG,SAO TOMAS DE AQUINO,Presencial,Parcial,2
 2016,MG,SAO VICENTE DE MINAS,EAD,Integral,1
 2016,MG,SAO VICENTE DE MINAS,Presencial,Integral,4
-2016,MG,SAPUCAI-MIRIM,EAD,Integral,3
-2016,MG,SAPUCAI-MIRIM,Presencial,Integral,2
+2016,MG,SAPUCAI MIRIM,EAD,Integral,3
+2016,MG,SAPUCAI MIRIM,Presencial,Integral,2
 2016,MG,SARDOA,EAD,Integral,1
 2016,MG,SARDOA,Presencial,Integral,5
 2016,MG,SARZEDO,EAD,Integral,6
@@ -5185,7 +5185,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MT,COMODORO,EAD,Parcial,1
 2016,MT,CONFRESA,EAD,Integral,3
 2016,MT,CONFRESA,Presencial,Integral,3
-2016,MT,CONQUISTA D'OESTE,Presencial,Integral,1
+2016,MT,CONQUISTA D OESTE,Presencial,Integral,1
 2016,MT,COTRIGUACU,EAD,Integral,5
 2016,MT,COTRIGUACU,EAD,Parcial,1
 2016,MT,COTRIGUACU,Presencial,Integral,3
@@ -5205,8 +5205,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MT,FELIZ NATAL,Presencial,Parcial,4
 2016,MT,GAUCHA DO NORTE,Presencial,Integral,1
 2016,MT,GENERAL CARNEIRO,Presencial,Parcial,2
-2016,MT,GLORIA D'OESTE,EAD,Integral,1
-2016,MT,GLORIA D'OESTE,Presencial,Integral,1
+2016,MT,GLORIA D OESTE,EAD,Integral,1
+2016,MT,GLORIA D OESTE,Presencial,Integral,1
 2016,MT,GUARANTA DO NORTE,EAD,Integral,9
 2016,MT,GUARANTA DO NORTE,Presencial,Integral,8
 2016,MT,GUARANTA DO NORTE,Presencial,Parcial,3
@@ -5241,7 +5241,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MT,JUSCIMEIRA,EAD,Integral,5
 2016,MT,JUSCIMEIRA,Presencial,Integral,5
 2016,MT,JUSCIMEIRA,Presencial,Parcial,8
-2016,MT,LAMBARI D'OESTE,Presencial,Parcial,1
+2016,MT,LAMBARI D OESTE,Presencial,Parcial,1
 2016,MT,LUCAS DO RIO VERDE,EAD,Integral,10
 2016,MT,LUCAS DO RIO VERDE,EAD,Parcial,25
 2016,MT,LUCAS DO RIO VERDE,Presencial,Integral,29
@@ -5251,9 +5251,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,MT,MATUPA,EAD,Integral,7
 2016,MT,MATUPA,Presencial,Integral,5
 2016,MT,MATUPA,Presencial,Parcial,2
-2016,MT,MIRASSOL D'OESTE,EAD,Integral,2
-2016,MT,MIRASSOL D'OESTE,Presencial,Integral,5
-2016,MT,MIRASSOL D'OESTE,Presencial,Parcial,14
+2016,MT,MIRASSOL D OESTE,EAD,Integral,2
+2016,MT,MIRASSOL D OESTE,Presencial,Integral,5
+2016,MT,MIRASSOL D OESTE,Presencial,Parcial,14
 2016,MT,NOBRES,EAD,Integral,2
 2016,MT,NOBRES,EAD,Parcial,1
 2016,MT,NOBRES,Presencial,Integral,2
@@ -5523,12 +5523,12 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PA,GOIANESIA DO PARA,EAD,Integral,1
 2016,PA,GOIANESIA DO PARA,EAD,Parcial,4
 2016,PA,GOIANESIA DO PARA,Presencial,Parcial,1
-2016,PA,IGARAPE-ACU,EAD,Integral,21
-2016,PA,IGARAPE-ACU,EAD,Parcial,2
-2016,PA,IGARAPE-MIRI,EAD,Integral,6
-2016,PA,IGARAPE-MIRI,EAD,Parcial,1
-2016,PA,IGARAPE-MIRI,Presencial,Integral,6
-2016,PA,IGARAPE-MIRI,Presencial,Parcial,4
+2016,PA,IGARAPE ACU,EAD,Integral,21
+2016,PA,IGARAPE ACU,EAD,Parcial,2
+2016,PA,IGARAPE MIRI,EAD,Integral,6
+2016,PA,IGARAPE MIRI,EAD,Parcial,1
+2016,PA,IGARAPE MIRI,Presencial,Integral,6
+2016,PA,IGARAPE MIRI,Presencial,Parcial,4
 2016,PA,INHANGAPI,EAD,Integral,4
 2016,PA,IPIXUNA DO PARA,EAD,Integral,6
 2016,PA,IPIXUNA DO PARA,EAD,Parcial,1
@@ -5639,11 +5639,11 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PA,PARAUAPEBAS,EAD,Parcial,39
 2016,PA,PARAUAPEBAS,Presencial,Integral,42
 2016,PA,PARAUAPEBAS,Presencial,Parcial,58
-2016,PA,PAU D'ARCO,EAD,Integral,2
-2016,PA,PAU D'ARCO,EAD,Parcial,1
-2016,PA,PAU D'ARCO,Presencial,Integral,1
-2016,PA,PEIXE-BOI,EAD,Parcial,1
-2016,PA,PEIXE-BOI,Presencial,Integral,1
+2016,PA,PAU D ARCO,EAD,Integral,2
+2016,PA,PAU D ARCO,EAD,Parcial,1
+2016,PA,PAU D ARCO,Presencial,Integral,1
+2016,PA,PEIXE BOI,EAD,Parcial,1
+2016,PA,PEIXE BOI,Presencial,Integral,1
 2016,PA,PICARRA,Presencial,Integral,1
 2016,PA,PLACAS,EAD,Parcial,2
 2016,PA,PONTA DE PEDRAS,EAD,Integral,5
@@ -5743,9 +5743,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PA,TAILANDIA,Presencial,Parcial,6
 2016,PA,TERRA ALTA,EAD,Integral,3
 2016,PA,TERRA ALTA,Presencial,Integral,1
-2016,PA,TOME-ACU,EAD,Integral,3
-2016,PA,TOME-ACU,Presencial,Integral,2
-2016,PA,TOME-ACU,Presencial,Parcial,5
+2016,PA,TOME ACU,EAD,Integral,3
+2016,PA,TOME ACU,Presencial,Integral,2
+2016,PA,TOME ACU,Presencial,Parcial,5
 2016,PA,TRACUATEUA,EAD,Integral,5
 2016,PA,TRACUATEUA,EAD,Parcial,3
 2016,PA,TRACUATEUA,Presencial,Integral,1
@@ -5969,8 +5969,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PB,LASTRO,Presencial,Integral,5
 2016,PB,LUCENA,Presencial,Integral,2
 2016,PB,LUCENA,Presencial,Parcial,2
-2016,PB,MAE D'AGUA,EAD,Integral,1
-2016,PB,MAE D'AGUA,Presencial,Parcial,2
+2016,PB,MAE D AGUA,EAD,Integral,1
+2016,PB,MAE D AGUA,Presencial,Parcial,2
 2016,PB,MALTA,EAD,Integral,1
 2016,PB,MALTA,Presencial,Integral,2
 2016,PB,MALTA,Presencial,Parcial,1
@@ -6008,8 +6008,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PB,NOVA OLINDA,Presencial,Integral,1
 2016,PB,NOVA OLINDA,Presencial,Parcial,2
 2016,PB,NOVA PALMEIRA,Presencial,Integral,2
-2016,PB,OLHO D'AGUA,EAD,Integral,1
-2016,PB,OLHO D'AGUA,Presencial,Integral,3
+2016,PB,OLHO D AGUA,EAD,Integral,1
+2016,PB,OLHO D AGUA,Presencial,Integral,3
 2016,PB,OLIVEDOS,EAD,Integral,1
 2016,PB,OLIVEDOS,Presencial,Integral,2
 2016,PB,OLIVEDOS,Presencial,Parcial,1
@@ -6127,11 +6127,11 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PB,SAO MAMEDE,Presencial,Parcial,4
 2016,PB,SAO MIGUEL DE TAIPU,Presencial,Integral,2
 2016,PB,SAO SEBASTIAO DE LAGOA DE ROCA,EAD,Integral,2
+2016,PB,SAO VICENTE DO SERIDO,Presencial,Integral,5
 2016,PB,SAPE,EAD,Integral,4
 2016,PB,SAPE,EAD,Parcial,1
 2016,PB,SAPE,Presencial,Integral,19
 2016,PB,SAPE,Presencial,Parcial,5
-2016,PB,SERIDO,Presencial,Integral,5
 2016,PB,SERRA BRANCA,Presencial,Integral,2
 2016,PB,SERRA BRANCA,Presencial,Parcial,1
 2016,PB,SERRA DA RAIZ,Presencial,Integral,1
@@ -6680,8 +6680,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PI,ARRAIAL,Presencial,Integral,1
 2016,PI,AVELINO LOPES,EAD,Integral,1
 2016,PI,AVELINO LOPES,Presencial,Parcial,1
-2016,PI,BARRA D'ALCANTARA,Presencial,Integral,1
-2016,PI,BARRA D'ALCANTARA,Presencial,Parcial,1
+2016,PI,BARRA D ALCANTARA,Presencial,Integral,1
+2016,PI,BARRA D ALCANTARA,Presencial,Parcial,1
 2016,PI,BARRAS,EAD,Integral,4
 2016,PI,BARRAS,Presencial,Integral,7
 2016,PI,BARRAS,Presencial,Parcial,6
@@ -6832,8 +6832,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PI,OEIRAS,EAD,Integral,3
 2016,PI,OEIRAS,Presencial,Integral,16
 2016,PI,OEIRAS,Presencial,Parcial,11
-2016,PI,OLHO D'AGUA DO PIAUI,Presencial,Integral,1
-2016,PI,OLHO D'AGUA DO PIAUI,Presencial,Parcial,3
+2016,PI,OLHO D AGUA DO PIAUI,Presencial,Integral,1
+2016,PI,OLHO D AGUA DO PIAUI,Presencial,Parcial,3
 2016,PI,PAES LANDIM,Presencial,Parcial,2
 2016,PI,PALMEIRA DO PIAUI,Presencial,Integral,1
 2016,PI,PALMEIRAIS,Presencial,Integral,1
@@ -6841,7 +6841,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PI,PARNAIBA,EAD,Integral,2
 2016,PI,PARNAIBA,Presencial,Integral,75
 2016,PI,PARNAIBA,Presencial,Parcial,11
-2016,PI,PAU D'ARCO DO PIAUI,Presencial,Integral,1
+2016,PI,PAU D ARCO DO PIAUI,Presencial,Integral,1
 2016,PI,PAULISTANA,Presencial,Integral,9
 2016,PI,PAULISTANA,Presencial,Parcial,1
 2016,PI,PAVUSSU,EAD,Parcial,1
@@ -7210,9 +7210,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PR,CURITIBA,Presencial,Parcial,1912
 2016,PR,CURIUVA,Presencial,Integral,3
 2016,PR,CURIUVA,Presencial,Parcial,2
-2016,PR,DIAMANTE D'OESTE,EAD,Parcial,1
-2016,PR,DIAMANTE D'OESTE,Presencial,Integral,1
-2016,PR,DIAMANTE D'OESTE,Presencial,Parcial,3
+2016,PR,DIAMANTE D OESTE,EAD,Parcial,1
+2016,PR,DIAMANTE D OESTE,Presencial,Integral,1
+2016,PR,DIAMANTE D OESTE,Presencial,Parcial,3
 2016,PR,DIAMANTE DO NORTE,EAD,Integral,1
 2016,PR,DIAMANTE DO NORTE,EAD,Parcial,1
 2016,PR,DIAMANTE DO NORTE,Presencial,Parcial,1
@@ -7376,10 +7376,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PR,ITAMBE,EAD,Integral,8
 2016,PR,ITAMBE,Presencial,Integral,2
 2016,PR,ITAMBE,Presencial,Parcial,12
-2016,PR,ITAPEJARA D'OESTE,EAD,Integral,1
-2016,PR,ITAPEJARA D'OESTE,EAD,Parcial,1
-2016,PR,ITAPEJARA D'OESTE,Presencial,Integral,3
-2016,PR,ITAPEJARA D'OESTE,Presencial,Parcial,3
+2016,PR,ITAPEJARA D OESTE,EAD,Integral,1
+2016,PR,ITAPEJARA D OESTE,EAD,Parcial,1
+2016,PR,ITAPEJARA D OESTE,Presencial,Integral,3
+2016,PR,ITAPEJARA D OESTE,Presencial,Parcial,3
 2016,PR,ITAPERUCU,EAD,Integral,5
 2016,PR,ITAPERUCU,EAD,Parcial,1
 2016,PR,ITAPERUCU,Presencial,Integral,6
@@ -7665,10 +7665,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PR,PEROLA,EAD,Parcial,2
 2016,PR,PEROLA,Presencial,Integral,3
 2016,PR,PEROLA,Presencial,Parcial,1
-2016,PR,PEROLA D'OESTE,EAD,Integral,2
-2016,PR,PEROLA D'OESTE,EAD,Parcial,5
-2016,PR,PEROLA D'OESTE,Presencial,Integral,5
-2016,PR,PEROLA D'OESTE,Presencial,Parcial,1
+2016,PR,PEROLA D OESTE,EAD,Integral,2
+2016,PR,PEROLA D OESTE,EAD,Parcial,5
+2016,PR,PEROLA D OESTE,Presencial,Integral,5
+2016,PR,PEROLA D OESTE,Presencial,Parcial,1
 2016,PR,PIEN,EAD,Integral,2
 2016,PR,PIEN,EAD,Parcial,5
 2016,PR,PIEN,Presencial,Integral,4
@@ -7761,8 +7761,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PR,QUITANDINHA,Presencial,Parcial,5
 2016,PR,RAMILANDIA,Presencial,Parcial,1
 2016,PR,RANCHO ALEGRE,EAD,Integral,2
-2016,PR,RANCHO ALEGRE D'OESTE,Presencial,Integral,1
-2016,PR,RANCHO ALEGRE D'OESTE,Presencial,Parcial,1
+2016,PR,RANCHO ALEGRE D OESTE,Presencial,Integral,1
+2016,PR,RANCHO ALEGRE D OESTE,Presencial,Parcial,1
 2016,PR,REALEZA,EAD,Integral,1
 2016,PR,REALEZA,EAD,Parcial,8
 2016,PR,REALEZA,Presencial,Integral,11
@@ -7896,9 +7896,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,PR,SAO JOAO DO TRIUNFO,EAD,Parcial,1
 2016,PR,SAO JOAO DO TRIUNFO,Presencial,Integral,3
 2016,PR,SAO JOAO DO TRIUNFO,Presencial,Parcial,2
-2016,PR,SAO JORGE D'OESTE,EAD,Integral,1
-2016,PR,SAO JORGE D'OESTE,Presencial,Integral,4
-2016,PR,SAO JORGE D'OESTE,Presencial,Parcial,3
+2016,PR,SAO JORGE D OESTE,EAD,Integral,1
+2016,PR,SAO JORGE D OESTE,Presencial,Integral,4
+2016,PR,SAO JORGE D OESTE,Presencial,Parcial,3
 2016,PR,SAO JORGE DO IVAI,EAD,Integral,3
 2016,PR,SAO JORGE DO IVAI,Presencial,Integral,2
 2016,PR,SAO JORGE DO IVAI,Presencial,Parcial,3
@@ -8333,10 +8333,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RJ,VALENCA,EAD,Integral,1
 2016,RJ,VALENCA,Presencial,Integral,43
 2016,RJ,VALENCA,Presencial,Parcial,2
-2016,RJ,VARRE-SAI,EAD,Integral,1
-2016,RJ,VARRE-SAI,EAD,Parcial,1
-2016,RJ,VARRE-SAI,Presencial,Integral,1
-2016,RJ,VARRE-SAI,Presencial,Parcial,2
+2016,RJ,VARRE SAI,EAD,Integral,1
+2016,RJ,VARRE SAI,EAD,Parcial,1
+2016,RJ,VARRE SAI,Presencial,Integral,1
+2016,RJ,VARRE SAI,Presencial,Parcial,2
 2016,RJ,VASSOURAS,EAD,Integral,1
 2016,RJ,VASSOURAS,EAD,Parcial,1
 2016,RJ,VASSOURAS,Presencial,Integral,11
@@ -8413,10 +8413,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RN,CARNAUBA DOS DANTAS,Presencial,Parcial,1
 2016,RN,CARNAUBAIS,EAD,Integral,1
 2016,RN,CARNAUBAIS,Presencial,Integral,2
-2016,RN,CEARA-MIRIM,EAD,Integral,8
-2016,RN,CEARA-MIRIM,EAD,Parcial,1
-2016,RN,CEARA-MIRIM,Presencial,Integral,16
-2016,RN,CEARA-MIRIM,Presencial,Parcial,7
+2016,RN,CEARA MIRIM,EAD,Integral,8
+2016,RN,CEARA MIRIM,EAD,Parcial,1
+2016,RN,CEARA MIRIM,Presencial,Integral,16
+2016,RN,CEARA MIRIM,Presencial,Parcial,7
 2016,RN,CERRO CORA,EAD,Integral,3
 2016,RN,CERRO CORA,Presencial,Integral,1
 2016,RN,CORONEL EZEQUIEL,EAD,Integral,2
@@ -8455,7 +8455,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RN,GOIANINHA,EAD,Parcial,1
 2016,RN,GOIANINHA,Presencial,Integral,14
 2016,RN,GOIANINHA,Presencial,Parcial,2
-2016,RN,GOVERNADOR DIX-SEPT ROSADO,Presencial,Integral,5
+2016,RN,GOVERNADOR DIX SEPT ROSADO,Presencial,Integral,5
 2016,RN,GROSSOS,EAD,Integral,1
 2016,RN,GROSSOS,Presencial,Integral,2
 2016,RN,GROSSOS,Presencial,Parcial,1
@@ -8498,8 +8498,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RN,JUCURUTU,EAD,Integral,4
 2016,RN,JUCURUTU,Presencial,Integral,1
 2016,RN,JUCURUTU,Presencial,Parcial,1
-2016,RN,LAGOA D'ANTA,EAD,Integral,5
-2016,RN,LAGOA D'ANTA,Presencial,Integral,1
+2016,RN,LAGOA D ANTA,EAD,Integral,5
+2016,RN,LAGOA D ANTA,Presencial,Integral,1
 2016,RN,LAGOA DE PEDRAS,Presencial,Integral,4
 2016,RN,LAGOA DE PEDRAS,Presencial,Parcial,1
 2016,RN,LAGOA DE VELHOS,EAD,Integral,1
@@ -8551,8 +8551,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RN,NOVA CRUZ,EAD,Integral,13
 2016,RN,NOVA CRUZ,Presencial,Integral,16
 2016,RN,NOVA CRUZ,Presencial,Parcial,7
-2016,RN,OLHO-D'AGUA DO BORGES,EAD,Integral,1
-2016,RN,OLHO-D'AGUA DO BORGES,Presencial,Parcial,1
+2016,RN,OLHO D AGUA DO BORGES,EAD,Integral,1
+2016,RN,OLHO D AGUA DO BORGES,Presencial,Parcial,1
 2016,RN,OURO BRANCO,EAD,Integral,6
 2016,RN,OURO BRANCO,Presencial,Integral,2
 2016,RN,OURO BRANCO,Presencial,Parcial,4
@@ -8704,14 +8704,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RN,UPANEMA,Presencial,Integral,4
 2016,RN,VARZEA,Presencial,Integral,1
 2016,RN,VARZEA,Presencial,Parcial,1
-2016,RN,VENHA-VER,EAD,Integral,1
+2016,RN,VENHA VER,EAD,Integral,1
 2016,RN,VERA CRUZ,Presencial,Integral,8
 2016,RN,VERA CRUZ,Presencial,Parcial,2
 2016,RN,VICOSA,Presencial,Parcial,1
-2016,RO,ALTA FLORESTA D'OESTE,EAD,Integral,4
-2016,RO,ALTA FLORESTA D'OESTE,EAD,Parcial,1
-2016,RO,ALTA FLORESTA D'OESTE,Presencial,Integral,8
-2016,RO,ALTA FLORESTA D'OESTE,Presencial,Parcial,10
+2016,RO,ALTA FLORESTA D OESTE,EAD,Integral,4
+2016,RO,ALTA FLORESTA D OESTE,EAD,Parcial,1
+2016,RO,ALTA FLORESTA D OESTE,Presencial,Integral,8
+2016,RO,ALTA FLORESTA D OESTE,Presencial,Parcial,10
 2016,RO,ALTO ALEGRE DOS PARECIS,EAD,Integral,5
 2016,RO,ALTO ALEGRE DOS PARECIS,EAD,Parcial,1
 2016,RO,ALTO ALEGRE DOS PARECIS,Presencial,Integral,2
@@ -8719,10 +8719,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RO,ALTO PARAISO,EAD,Integral,6
 2016,RO,ALTO PARAISO,Presencial,Integral,1
 2016,RO,ALTO PARAISO,Presencial,Parcial,1
-2016,RO,ALVORADA D'OESTE,EAD,Integral,2
-2016,RO,ALVORADA D'OESTE,EAD,Parcial,1
-2016,RO,ALVORADA D'OESTE,Presencial,Integral,20
-2016,RO,ALVORADA D'OESTE,Presencial,Parcial,7
+2016,RO,ALVORADA D OESTE,EAD,Integral,2
+2016,RO,ALVORADA D OESTE,EAD,Parcial,1
+2016,RO,ALVORADA D OESTE,Presencial,Integral,20
+2016,RO,ALVORADA D OESTE,Presencial,Parcial,7
 2016,RO,ARIQUEMES,EAD,Integral,95
 2016,RO,ARIQUEMES,EAD,Parcial,6
 2016,RO,ARIQUEMES,Presencial,Integral,37
@@ -8762,15 +8762,15 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RO,CUJUBIM,EAD,Integral,3
 2016,RO,CUJUBIM,Presencial,Integral,2
 2016,RO,CUJUBIM,Presencial,Parcial,2
-2016,RO,ESPIGAO D'OESTE,EAD,Integral,6
-2016,RO,ESPIGAO D'OESTE,Presencial,Integral,8
-2016,RO,ESPIGAO D'OESTE,Presencial,Parcial,15
+2016,RO,ESPIGAO D OESTE,EAD,Integral,6
+2016,RO,ESPIGAO D OESTE,Presencial,Integral,8
+2016,RO,ESPIGAO D OESTE,Presencial,Parcial,15
 2016,RO,GOVERNADOR JORGE TEIXEIRA,EAD,Integral,3
 2016,RO,GOVERNADOR JORGE TEIXEIRA,Presencial,Integral,3
-2016,RO,GUAJARA-MIRIM,EAD,Integral,15
-2016,RO,GUAJARA-MIRIM,EAD,Parcial,3
-2016,RO,GUAJARA-MIRIM,Presencial,Integral,5
-2016,RO,GUAJARA-MIRIM,Presencial,Parcial,11
+2016,RO,GUAJARA MIRIM,EAD,Integral,15
+2016,RO,GUAJARA MIRIM,EAD,Parcial,3
+2016,RO,GUAJARA MIRIM,Presencial,Integral,5
+2016,RO,GUAJARA MIRIM,Presencial,Parcial,11
 2016,RO,ITAPUA DO OESTE,EAD,Integral,4
 2016,RO,ITAPUA DO OESTE,Presencial,Integral,3
 2016,RO,ITAPUA DO OESTE,Presencial,Parcial,5
@@ -8778,13 +8778,13 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RO,JARU,EAD,Parcial,9
 2016,RO,JARU,Presencial,Integral,27
 2016,RO,JARU,Presencial,Parcial,8
-2016,RO,JI-PARANA,EAD,Integral,32
-2016,RO,JI-PARANA,EAD,Parcial,13
-2016,RO,JI-PARANA,Presencial,Integral,341
-2016,RO,JI-PARANA,Presencial,Parcial,52
-2016,RO,MACHADINHO D'OESTE,EAD,Integral,22
-2016,RO,MACHADINHO D'OESTE,Presencial,Integral,13
-2016,RO,MACHADINHO D'OESTE,Presencial,Parcial,2
+2016,RO,JI PARANA,EAD,Integral,32
+2016,RO,JI PARANA,EAD,Parcial,13
+2016,RO,JI PARANA,Presencial,Integral,341
+2016,RO,JI PARANA,Presencial,Parcial,52
+2016,RO,MACHADINHO D OESTE,EAD,Integral,22
+2016,RO,MACHADINHO D OESTE,Presencial,Integral,13
+2016,RO,MACHADINHO D OESTE,Presencial,Parcial,2
 2016,RO,MINISTRO ANDREAZZA,EAD,Integral,2
 2016,RO,MINISTRO ANDREAZZA,EAD,Parcial,2
 2016,RO,MINISTRO ANDREAZZA,Presencial,Integral,1
@@ -8797,10 +8797,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RO,MONTE NEGRO,EAD,Parcial,1
 2016,RO,MONTE NEGRO,Presencial,Integral,5
 2016,RO,MONTE NEGRO,Presencial,Parcial,6
-2016,RO,NOVA BRASILANDIA D'OESTE,EAD,Integral,12
-2016,RO,NOVA BRASILANDIA D'OESTE,EAD,Parcial,4
-2016,RO,NOVA BRASILANDIA D'OESTE,Presencial,Integral,8
-2016,RO,NOVA BRASILANDIA D'OESTE,Presencial,Parcial,10
+2016,RO,NOVA BRASILANDIA D OESTE,EAD,Integral,12
+2016,RO,NOVA BRASILANDIA D OESTE,EAD,Parcial,4
+2016,RO,NOVA BRASILANDIA D OESTE,Presencial,Integral,8
+2016,RO,NOVA BRASILANDIA D OESTE,Presencial,Parcial,10
 2016,RO,NOVA MAMORE,Presencial,Integral,3
 2016,RO,NOVA MAMORE,Presencial,Parcial,5
 2016,RO,NOVA UNIAO,Presencial,Integral,9
@@ -8836,14 +8836,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RO,ROLIM DE MOURA,EAD,Parcial,8
 2016,RO,ROLIM DE MOURA,Presencial,Integral,32
 2016,RO,ROLIM DE MOURA,Presencial,Parcial,43
-2016,RO,SANTA LUZIA D'OESTE,EAD,Integral,3
-2016,RO,SANTA LUZIA D'OESTE,EAD,Parcial,3
-2016,RO,SANTA LUZIA D'OESTE,Presencial,Integral,3
-2016,RO,SANTA LUZIA D'OESTE,Presencial,Parcial,5
-2016,RO,SAO FELIPE D'OESTE,EAD,Integral,2
-2016,RO,SAO FELIPE D'OESTE,EAD,Parcial,1
-2016,RO,SAO FELIPE D'OESTE,Presencial,Integral,3
-2016,RO,SAO FELIPE D'OESTE,Presencial,Parcial,5
+2016,RO,SANTA LUZIA D OESTE,EAD,Integral,3
+2016,RO,SANTA LUZIA D OESTE,EAD,Parcial,3
+2016,RO,SANTA LUZIA D OESTE,Presencial,Integral,3
+2016,RO,SANTA LUZIA D OESTE,Presencial,Parcial,5
+2016,RO,SAO FELIPE D OESTE,EAD,Integral,2
+2016,RO,SAO FELIPE D OESTE,EAD,Parcial,1
+2016,RO,SAO FELIPE D OESTE,Presencial,Integral,3
+2016,RO,SAO FELIPE D OESTE,Presencial,Parcial,5
 2016,RO,SAO FRANCISCO DO GUAPORE,EAD,Integral,6
 2016,RO,SAO FRANCISCO DO GUAPORE,EAD,Parcial,6
 2016,RO,SAO FRANCISCO DO GUAPORE,Presencial,Integral,1
@@ -9238,11 +9238,11 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RS,ENCRUZILHADA DO SUL,Presencial,Parcial,1
 2016,RS,ENGENHO VELHO,EAD,Integral,1
 2016,RS,ENGENHO VELHO,Presencial,Integral,1
+2016,RS,ENTRE IJUIS,Presencial,Integral,5
+2016,RS,ENTRE IJUIS,Presencial,Parcial,1
 2016,RS,ENTRE RIOS DO SUL,EAD,Integral,1
 2016,RS,ENTRE RIOS DO SUL,Presencial,Integral,1
 2016,RS,ENTRE RIOS DO SUL,Presencial,Parcial,1
-2016,RS,ENTRE-IJUIS,Presencial,Integral,5
-2016,RS,ENTRE-IJUIS,Presencial,Parcial,1
 2016,RS,EREBANGO,Presencial,Integral,1
 2016,RS,ERECHIM,EAD,Integral,23
 2016,RS,ERECHIM,EAD,Parcial,7
@@ -9521,10 +9521,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RS,MULITERNO,EAD,Integral,1
 2016,RS,MULITERNO,Presencial,Integral,4
 2016,RS,MULITERNO,Presencial,Parcial,1
-2016,RS,NAO-ME-TOQUE,EAD,Integral,4
-2016,RS,NAO-ME-TOQUE,EAD,Parcial,5
-2016,RS,NAO-ME-TOQUE,Presencial,Integral,30
-2016,RS,NAO-ME-TOQUE,Presencial,Parcial,18
+2016,RS,NAO ME TOQUE,EAD,Integral,4
+2016,RS,NAO ME TOQUE,EAD,Parcial,5
+2016,RS,NAO ME TOQUE,Presencial,Integral,30
+2016,RS,NAO ME TOQUE,Presencial,Parcial,18
 2016,RS,NICOLAU VERGUEIRO,EAD,Integral,1
 2016,RS,NICOLAU VERGUEIRO,Presencial,Parcial,1
 2016,RS,NONOAI,EAD,Integral,2
@@ -9752,10 +9752,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RS,SANANDUVA,EAD,Parcial,2
 2016,RS,SANANDUVA,Presencial,Integral,12
 2016,RS,SANANDUVA,Presencial,Parcial,12
-2016,RS,SANT'ANA DO LIVRAMENTO,EAD,Integral,32
-2016,RS,SANT'ANA DO LIVRAMENTO,EAD,Parcial,5
-2016,RS,SANT'ANA DO LIVRAMENTO,Presencial,Integral,26
-2016,RS,SANT'ANA DO LIVRAMENTO,Presencial,Parcial,1
+2016,RS,SANT ANA DO LIVRAMENTO,EAD,Integral,32
+2016,RS,SANT ANA DO LIVRAMENTO,EAD,Parcial,5
+2016,RS,SANT ANA DO LIVRAMENTO,Presencial,Integral,26
+2016,RS,SANT ANA DO LIVRAMENTO,Presencial,Parcial,1
 2016,RS,SANTA BARBARA DO SUL,Presencial,Integral,4
 2016,RS,SANTA BARBARA DO SUL,Presencial,Parcial,3
 2016,RS,SANTA CECILIA DO SUL,EAD,Integral,1
@@ -10075,9 +10075,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,RS,VITORIA DAS MISSOES,EAD,Parcial,1
 2016,RS,VITORIA DAS MISSOES,Presencial,Integral,2
 2016,RS,WESTFALIA,EAD,Integral,1
-2016,RS,XANGRI-LA,EAD,Integral,2
-2016,RS,XANGRI-LA,EAD,Parcial,1
-2016,RS,XANGRI-LA,Presencial,Integral,8
+2016,RS,XANGRI LA,EAD,Integral,2
+2016,RS,XANGRI LA,EAD,Parcial,1
+2016,RS,XANGRI LA,Presencial,Integral,8
 2016,SC,ABDON BATISTA,EAD,Parcial,1
 2016,SC,ABDON BATISTA,Presencial,Integral,1
 2016,SC,ABDON BATISTA,Presencial,Parcial,1
@@ -10372,10 +10372,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SC,GUARUJA DO SUL,Presencial,Integral,6
 2016,SC,GUARUJA DO SUL,Presencial,Parcial,6
 2016,SC,GUATAMBU,Presencial,Integral,1
-2016,SC,HERVAL D'OESTE,EAD,Integral,12
-2016,SC,HERVAL D'OESTE,EAD,Parcial,2
-2016,SC,HERVAL D'OESTE,Presencial,Integral,18
-2016,SC,HERVAL D'OESTE,Presencial,Parcial,32
+2016,SC,HERVAL D OESTE,EAD,Integral,12
+2016,SC,HERVAL D OESTE,EAD,Parcial,2
+2016,SC,HERVAL D OESTE,Presencial,Integral,18
+2016,SC,HERVAL D OESTE,Presencial,Parcial,32
 2016,SC,IBIAM,EAD,Integral,2
 2016,SC,IBIAM,Presencial,Parcial,3
 2016,SC,IBICARE,EAD,Integral,1
@@ -10952,10 +10952,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SE,ITABAIANINHA,Presencial,Parcial,8
 2016,SE,ITABI,EAD,Integral,2
 2016,SE,ITABI,Presencial,Integral,3
-2016,SE,ITAPORANGA D'AJUDA,EAD,Integral,2
-2016,SE,ITAPORANGA D'AJUDA,EAD,Parcial,1
-2016,SE,ITAPORANGA D'AJUDA,Presencial,Integral,14
-2016,SE,ITAPORANGA D'AJUDA,Presencial,Parcial,5
+2016,SE,ITAPORANGA D AJUDA,EAD,Integral,2
+2016,SE,ITAPORANGA D AJUDA,EAD,Parcial,1
+2016,SE,ITAPORANGA D AJUDA,Presencial,Integral,14
+2016,SE,ITAPORANGA D AJUDA,Presencial,Parcial,5
 2016,SE,JAPARATUBA,Presencial,Integral,7
 2016,SE,JAPARATUBA,Presencial,Parcial,9
 2016,SE,JAPOATA,Presencial,Integral,1
@@ -11132,7 +11132,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SP,APARECIDA,EAD,Parcial,1
 2016,SP,APARECIDA,Presencial,Integral,23
 2016,SP,APARECIDA,Presencial,Parcial,3
-2016,SP,APARECIDA D'OESTE,EAD,Integral,1
+2016,SP,APARECIDA D OESTE,EAD,Integral,1
 2016,SP,APIAI,EAD,Integral,7
 2016,SP,APIAI,EAD,Parcial,1
 2016,SP,APIAI,Presencial,Integral,5
@@ -11254,10 +11254,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SP,BIRIGUI,EAD,Integral,18
 2016,SP,BIRIGUI,Presencial,Integral,87
 2016,SP,BIRIGUI,Presencial,Parcial,27
-2016,SP,BIRITIBA-MIRIM,EAD,Integral,6
-2016,SP,BIRITIBA-MIRIM,EAD,Parcial,2
-2016,SP,BIRITIBA-MIRIM,Presencial,Integral,19
-2016,SP,BIRITIBA-MIRIM,Presencial,Parcial,1
+2016,SP,BIRITIBA MIRIM,EAD,Integral,6
+2016,SP,BIRITIBA MIRIM,EAD,Parcial,2
+2016,SP,BIRITIBA MIRIM,Presencial,Integral,19
+2016,SP,BIRITIBA MIRIM,Presencial,Parcial,1
 2016,SP,BOA ESPERANCA DO SUL,EAD,Integral,2
 2016,SP,BOA ESPERANCA DO SUL,Presencial,Integral,4
 2016,SP,BOCAINA,EAD,Integral,1
@@ -11517,10 +11517,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SP,EMBU DAS ARTES,EAD,Parcial,9
 2016,SP,EMBU DAS ARTES,Presencial,Integral,309
 2016,SP,EMBU DAS ARTES,Presencial,Parcial,134
-2016,SP,EMBU-GUACU,EAD,Integral,15
-2016,SP,EMBU-GUACU,EAD,Parcial,2
-2016,SP,EMBU-GUACU,Presencial,Integral,67
-2016,SP,EMBU-GUACU,Presencial,Parcial,25
+2016,SP,EMBU GUACU,EAD,Integral,15
+2016,SP,EMBU GUACU,EAD,Parcial,2
+2016,SP,EMBU GUACU,Presencial,Integral,67
+2016,SP,EMBU GUACU,Presencial,Parcial,25
 2016,SP,EMILIANOPOLIS,Presencial,Integral,13
 2016,SP,EMILIANOPOLIS,Presencial,Parcial,1
 2016,SP,ENGENHEIRO COELHO,EAD,Integral,6
@@ -11535,8 +11535,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SP,ESTIVA GERBI,EAD,Integral,2
 2016,SP,ESTIVA GERBI,Presencial,Integral,4
 2016,SP,ESTIVA GERBI,Presencial,Parcial,10
-2016,SP,ESTRELA D'OESTE,EAD,Integral,1
-2016,SP,ESTRELA D'OESTE,Presencial,Integral,2
+2016,SP,ESTRELA D OESTE,EAD,Integral,1
+2016,SP,ESTRELA D OESTE,Presencial,Integral,2
 2016,SP,ESTRELA DO NORTE,EAD,Integral,1
 2016,SP,ESTRELA DO NORTE,EAD,Parcial,1
 2016,SP,ESTRELA DO NORTE,Presencial,Integral,19
@@ -11610,8 +11610,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SP,GUARACAI,Presencial,Parcial,2
 2016,SP,GUARACI,EAD,Integral,2
 2016,SP,GUARACI,Presencial,Integral,3
-2016,SP,GUARANI D'OESTE,EAD,Integral,1
-2016,SP,GUARANI D'OESTE,Presencial,Integral,1
+2016,SP,GUARANI D OESTE,EAD,Integral,1
+2016,SP,GUARANI D OESTE,Presencial,Integral,1
 2016,SP,GUARANTA,EAD,Integral,1
 2016,SP,GUARANTA,Presencial,Integral,5
 2016,SP,GUARANTA,Presencial,Parcial,1
@@ -12002,10 +12002,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SP,MOGI GUACU,EAD,Parcial,8
 2016,SP,MOGI GUACU,Presencial,Integral,75
 2016,SP,MOGI GUACU,Presencial,Parcial,93
-2016,SP,MOJI MIRIM,EAD,Integral,26
-2016,SP,MOJI MIRIM,EAD,Parcial,4
-2016,SP,MOJI MIRIM,Presencial,Integral,49
-2016,SP,MOJI MIRIM,Presencial,Parcial,55
+2016,SP,MOGI MIRIM,EAD,Integral,26
+2016,SP,MOGI MIRIM,EAD,Parcial,4
+2016,SP,MOGI MIRIM,Presencial,Integral,49
+2016,SP,MOGI MIRIM,Presencial,Parcial,55
 2016,SP,MOMBUCA,EAD,Integral,1
 2016,SP,MOMBUCA,Presencial,Integral,5
 2016,SP,MONCOES,Presencial,Integral,2
@@ -12122,7 +12122,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SP,PALMARES PAULISTA,EAD,Integral,5
 2016,SP,PALMARES PAULISTA,Presencial,Integral,4
 2016,SP,PALMARES PAULISTA,Presencial,Parcial,2
-2016,SP,PALMEIRA D'OESTE,Presencial,Integral,3
+2016,SP,PALMEIRA D OESTE,Presencial,Integral,3
 2016,SP,PALMITAL,EAD,Integral,3
 2016,SP,PALMITAL,Presencial,Integral,13
 2016,SP,PALMITAL,Presencial,Parcial,4
@@ -12147,8 +12147,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SP,PARDINHO,EAD,Integral,1
 2016,SP,PARDINHO,Presencial,Integral,6
 2016,SP,PARDINHO,Presencial,Parcial,2
-2016,SP,PARIQUERA-ACU,EAD,Integral,2
-2016,SP,PARIQUERA-ACU,Presencial,Integral,13
+2016,SP,PARIQUERA ACU,EAD,Integral,2
+2016,SP,PARIQUERA ACU,Presencial,Integral,13
 2016,SP,PATROCINIO PAULISTA,EAD,Integral,4
 2016,SP,PATROCINIO PAULISTA,Presencial,Integral,6
 2016,SP,PATROCINIO PAULISTA,Presencial,Parcial,9
@@ -12418,14 +12418,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SP,SANTA ADELIA,Presencial,Integral,1
 2016,SP,SANTA ADELIA,Presencial,Parcial,1
 2016,SP,SANTA ALBERTINA,Presencial,Integral,1
-2016,SP,SANTA BARBARA D'OESTE,EAD,Integral,22
-2016,SP,SANTA BARBARA D'OESTE,EAD,Parcial,4
-2016,SP,SANTA BARBARA D'OESTE,Presencial,Integral,121
-2016,SP,SANTA BARBARA D'OESTE,Presencial,Parcial,40
+2016,SP,SANTA BARBARA D OESTE,EAD,Integral,22
+2016,SP,SANTA BARBARA D OESTE,EAD,Parcial,4
+2016,SP,SANTA BARBARA D OESTE,Presencial,Integral,121
+2016,SP,SANTA BARBARA D OESTE,Presencial,Parcial,40
 2016,SP,SANTA BRANCA,EAD,Integral,1
 2016,SP,SANTA BRANCA,Presencial,Integral,16
 2016,SP,SANTA BRANCA,Presencial,Parcial,2
-2016,SP,SANTA CLARA D'OESTE,EAD,Integral,1
+2016,SP,SANTA CLARA D OESTE,EAD,Integral,1
 2016,SP,SANTA CRUZ DA CONCEICAO,Presencial,Integral,2
 2016,SP,SANTA CRUZ DA CONCEICAO,Presencial,Parcial,3
 2016,SP,SANTA CRUZ DAS PALMEIRAS,EAD,Integral,4
@@ -12515,7 +12515,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,SP,SAO JOAO DA BOA VISTA,Presencial,Integral,17
 2016,SP,SAO JOAO DA BOA VISTA,Presencial,Parcial,25
 2016,SP,SAO JOAO DAS DUAS PONTES,Presencial,Integral,3
-2016,SP,SAO JOAO DO PAU D'ALHO,Presencial,Integral,3
+2016,SP,SAO JOAO DO PAU D ALHO,Presencial,Integral,3
 2016,SP,SAO JOAQUIM DA BARRA,EAD,Integral,15
 2016,SP,SAO JOAQUIM DA BARRA,EAD,Parcial,1
 2016,SP,SAO JOAQUIM DA BARRA,Presencial,Integral,58
@@ -12899,7 +12899,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2016,TO,PARAISO DO TOCANTINS,Presencial,Integral,42
 2016,TO,PARAISO DO TOCANTINS,Presencial,Parcial,7
 2016,TO,PARANA,EAD,Parcial,2
-2016,TO,PAU D'ARCO,Presencial,Integral,1
+2016,TO,PAU D ARCO,Presencial,Integral,1
 2016,TO,PEDRO AFONSO,Presencial,Integral,10
 2016,TO,PEDRO AFONSO,Presencial,Parcial,12
 2016,TO,PEIXE,EAD,Integral,1
@@ -13115,9 +13115,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,AL,MESSIAS,Presencial,Integral,6
 2017,AL,MURICI,EAD,Integral,12
 2017,AL,MURICI,Presencial,Integral,5
-2017,AL,"OLHO D""AGUA DAS FLORES",EAD,Integral,2
-2017,AL,"OLHO D""AGUA DAS FLORES",Presencial,Integral,3
-2017,AL,"OLHO D""AGUA GRANDE",EAD,Integral,1
+2017,AL,OLHO D AGUA DAS FLORES,EAD,Integral,2
+2017,AL,OLHO D AGUA DAS FLORES,Presencial,Integral,3
+2017,AL,OLHO D AGUA GRANDE,EAD,Integral,1
 2017,AL,OLIVENCA,Presencial,Integral,1
 2017,AL,OURO BRANCO,EAD,Integral,1
 2017,AL,OURO BRANCO,Presencial,Parcial,1
@@ -13181,7 +13181,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,AL,SATUBA,EAD,Integral,1
 2017,AL,SATUBA,Presencial,Integral,3
 2017,AL,SENADOR RUI PALMEIRA,EAD,Integral,1
-2017,AL,"TANQUE D""ARCA",EAD,Integral,1
+2017,AL,TANQUE D ARCA,EAD,Integral,1
 2017,AL,TAQUARANA,EAD,Integral,5
 2017,AL,TEOTONIO VILELA,EAD,Integral,17
 2017,AL,TEOTONIO VILELA,EAD,Parcial,7
@@ -13424,6 +13424,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,BA,BARRO ALTO,EAD,Parcial,1
 2017,BA,BARRO ALTO,Presencial,Integral,1
 2017,BA,BARRO ALTO,Presencial,Parcial,2
+2017,BA,BARRO PRETO,EAD,Integral,1
+2017,BA,BARRO PRETO,Presencial,Integral,1
 2017,BA,BARROCAS,EAD,Integral,3
 2017,BA,BARROCAS,Presencial,Integral,5
 2017,BA,BARROCAS,Presencial,Parcial,1
@@ -13615,10 +13617,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,BA,CURACA,EAD,Integral,1
 2017,BA,CURACA,Presencial,Integral,3
 2017,BA,DARIO MEIRA,Presencial,Integral,3
-2017,BA,"DIAS D""AVILA",EAD,Integral,5
-2017,BA,"DIAS D""AVILA",EAD,Parcial,1
-2017,BA,"DIAS D""AVILA",Presencial,Integral,37
-2017,BA,"DIAS D""AVILA",Presencial,Parcial,65
+2017,BA,DIAS D AVILA,EAD,Integral,5
+2017,BA,DIAS D AVILA,EAD,Parcial,1
+2017,BA,DIAS D AVILA,Presencial,Integral,37
+2017,BA,DIAS D AVILA,Presencial,Parcial,65
 2017,BA,DOM BASILIO,EAD,Integral,4
 2017,BA,DOM BASILIO,Presencial,Integral,7
 2017,BA,DOM MACEDO COSTA,Presencial,Integral,1
@@ -13667,8 +13669,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,BA,GAVIAO,Presencial,Parcial,1
 2017,BA,GENTIO DO OURO,Presencial,Integral,2
 2017,BA,GLORIA,EAD,Integral,2
-2017,BA,GOVERNADOR LOMANTO JUNIOR,EAD,Integral,1
-2017,BA,GOVERNADOR LOMANTO JUNIOR,Presencial,Integral,1
 2017,BA,GOVERNADOR MANGABEIRA,EAD,Integral,3
 2017,BA,GOVERNADOR MANGABEIRA,Presencial,Integral,9
 2017,BA,GUAJERU,EAD,Integral,2
@@ -14333,10 +14333,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,BA,WANDERLEY,Presencial,Parcial,3
 2017,BA,WENCESLAU GUIMARAES,Presencial,Integral,1
 2017,BA,WENCESLAU GUIMARAES,Presencial,Parcial,1
-2017,BA,XIQUE-XIQUE,EAD,Integral,7
-2017,BA,XIQUE-XIQUE,EAD,Parcial,2
-2017,BA,XIQUE-XIQUE,Presencial,Integral,4
-2017,BA,XIQUE-XIQUE,Presencial,Parcial,3
+2017,BA,XIQUE XIQUE,EAD,Integral,7
+2017,BA,XIQUE XIQUE,EAD,Parcial,2
+2017,BA,XIQUE XIQUE,Presencial,Integral,4
+2017,BA,XIQUE XIQUE,Presencial,Parcial,3
 2017,CE,ABAIARA,Presencial,Integral,1
 2017,CE,ACARAPE,EAD,Integral,3
 2017,CE,ACARAPE,Presencial,Integral,1
@@ -15378,10 +15378,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,GO,SANTO ANTONIO DO DESCOBERTO,Presencial,Integral,24
 2017,GO,SANTO ANTONIO DO DESCOBERTO,Presencial,Parcial,51
 2017,GO,SAO DOMINGOS,Presencial,Parcial,3
-2017,GO,"SAO JOAO D""ALIANCA",EAD,Integral,3
-2017,GO,"SAO JOAO D""ALIANCA",EAD,Parcial,14
-2017,GO,"SAO JOAO D""ALIANCA",Presencial,Integral,3
-2017,GO,"SAO JOAO D""ALIANCA",Presencial,Parcial,8
+2017,GO,SAO JOAO D ALIANCA,EAD,Integral,3
+2017,GO,SAO JOAO D ALIANCA,EAD,Parcial,14
+2017,GO,SAO JOAO D ALIANCA,Presencial,Integral,3
+2017,GO,SAO JOAO D ALIANCA,Presencial,Parcial,8
 2017,GO,SAO LUIS DE MONTES BELOS,EAD,Integral,2
 2017,GO,SAO LUIS DE MONTES BELOS,Presencial,Integral,4
 2017,GO,SAO LUIZ DO NORTE,EAD,Integral,1
@@ -15454,7 +15454,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MA,ANAPURUS,EAD,Integral,1
 2017,MA,ANAPURUS,Presencial,Integral,1
 2017,MA,ANAPURUS,Presencial,Parcial,2
-2017,MA,APICUM-ACU,Presencial,Parcial,4
+2017,MA,APICUM ACU,Presencial,Parcial,4
 2017,MA,ARAGUANA,Presencial,Integral,1
 2017,MA,ARAGUANA,Presencial,Parcial,2
 2017,MA,ARAIOSES,EAD,Integral,1
@@ -15549,7 +15549,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MA,COELHO NETO,Presencial,Parcial,10
 2017,MA,COLINAS,Presencial,Integral,4
 2017,MA,COLINAS,Presencial,Parcial,10
-2017,MA,CONCEICAO DO LAGO-ACU,Presencial,Parcial,1
+2017,MA,CONCEICAO DO LAGO ACU,Presencial,Parcial,1
 2017,MA,COROATA,EAD,Integral,3
 2017,MA,COROATA,EAD,Parcial,3
 2017,MA,COROATA,Presencial,Integral,17
@@ -15675,9 +15675,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MA,NOVA COLINAS,Presencial,Parcial,3
 2017,MA,NOVA OLINDA DO MARANHAO,EAD,Integral,3
 2017,MA,NOVA OLINDA DO MARANHAO,Presencial,Parcial,6
-2017,MA,"OLHO D""AGUA DAS CUNHAS",EAD,Parcial,2
-2017,MA,"OLHO D""AGUA DAS CUNHAS",Presencial,Integral,4
-2017,MA,"OLHO D""AGUA DAS CUNHAS",Presencial,Parcial,8
+2017,MA,OLHO D AGUA DAS CUNHAS,EAD,Parcial,2
+2017,MA,OLHO D AGUA DAS CUNHAS,Presencial,Integral,4
+2017,MA,OLHO D AGUA DAS CUNHAS,Presencial,Parcial,8
 2017,MA,OLINDA NOVA DO MARANHAO,Presencial,Integral,1
 2017,MA,OLINDA NOVA DO MARANHAO,Presencial,Parcial,7
 2017,MA,PACO DO LUMIAR,EAD,Integral,6
@@ -16614,8 +16614,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MG,GUARANI,EAD,Integral,2
 2017,MG,GUARANI,Presencial,Integral,4
 2017,MG,GUARARA,Presencial,Integral,1
-2017,MG,GUARDA-MOR,EAD,Integral,2
-2017,MG,GUARDA-MOR,Presencial,Integral,4
+2017,MG,GUARDA MOR,EAD,Integral,2
+2017,MG,GUARDA MOR,Presencial,Integral,4
 2017,MG,GUAXUPE,EAD,Integral,2
 2017,MG,GUAXUPE,EAD,Parcial,5
 2017,MG,GUAXUPE,Presencial,Integral,26
@@ -16704,9 +16704,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MG,ITABIRA,EAD,Parcial,16
 2017,MG,ITABIRA,Presencial,Integral,44
 2017,MG,ITABIRA,Presencial,Parcial,25
-2017,MG,ITABIRINHA DE MANTENA,EAD,Parcial,1
-2017,MG,ITABIRINHA DE MANTENA,Presencial,Integral,2
-2017,MG,ITABIRINHA DE MANTENA,Presencial,Parcial,4
+2017,MG,ITABIRINHA,EAD,Parcial,1
+2017,MG,ITABIRINHA,Presencial,Integral,2
+2017,MG,ITABIRINHA,Presencial,Parcial,4
 2017,MG,ITABIRITO,EAD,Integral,7
 2017,MG,ITABIRITO,EAD,Parcial,1
 2017,MG,ITABIRITO,Presencial,Integral,30
@@ -17114,8 +17114,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MG,NOVORIZONTE,Presencial,Integral,1
 2017,MG,OLARIA,EAD,Integral,1
 2017,MG,OLARIA,Presencial,Integral,2
-2017,MG,OLHOS-D AGUA,Presencial,Integral,2
-2017,MG,OLHOS-D AGUA,Presencial,Parcial,2
+2017,MG,OLHOS D AGUA,Presencial,Integral,2
+2017,MG,OLHOS D AGUA,Presencial,Parcial,2
 2017,MG,OLIMPIO NORONHA,Presencial,Integral,2
 2017,MG,OLIVEIRA,EAD,Integral,2
 2017,MG,OLIVEIRA,EAD,Parcial,1
@@ -17595,8 +17595,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MG,SAO VICENTE DE MINAS,EAD,Integral,1
 2017,MG,SAO VICENTE DE MINAS,Presencial,Integral,3
 2017,MG,SAO VICENTE DE MINAS,Presencial,Parcial,1
-2017,MG,SAPUCAI-MIRIM,Presencial,Integral,3
-2017,MG,SAPUCAI-MIRIM,Presencial,Parcial,4
+2017,MG,SAPUCAI MIRIM,Presencial,Integral,3
+2017,MG,SAPUCAI MIRIM,Presencial,Parcial,4
 2017,MG,SARDOA,EAD,Integral,2
 2017,MG,SARZEDO,EAD,Integral,5
 2017,MG,SARZEDO,EAD,Parcial,1
@@ -17805,9 +17805,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MS,BATAGUASSU,EAD,Parcial,3
 2017,MS,BATAGUASSU,Presencial,Integral,19
 2017,MS,BATAGUASSU,Presencial,Parcial,4
-2017,MS,BATAIPORA,EAD,Integral,1
-2017,MS,BATAIPORA,Presencial,Integral,2
-2017,MS,BATAIPORA,Presencial,Parcial,1
+2017,MS,BATAYPORA,EAD,Integral,1
+2017,MS,BATAYPORA,Presencial,Integral,2
+2017,MS,BATAYPORA,Presencial,Parcial,1
 2017,MS,BELA VISTA,EAD,Integral,4
 2017,MS,BELA VISTA,EAD,Parcial,2
 2017,MS,BELA VISTA,Presencial,Integral,6
@@ -18035,16 +18035,16 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MT,CONFRESA,EAD,Integral,13
 2017,MT,CONFRESA,Presencial,Integral,2
 2017,MT,CONFRESA,Presencial,Parcial,2
-2017,MT,"CONQUISTA D""OESTE",Presencial,Integral,1
+2017,MT,CONQUISTA D OESTE,Presencial,Integral,1
 2017,MT,COTRIGUACU,EAD,Integral,1
 2017,MT,COTRIGUACU,Presencial,Integral,1
 2017,MT,CUIABA,EAD,Integral,150
 2017,MT,CUIABA,EAD,Parcial,34
 2017,MT,CUIABA,Presencial,Integral,359
 2017,MT,CUIABA,Presencial,Parcial,10
-2017,MT,CUVERLANDIA,EAD,Integral,3
-2017,MT,CUVERLANDIA,Presencial,Integral,5
-2017,MT,CUVERLANDIA,Presencial,Parcial,3
+2017,MT,CURVELANDIA,EAD,Integral,3
+2017,MT,CURVELANDIA,Presencial,Integral,5
+2017,MT,CURVELANDIA,Presencial,Parcial,3
 2017,MT,DENISE,EAD,Integral,6
 2017,MT,DENISE,Presencial,Integral,4
 2017,MT,DIAMANTINO,EAD,Integral,1
@@ -18054,11 +18054,11 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MT,FELIZ NATAL,EAD,Integral,2
 2017,MT,FELIZ NATAL,Presencial,Integral,3
 2017,MT,FELIZ NATAL,Presencial,Parcial,4
-2017,MT,"FIGUEIROPOLIS D""OESTE",Presencial,Integral,1
+2017,MT,FIGUEIROPOLIS D OESTE,Presencial,Integral,1
 2017,MT,GENERAL CARNEIRO,Presencial,Integral,3
 2017,MT,GENERAL CARNEIRO,Presencial,Parcial,1
-2017,MT,"GLORIA D""OESTE",Presencial,Integral,1
-2017,MT,"GLORIA D""OESTE",Presencial,Parcial,3
+2017,MT,GLORIA D OESTE,Presencial,Integral,1
+2017,MT,GLORIA D OESTE,Presencial,Parcial,3
 2017,MT,GUARANTA DO NORTE,EAD,Integral,5
 2017,MT,GUARANTA DO NORTE,Presencial,Integral,4
 2017,MT,GUARANTA DO NORTE,Presencial,Parcial,1
@@ -18089,7 +18089,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MT,JURUENA,Presencial,Integral,1
 2017,MT,JUSCIMEIRA,EAD,Integral,9
 2017,MT,JUSCIMEIRA,Presencial,Integral,3
-2017,MT,"LAMBARI D""OESTE",Presencial,Parcial,2
+2017,MT,LAMBARI D OESTE,Presencial,Parcial,2
 2017,MT,LUCAS DO RIO VERDE,EAD,Integral,20
 2017,MT,LUCAS DO RIO VERDE,EAD,Parcial,26
 2017,MT,LUCAS DO RIO VERDE,Presencial,Integral,45
@@ -18100,9 +18100,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,MT,MATUPA,EAD,Integral,5
 2017,MT,MATUPA,Presencial,Integral,3
 2017,MT,MATUPA,Presencial,Parcial,1
-2017,MT,"MIRASSOL D""OESTE",EAD,Integral,1
-2017,MT,"MIRASSOL D""OESTE",Presencial,Integral,8
-2017,MT,"MIRASSOL D""OESTE",Presencial,Parcial,12
+2017,MT,MIRASSOL D OESTE,EAD,Integral,1
+2017,MT,MIRASSOL D OESTE,Presencial,Integral,8
+2017,MT,MIRASSOL D OESTE,Presencial,Parcial,12
 2017,MT,NOBRES,EAD,Integral,3
 2017,MT,NOBRES,Presencial,Integral,1
 2017,MT,NORTELANDIA,EAD,Integral,1
@@ -18373,13 +18373,13 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PA,GOIANESIA DO PARA,EAD,Integral,10
 2017,PA,GOIANESIA DO PARA,EAD,Parcial,3
 2017,PA,GURUPA,Presencial,Integral,1
-2017,PA,IGARAPE-ACU,EAD,Integral,7
-2017,PA,IGARAPE-ACU,EAD,Parcial,4
-2017,PA,IGARAPE-ACU,Presencial,Parcial,1
-2017,PA,IGARAPE-MIRI,EAD,Integral,14
-2017,PA,IGARAPE-MIRI,EAD,Parcial,2
-2017,PA,IGARAPE-MIRI,Presencial,Integral,4
-2017,PA,IGARAPE-MIRI,Presencial,Parcial,2
+2017,PA,IGARAPE ACU,EAD,Integral,7
+2017,PA,IGARAPE ACU,EAD,Parcial,4
+2017,PA,IGARAPE ACU,Presencial,Parcial,1
+2017,PA,IGARAPE MIRI,EAD,Integral,14
+2017,PA,IGARAPE MIRI,EAD,Parcial,2
+2017,PA,IGARAPE MIRI,Presencial,Integral,4
+2017,PA,IGARAPE MIRI,Presencial,Parcial,2
 2017,PA,INHANGAPI,Presencial,Integral,2
 2017,PA,IPIXUNA DO PARA,EAD,Integral,4
 2017,PA,IPIXUNA DO PARA,EAD,Parcial,3
@@ -18482,10 +18482,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PA,PARAUAPEBAS,EAD,Parcial,19
 2017,PA,PARAUAPEBAS,Presencial,Integral,38
 2017,PA,PARAUAPEBAS,Presencial,Parcial,66
-2017,PA,"PAU D""ARCO",EAD,Integral,3
-2017,PA,"PAU D""ARCO",EAD,Parcial,3
-2017,PA,"PAU D""ARCO",Presencial,Parcial,1
-2017,PA,PEIXE-BOI,EAD,Parcial,1
+2017,PA,PAU D ARCO,EAD,Integral,3
+2017,PA,PAU D ARCO,EAD,Parcial,3
+2017,PA,PAU D ARCO,Presencial,Parcial,1
+2017,PA,PEIXE BOI,EAD,Parcial,1
 2017,PA,PICARRA,Presencial,Parcial,3
 2017,PA,PLACAS,EAD,Integral,1
 2017,PA,PONTA DE PEDRAS,EAD,Integral,3
@@ -18586,9 +18586,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PA,TERRA ALTA,Presencial,Integral,3
 2017,PA,TERRA SANTA,EAD,Integral,1
 2017,PA,TERRA SANTA,Presencial,Integral,1
-2017,PA,TOME-ACU,EAD,Integral,8
-2017,PA,TOME-ACU,EAD,Parcial,4
-2017,PA,TOME-ACU,Presencial,Parcial,4
+2017,PA,TOME ACU,EAD,Integral,8
+2017,PA,TOME ACU,EAD,Parcial,4
+2017,PA,TOME ACU,Presencial,Parcial,4
 2017,PA,TRACUATEUA,Presencial,Integral,1
 2017,PA,TRACUATEUA,Presencial,Parcial,1
 2017,PA,TRAIRAO,EAD,Integral,1
@@ -18709,8 +18709,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PB,CAMPINA GRANDE,EAD,Parcial,2
 2017,PB,CAMPINA GRANDE,Presencial,Integral,186
 2017,PB,CAMPINA GRANDE,Presencial,Parcial,52
-2017,PB,CAMPO DE SANTANA,EAD,Integral,1
-2017,PB,CAMPO DE SANTANA,Presencial,Integral,1
 2017,PB,CAPIM,Presencial,Integral,1
 2017,PB,CAPIM,Presencial,Parcial,1
 2017,PB,CARAUBAS,Presencial,Integral,1
@@ -18812,7 +18810,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PB,LIVRAMENTO,EAD,Integral,1
 2017,PB,LIVRAMENTO,Presencial,Integral,2
 2017,PB,LUCENA,Presencial,Integral,3
-2017,PB,"MAE D""AGUA",EAD,Integral,1
+2017,PB,MAE D AGUA,EAD,Integral,1
 2017,PB,MALTA,EAD,Integral,2
 2017,PB,MALTA,EAD,Parcial,1
 2017,PB,MALTA,Presencial,Integral,5
@@ -18850,7 +18848,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PB,NOVA OLINDA,Presencial,Integral,1
 2017,PB,NOVA OLINDA,Presencial,Parcial,2
 2017,PB,NOVA PALMEIRA,Presencial,Integral,2
-2017,PB,"OLHO D""AGUA",Presencial,Integral,1
+2017,PB,OLHO D AGUA,Presencial,Integral,1
 2017,PB,PATOS,EAD,Integral,20
 2017,PB,PATOS,Presencial,Integral,31
 2017,PB,PATOS,Presencial,Parcial,23
@@ -18918,10 +18916,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PB,SANTA TERESINHA,EAD,Integral,1
 2017,PB,SANTANA DOS GARROTES,Presencial,Integral,3
 2017,PB,SANTANA DOS GARROTES,Presencial,Parcial,3
+2017,PB,SAO BENTINHO,EAD,Parcial,1
 2017,PB,SAO BENTO,EAD,Integral,3
 2017,PB,SAO BENTO,Presencial,Integral,4
 2017,PB,SAO BENTO,Presencial,Parcial,7
-2017,PB,SAO BENTO DE POMBAL,EAD,Parcial,1
 2017,PB,SAO FRANCISCO,EAD,Integral,2
 2017,PB,SAO JOAO DO CARIRI,Presencial,Integral,1
 2017,PB,SAO JOAO DO RIO DO PEIXE,EAD,Integral,2
@@ -18968,6 +18966,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PB,SOUSA,EAD,Integral,8
 2017,PB,SOUSA,Presencial,Integral,25
 2017,PB,SOUSA,Presencial,Parcial,10
+2017,PB,TACIMA,EAD,Integral,1
+2017,PB,TACIMA,Presencial,Integral,1
 2017,PB,TAPEROA,EAD,Integral,1
 2017,PB,TAPEROA,EAD,Parcial,1
 2017,PB,TAVARES,EAD,Integral,2
@@ -19039,9 +19039,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PE,BARREIROS,Presencial,Parcial,22
 2017,PE,BELEM DE MARIA,EAD,Integral,5
 2017,PE,BELEM DE MARIA,Presencial,Parcial,12
-2017,PE,BELEM DE SAO FRANCISCO,EAD,Parcial,1
-2017,PE,BELEM DE SAO FRANCISCO,Presencial,Integral,8
-2017,PE,BELEM DE SAO FRANCISCO,Presencial,Parcial,2
+2017,PE,BELEM DO SAO FRANCISCO,EAD,Parcial,1
+2017,PE,BELEM DO SAO FRANCISCO,Presencial,Integral,8
+2017,PE,BELEM DO SAO FRANCISCO,Presencial,Parcial,2
 2017,PE,BELO JARDIM,EAD,Integral,9
 2017,PE,BELO JARDIM,Presencial,Integral,3
 2017,PE,BELO JARDIM,Presencial,Parcial,52
@@ -19191,6 +19191,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PE,IGUARACI,EAD,Integral,2
 2017,PE,IGUARACI,Presencial,Integral,1
 2017,PE,IGUARACI,Presencial,Parcial,4
+2017,PE,ILHA DE ITAMARACA,Presencial,Integral,2
 2017,PE,INGAZEIRA,Presencial,Parcial,1
 2017,PE,IPOJUCA,EAD,Integral,5
 2017,PE,IPOJUCA,Presencial,Integral,11
@@ -19201,7 +19202,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PE,ITACURUBA,Presencial,Integral,2
 2017,PE,ITAIBA,Presencial,Integral,2
 2017,PE,ITAIBA,Presencial,Parcial,1
-2017,PE,ITAMARACA,Presencial,Integral,2
 2017,PE,ITAMBE,Presencial,Integral,11
 2017,PE,ITAMBE,Presencial,Parcial,11
 2017,PE,ITAPETIM,Presencial,Integral,4
@@ -19229,12 +19229,12 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PE,JUPI,EAD,Integral,8
 2017,PE,JUPI,Presencial,Parcial,4
 2017,PE,JUREMA,Presencial,Parcial,9
+2017,PE,LAGOA DE ITAENGA,Presencial,Integral,7
+2017,PE,LAGOA DE ITAENGA,Presencial,Parcial,3
 2017,PE,LAGOA DO CARRO,EAD,Integral,4
 2017,PE,LAGOA DO CARRO,EAD,Parcial,1
 2017,PE,LAGOA DO CARRO,Presencial,Integral,8
 2017,PE,LAGOA DO CARRO,Presencial,Parcial,6
-2017,PE,LAGOA DO ITAENGA,Presencial,Integral,7
-2017,PE,LAGOA DO ITAENGA,Presencial,Parcial,3
 2017,PE,LAGOA DO OURO,EAD,Integral,1
 2017,PE,LAGOA DO OURO,Presencial,Integral,2
 2017,PE,LAGOA DO OURO,Presencial,Parcial,1
@@ -19840,7 +19840,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PR,BARRACAO,EAD,Parcial,1
 2017,PR,BARRACAO,Presencial,Integral,6
 2017,PR,BARRACAO,Presencial,Parcial,4
-2017,PR,BELA VISTA DO CAROBA,EAD,Parcial,1
+2017,PR,BELA VISTA DA CAROBA,EAD,Parcial,1
 2017,PR,BELA VISTA DO PARAISO,EAD,Integral,2
 2017,PR,BELA VISTA DO PARAISO,Presencial,Integral,4
 2017,PR,BELA VISTA DO PARAISO,Presencial,Parcial,2
@@ -20014,9 +20014,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PR,CURIUVA,EAD,Parcial,4
 2017,PR,CURIUVA,Presencial,Integral,2
 2017,PR,CURIUVA,Presencial,Parcial,2
-2017,PR,"DIAMANTE D""OESTE",EAD,Integral,2
-2017,PR,"DIAMANTE D""OESTE",EAD,Parcial,2
-2017,PR,"DIAMANTE D""OESTE",Presencial,Parcial,1
+2017,PR,DIAMANTE D OESTE,EAD,Integral,2
+2017,PR,DIAMANTE D OESTE,EAD,Parcial,2
+2017,PR,DIAMANTE D OESTE,Presencial,Parcial,1
 2017,PR,DIAMANTE DO NORTE,EAD,Integral,1
 2017,PR,DIAMANTE DO NORTE,Presencial,Integral,2
 2017,PR,DIAMANTE DO NORTE,Presencial,Parcial,1
@@ -20175,10 +20175,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PR,ITAMBARACA,Presencial,Integral,4
 2017,PR,ITAMBE,Presencial,Integral,2
 2017,PR,ITAMBE,Presencial,Parcial,4
-2017,PR,"ITAPEJARA D""OESTE",EAD,Integral,1
-2017,PR,"ITAPEJARA D""OESTE",EAD,Parcial,1
-2017,PR,"ITAPEJARA D""OESTE",Presencial,Integral,1
-2017,PR,"ITAPEJARA D""OESTE",Presencial,Parcial,1
+2017,PR,ITAPEJARA D OESTE,EAD,Integral,1
+2017,PR,ITAPEJARA D OESTE,EAD,Parcial,1
+2017,PR,ITAPEJARA D OESTE,Presencial,Integral,1
+2017,PR,ITAPEJARA D OESTE,Presencial,Parcial,1
 2017,PR,ITAPERUCU,EAD,Integral,7
 2017,PR,ITAPERUCU,EAD,Parcial,8
 2017,PR,ITAPERUCU,Presencial,Integral,3
@@ -20459,10 +20459,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PR,PEROBAL,EAD,Parcial,1
 2017,PR,PEROLA,EAD,Integral,3
 2017,PR,PEROLA,Presencial,Parcial,1
-2017,PR,"PEROLA D""OESTE",EAD,Integral,1
-2017,PR,"PEROLA D""OESTE",EAD,Parcial,2
-2017,PR,"PEROLA D""OESTE",Presencial,Integral,2
-2017,PR,"PEROLA D""OESTE",Presencial,Parcial,1
+2017,PR,PEROLA D OESTE,EAD,Integral,1
+2017,PR,PEROLA D OESTE,EAD,Parcial,2
+2017,PR,PEROLA D OESTE,Presencial,Integral,2
+2017,PR,PEROLA D OESTE,Presencial,Parcial,1
 2017,PR,PIEN,EAD,Integral,4
 2017,PR,PIEN,EAD,Parcial,1
 2017,PR,PIEN,Presencial,Integral,5
@@ -20551,8 +20551,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PR,RAMILANDIA,Presencial,Parcial,3
 2017,PR,RANCHO ALEGRE,EAD,Integral,3
 2017,PR,RANCHO ALEGRE,Presencial,Integral,1
-2017,PR,"RANCHO ALEGRE D""OESTE",Presencial,Integral,2
-2017,PR,"RANCHO ALEGRE D""OESTE",Presencial,Parcial,2
+2017,PR,RANCHO ALEGRE D OESTE,Presencial,Integral,2
+2017,PR,RANCHO ALEGRE D OESTE,Presencial,Parcial,2
 2017,PR,REALEZA,EAD,Integral,3
 2017,PR,REALEZA,EAD,Parcial,4
 2017,PR,REALEZA,Presencial,Integral,9
@@ -20679,10 +20679,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,PR,SAO JOAO DO TRIUNFO,EAD,Integral,5
 2017,PR,SAO JOAO DO TRIUNFO,EAD,Parcial,2
 2017,PR,SAO JOAO DO TRIUNFO,Presencial,Parcial,1
-2017,PR,"SAO JORGE D""OESTE",EAD,Integral,3
-2017,PR,"SAO JORGE D""OESTE",EAD,Parcial,3
-2017,PR,"SAO JORGE D""OESTE",Presencial,Integral,1
-2017,PR,"SAO JORGE D""OESTE",Presencial,Parcial,1
+2017,PR,SAO JORGE D OESTE,EAD,Integral,3
+2017,PR,SAO JORGE D OESTE,EAD,Parcial,3
+2017,PR,SAO JORGE D OESTE,Presencial,Integral,1
+2017,PR,SAO JORGE D OESTE,Presencial,Parcial,1
 2017,PR,SAO JORGE DO IVAI,EAD,Integral,2
 2017,PR,SAO JORGE DO IVAI,Presencial,Integral,1
 2017,PR,SAO JORGE DO IVAI,Presencial,Parcial,5
@@ -20992,10 +20992,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RJ,PARAIBA DO SUL,EAD,Parcial,5
 2017,RJ,PARAIBA DO SUL,Presencial,Integral,34
 2017,RJ,PARAIBA DO SUL,Presencial,Parcial,23
-2017,RJ,PARATI,EAD,Integral,5
-2017,RJ,PARATI,EAD,Parcial,6
-2017,RJ,PARATI,Presencial,Integral,1
-2017,RJ,PARATI,Presencial,Parcial,4
+2017,RJ,PARATY,EAD,Integral,5
+2017,RJ,PARATY,EAD,Parcial,6
+2017,RJ,PARATY,Presencial,Integral,1
+2017,RJ,PARATY,Presencial,Parcial,4
 2017,RJ,PATY DO ALFERES,Presencial,Integral,12
 2017,RJ,PATY DO ALFERES,Presencial,Parcial,2
 2017,RJ,PETROPOLIS,EAD,Integral,79
@@ -21087,9 +21087,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RJ,TERESOPOLIS,EAD,Parcial,3
 2017,RJ,TERESOPOLIS,Presencial,Integral,70
 2017,RJ,TERESOPOLIS,Presencial,Parcial,7
-2017,RJ,TRAJANO DE MORAIS,EAD,Integral,7
-2017,RJ,TRAJANO DE MORAIS,Presencial,Integral,4
-2017,RJ,TRAJANO DE MORAIS,Presencial,Parcial,1
+2017,RJ,TRAJANO DE MORAES,EAD,Integral,7
+2017,RJ,TRAJANO DE MORAES,Presencial,Integral,4
+2017,RJ,TRAJANO DE MORAES,Presencial,Parcial,1
 2017,RJ,TRES RIOS,EAD,Integral,15
 2017,RJ,TRES RIOS,EAD,Parcial,15
 2017,RJ,TRES RIOS,Presencial,Integral,26
@@ -21098,8 +21098,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RJ,VALENCA,EAD,Parcial,2
 2017,RJ,VALENCA,Presencial,Integral,30
 2017,RJ,VALENCA,Presencial,Parcial,1
-2017,RJ,VARRE-SAI,Presencial,Integral,3
-2017,RJ,VARRE-SAI,Presencial,Parcial,1
+2017,RJ,VARRE SAI,Presencial,Integral,3
+2017,RJ,VARRE SAI,Presencial,Parcial,1
 2017,RJ,VASSOURAS,EAD,Integral,1
 2017,RJ,VASSOURAS,Presencial,Integral,12
 2017,RJ,VASSOURAS,Presencial,Parcial,1
@@ -21164,10 +21164,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RN,CARNAUBA DOS DANTAS,EAD,Integral,2
 2017,RN,CARNAUBA DOS DANTAS,Presencial,Integral,4
 2017,RN,CARNAUBAIS,Presencial,Integral,1
-2017,RN,CEARA-MIRIM,EAD,Integral,9
-2017,RN,CEARA-MIRIM,EAD,Parcial,3
-2017,RN,CEARA-MIRIM,Presencial,Integral,25
-2017,RN,CEARA-MIRIM,Presencial,Parcial,8
+2017,RN,CEARA MIRIM,EAD,Integral,9
+2017,RN,CEARA MIRIM,EAD,Parcial,3
+2017,RN,CEARA MIRIM,Presencial,Integral,25
+2017,RN,CEARA MIRIM,Presencial,Parcial,8
 2017,RN,CERRO CORA,Presencial,Integral,1
 2017,RN,CORONEL EZEQUIEL,EAD,Integral,2
 2017,RN,CRUZETA,EAD,Integral,1
@@ -21194,8 +21194,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RN,GOIANINHA,EAD,Integral,7
 2017,RN,GOIANINHA,Presencial,Integral,9
 2017,RN,GOIANINHA,Presencial,Parcial,10
-2017,RN,GOVERNADOR DIX-SEPT ROSADO,EAD,Integral,1
-2017,RN,GOVERNADOR DIX-SEPT ROSADO,Presencial,Integral,5
+2017,RN,GOVERNADOR DIX SEPT ROSADO,EAD,Integral,1
+2017,RN,GOVERNADOR DIX SEPT ROSADO,Presencial,Integral,5
 2017,RN,GROSSOS,EAD,Integral,2
 2017,RN,GROSSOS,Presencial,Integral,6
 2017,RN,GUAMARE,EAD,Integral,2
@@ -21230,7 +21230,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RN,JUCURUTU,Presencial,Integral,4
 2017,RN,JUCURUTU,Presencial,Parcial,2
 2017,RN,JUNDIA,Presencial,Parcial,2
-2017,RN,"LAGOA D""ANTA",Presencial,Integral,1
+2017,RN,LAGOA D ANTA,Presencial,Integral,1
 2017,RN,LAGOA DE PEDRAS,Presencial,Integral,5
 2017,RN,LAGOA DE PEDRAS,Presencial,Parcial,4
 2017,RN,LAGOA DE VELHOS,EAD,Integral,2
@@ -21276,7 +21276,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RN,NOVA CRUZ,EAD,Parcial,1
 2017,RN,NOVA CRUZ,Presencial,Integral,20
 2017,RN,NOVA CRUZ,Presencial,Parcial,7
-2017,RN,"OLHO-D""AGUA DO BORGES",EAD,Integral,1
+2017,RN,OLHO D AGUA DO BORGES,EAD,Integral,1
 2017,RN,OURO BRANCO,EAD,Integral,5
 2017,RN,OURO BRANCO,Presencial,Integral,1
 2017,RN,OURO BRANCO,Presencial,Parcial,1
@@ -21359,7 +21359,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RN,SAO MIGUEL,EAD,Integral,5
 2017,RN,SAO MIGUEL,Presencial,Integral,8
 2017,RN,SAO MIGUEL,Presencial,Parcial,5
-2017,RN,SAO MIGUEL DE TOUROS,Presencial,Integral,3
+2017,RN,SAO MIGUEL DO GOSTOSO,Presencial,Integral,3
 2017,RN,SAO PAULO DO POTENGI,EAD,Integral,4
 2017,RN,SAO PAULO DO POTENGI,Presencial,Integral,10
 2017,RN,SAO PAULO DO POTENGI,Presencial,Parcial,10
@@ -21403,7 +21403,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RN,VARZEA,EAD,Integral,1
 2017,RN,VARZEA,Presencial,Integral,3
 2017,RN,VARZEA,Presencial,Parcial,2
-2017,RN,VENHA-VER,Presencial,Integral,1
+2017,RN,VENHA VER,Presencial,Integral,1
 2017,RN,VERA CRUZ,EAD,Integral,3
 2017,RN,VERA CRUZ,Presencial,Integral,1
 2017,RN,VERA CRUZ,Presencial,Parcial,1
@@ -21463,14 +21463,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RO,CUJUBIM,EAD,Parcial,1
 2017,RO,CUJUBIM,Presencial,Integral,1
 2017,RO,CUJUBIM,Presencial,Parcial,1
-2017,RO,"ESPIGAO D""OESTE",EAD,Integral,10
-2017,RO,"ESPIGAO D""OESTE",Presencial,Integral,9
-2017,RO,"ESPIGAO D""OESTE",Presencial,Parcial,14
+2017,RO,ESPIGAO D OESTE,EAD,Integral,10
+2017,RO,ESPIGAO D OESTE,Presencial,Integral,9
+2017,RO,ESPIGAO D OESTE,Presencial,Parcial,14
 2017,RO,GOVERNADOR JORGE TEIXEIRA,Presencial,Parcial,1
-2017,RO,GUAJARA-MIRIM,EAD,Integral,23
-2017,RO,GUAJARA-MIRIM,EAD,Parcial,2
-2017,RO,GUAJARA-MIRIM,Presencial,Integral,4
-2017,RO,GUAJARA-MIRIM,Presencial,Parcial,7
+2017,RO,GUAJARA MIRIM,EAD,Integral,23
+2017,RO,GUAJARA MIRIM,EAD,Parcial,2
+2017,RO,GUAJARA MIRIM,Presencial,Integral,4
+2017,RO,GUAJARA MIRIM,Presencial,Parcial,7
 2017,RO,ITAPUA DO OESTE,EAD,Integral,4
 2017,RO,ITAPUA DO OESTE,Presencial,Integral,2
 2017,RO,ITAPUA DO OESTE,Presencial,Parcial,9
@@ -21478,13 +21478,13 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RO,JARU,EAD,Parcial,1
 2017,RO,JARU,Presencial,Integral,22
 2017,RO,JARU,Presencial,Parcial,47
-2017,RO,JI-PARANA,EAD,Integral,78
-2017,RO,JI-PARANA,EAD,Parcial,8
-2017,RO,JI-PARANA,Presencial,Integral,195
-2017,RO,JI-PARANA,Presencial,Parcial,69
-2017,RO,"MACHADINHO D""OESTE",EAD,Integral,11
-2017,RO,"MACHADINHO D""OESTE",Presencial,Integral,1
-2017,RO,"MACHADINHO D""OESTE",Presencial,Parcial,1
+2017,RO,JI PARANA,EAD,Integral,78
+2017,RO,JI PARANA,EAD,Parcial,8
+2017,RO,JI PARANA,Presencial,Integral,195
+2017,RO,JI PARANA,Presencial,Parcial,69
+2017,RO,MACHADINHO D OESTE,EAD,Integral,11
+2017,RO,MACHADINHO D OESTE,Presencial,Integral,1
+2017,RO,MACHADINHO D OESTE,Presencial,Parcial,1
 2017,RO,MINISTRO ANDREAZZA,EAD,Integral,1
 2017,RO,MINISTRO ANDREAZZA,Presencial,Integral,13
 2017,RO,MINISTRO ANDREAZZA,Presencial,Parcial,9
@@ -21538,10 +21538,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RO,ROLIM DE MOURA,EAD,Parcial,13
 2017,RO,ROLIM DE MOURA,Presencial,Integral,40
 2017,RO,ROLIM DE MOURA,Presencial,Parcial,57
-2017,RO,"SANTA LUZIA D""OESTE",EAD,Integral,5
-2017,RO,"SANTA LUZIA D""OESTE",EAD,Parcial,4
-2017,RO,"SANTA LUZIA D""OESTE",Presencial,Integral,3
-2017,RO,"SANTA LUZIA D""OESTE",Presencial,Parcial,3
+2017,RO,SANTA LUZIA D OESTE,EAD,Integral,5
+2017,RO,SANTA LUZIA D OESTE,EAD,Parcial,4
+2017,RO,SANTA LUZIA D OESTE,Presencial,Integral,3
+2017,RO,SANTA LUZIA D OESTE,Presencial,Parcial,3
 2017,RO,SAO FELIPE D OESTE,EAD,Integral,2
 2017,RO,SAO FELIPE D OESTE,Presencial,Integral,6
 2017,RO,SAO FELIPE D OESTE,Presencial,Parcial,2
@@ -21849,9 +21849,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RS,CHARQUEADAS,Presencial,Parcial,2
 2017,RS,CHARRUA,Presencial,Integral,2
 2017,RS,CHARRUA,Presencial,Parcial,3
-2017,RS,CHIAPETA,EAD,Integral,2
-2017,RS,CHIAPETA,Presencial,Integral,3
-2017,RS,CHIAPETA,Presencial,Parcial,1
+2017,RS,CHIAPETTA,EAD,Integral,2
+2017,RS,CHIAPETTA,Presencial,Integral,3
+2017,RS,CHIAPETTA,Presencial,Parcial,1
 2017,RS,CHUI,Presencial,Parcial,1
 2017,RS,CHUVISCA,EAD,Integral,1
 2017,RS,CIDREIRA,EAD,Integral,4
@@ -21928,9 +21928,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RS,ENCRUZILHADA DO SUL,Presencial,Integral,17
 2017,RS,ENGENHO VELHO,Presencial,Integral,2
 2017,RS,ENGENHO VELHO,Presencial,Parcial,1
+2017,RS,ENTRE IJUIS,Presencial,Integral,9
 2017,RS,ENTRE RIOS DO SUL,Presencial,Integral,4
 2017,RS,ENTRE RIOS DO SUL,Presencial,Parcial,1
-2017,RS,ENTRE-IJUIS,Presencial,Integral,9
 2017,RS,EREBANGO,Presencial,Integral,5
 2017,RS,EREBANGO,Presencial,Parcial,1
 2017,RS,ERECHIM,EAD,Integral,6
@@ -22200,10 +22200,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RS,MUCUM,Presencial,Integral,1
 2017,RS,MUITOS CAPOES,Presencial,Parcial,1
 2017,RS,MULITERNO,Presencial,Integral,1
-2017,RS,NAO-ME-TOQUE,EAD,Integral,2
-2017,RS,NAO-ME-TOQUE,EAD,Parcial,1
-2017,RS,NAO-ME-TOQUE,Presencial,Integral,27
-2017,RS,NAO-ME-TOQUE,Presencial,Parcial,11
+2017,RS,NAO ME TOQUE,EAD,Integral,2
+2017,RS,NAO ME TOQUE,EAD,Parcial,1
+2017,RS,NAO ME TOQUE,Presencial,Integral,27
+2017,RS,NAO ME TOQUE,Presencial,Parcial,11
 2017,RS,NONOAI,EAD,Integral,2
 2017,RS,NONOAI,EAD,Parcial,3
 2017,RS,NONOAI,Presencial,Integral,2
@@ -22407,6 +22407,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RS,SANANDUVA,EAD,Integral,3
 2017,RS,SANANDUVA,Presencial,Integral,6
 2017,RS,SANANDUVA,Presencial,Parcial,13
+2017,RS,SANT ANA DO LIVRAMENTO,EAD,Integral,47
+2017,RS,SANT ANA DO LIVRAMENTO,EAD,Parcial,1
+2017,RS,SANT ANA DO LIVRAMENTO,Presencial,Integral,11
+2017,RS,SANT ANA DO LIVRAMENTO,Presencial,Parcial,1
 2017,RS,SANTA BARBARA DO SUL,EAD,Integral,2
 2017,RS,SANTA BARBARA DO SUL,EAD,Parcial,1
 2017,RS,SANTA BARBARA DO SUL,Presencial,Integral,5
@@ -22437,10 +22441,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RS,SANTA VITORIA DO PALMAR,Presencial,Parcial,1
 2017,RS,SANTANA DA BOA VISTA,Presencial,Integral,1
 2017,RS,SANTANA DA BOA VISTA,Presencial,Parcial,1
-2017,RS,SANTANA DO LIVRAMENTO,EAD,Integral,47
-2017,RS,SANTANA DO LIVRAMENTO,EAD,Parcial,1
-2017,RS,SANTANA DO LIVRAMENTO,Presencial,Integral,11
-2017,RS,SANTANA DO LIVRAMENTO,Presencial,Parcial,1
 2017,RS,SANTIAGO,EAD,Integral,35
 2017,RS,SANTIAGO,EAD,Parcial,4
 2017,RS,SANTIAGO,Presencial,Integral,19
@@ -22749,9 +22749,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,RS,VISTA ALEGRE DO PRATA,Presencial,Integral,2
 2017,RS,VITORIA DAS MISSOES,Presencial,Integral,2
 2017,RS,WESTFALIA,EAD,Integral,1
-2017,RS,XANGRI-LA,EAD,Integral,6
-2017,RS,XANGRI-LA,Presencial,Integral,18
-2017,RS,XANGRI-LA,Presencial,Parcial,1
+2017,RS,XANGRI LA,EAD,Integral,6
+2017,RS,XANGRI LA,Presencial,Integral,18
+2017,RS,XANGRI LA,Presencial,Parcial,1
 2017,SC,ABDON BATISTA,EAD,Integral,1
 2017,SC,ABDON BATISTA,Presencial,Integral,2
 2017,SC,ABELARDO LUZ,EAD,Integral,3
@@ -22824,6 +22824,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SC,BALNEARIO GAIVOTA,EAD,Parcial,2
 2017,SC,BALNEARIO GAIVOTA,Presencial,Integral,12
 2017,SC,BALNEARIO GAIVOTA,Presencial,Parcial,2
+2017,SC,BALNEARIO PICARRAS,EAD,Integral,2
+2017,SC,BALNEARIO PICARRAS,Presencial,Integral,39
+2017,SC,BALNEARIO PICARRAS,Presencial,Parcial,5
 2017,SC,BALNEARIO RINCAO,EAD,Integral,3
 2017,SC,BALNEARIO RINCAO,Presencial,Integral,11
 2017,SC,BALNEARIO RINCAO,Presencial,Parcial,7
@@ -23030,10 +23033,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SC,GUATAMBU,EAD,Parcial,1
 2017,SC,GUATAMBU,Presencial,Integral,1
 2017,SC,GUATAMBU,Presencial,Parcial,4
-2017,SC,"HERVAL D""OESTE",EAD,Integral,7
-2017,SC,"HERVAL D""OESTE",EAD,Parcial,3
-2017,SC,"HERVAL D""OESTE",Presencial,Integral,12
-2017,SC,"HERVAL D""OESTE",Presencial,Parcial,16
+2017,SC,HERVAL D OESTE,EAD,Integral,7
+2017,SC,HERVAL D OESTE,EAD,Parcial,3
+2017,SC,HERVAL D OESTE,Presencial,Integral,12
+2017,SC,HERVAL D OESTE,Presencial,Parcial,16
 2017,SC,IBIAM,Presencial,Integral,2
 2017,SC,IBIAM,Presencial,Parcial,6
 2017,SC,IBICARE,EAD,Parcial,3
@@ -23276,9 +23279,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SC,PESCARIA BRAVA,Presencial,Integral,24
 2017,SC,PESCARIA BRAVA,Presencial,Parcial,16
 2017,SC,PETROLANDIA,EAD,Integral,1
-2017,SC,PICARRAS,EAD,Integral,2
-2017,SC,PICARRAS,Presencial,Integral,39
-2017,SC,PICARRAS,Presencial,Parcial,5
 2017,SC,PINHALZINHO,EAD,Integral,4
 2017,SC,PINHALZINHO,EAD,Parcial,1
 2017,SC,PINHALZINHO,Presencial,Integral,18
@@ -23313,7 +23313,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SC,PRAIA GRANDE,EAD,Parcial,1
 2017,SC,PRAIA GRANDE,Presencial,Integral,10
 2017,SC,PRAIA GRANDE,Presencial,Parcial,5
-2017,SC,PRESIDENTE CASTELO BRANCO,Presencial,Integral,1
+2017,SC,PRESIDENTE CASTELLO BRANCO,Presencial,Integral,1
 2017,SC,PRESIDENTE GETULIO,EAD,Integral,2
 2017,SC,PRESIDENTE GETULIO,Presencial,Integral,8
 2017,SC,PRESIDENTE NEREU,EAD,Integral,2
@@ -23605,9 +23605,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SE,ITABAIANINHA,Presencial,Parcial,11
 2017,SE,ITABI,EAD,Integral,3
 2017,SE,ITABI,Presencial,Parcial,3
-2017,SE,"ITAPORANGA D""AJUDA",EAD,Integral,13
-2017,SE,"ITAPORANGA D""AJUDA",Presencial,Integral,13
-2017,SE,"ITAPORANGA D""AJUDA",Presencial,Parcial,5
+2017,SE,ITAPORANGA D AJUDA,EAD,Integral,13
+2017,SE,ITAPORANGA D AJUDA,Presencial,Integral,13
+2017,SE,ITAPORANGA D AJUDA,Presencial,Parcial,5
 2017,SE,JAPARATUBA,EAD,Integral,4
 2017,SE,JAPARATUBA,Presencial,Integral,8
 2017,SE,JAPARATUBA,Presencial,Parcial,11
@@ -23781,7 +23781,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SP,APARECIDA,EAD,Integral,5
 2017,SP,APARECIDA,Presencial,Integral,13
 2017,SP,APARECIDA,Presencial,Parcial,6
-2017,SP,"APARECIDA D""OESTE",Presencial,Integral,1
+2017,SP,APARECIDA D OESTE,Presencial,Integral,1
 2017,SP,APIAI,EAD,Integral,7
 2017,SP,APIAI,EAD,Parcial,3
 2017,SP,APIAI,Presencial,Integral,7
@@ -23902,9 +23902,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SP,BILAC,Presencial,Integral,2
 2017,SP,BIRIGUI,EAD,Integral,26
 2017,SP,BIRIGUI,Presencial,Integral,79
-2017,SP,BIRITIBA-MIRIM,EAD,Integral,12
-2017,SP,BIRITIBA-MIRIM,Presencial,Integral,49
-2017,SP,BIRITIBA-MIRIM,Presencial,Parcial,1
+2017,SP,BIRITIBA MIRIM,EAD,Integral,12
+2017,SP,BIRITIBA MIRIM,Presencial,Integral,49
+2017,SP,BIRITIBA MIRIM,Presencial,Parcial,1
 2017,SP,BOA ESPERANCA DO SUL,EAD,Parcial,1
 2017,SP,BOA ESPERANCA DO SUL,Presencial,Integral,3
 2017,SP,BOA ESPERANCA DO SUL,Presencial,Parcial,1
@@ -24150,14 +24150,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SP,ELIAS FAUSTO,EAD,Integral,9
 2017,SP,ELIAS FAUSTO,Presencial,Integral,12
 2017,SP,ELISIARIO,Presencial,Parcial,1
-2017,SP,EMBU,EAD,Integral,71
-2017,SP,EMBU,EAD,Parcial,4
-2017,SP,EMBU,Presencial,Integral,328
-2017,SP,EMBU,Presencial,Parcial,92
-2017,SP,EMBU-GUACU,EAD,Integral,21
-2017,SP,EMBU-GUACU,EAD,Parcial,5
-2017,SP,EMBU-GUACU,Presencial,Integral,99
-2017,SP,EMBU-GUACU,Presencial,Parcial,23
+2017,SP,EMBU DAS ARTES,EAD,Integral,71
+2017,SP,EMBU DAS ARTES,EAD,Parcial,4
+2017,SP,EMBU DAS ARTES,Presencial,Integral,328
+2017,SP,EMBU DAS ARTES,Presencial,Parcial,92
+2017,SP,EMBU GUACU,EAD,Integral,21
+2017,SP,EMBU GUACU,EAD,Parcial,5
+2017,SP,EMBU GUACU,Presencial,Integral,99
+2017,SP,EMBU GUACU,Presencial,Parcial,23
 2017,SP,EMILIANOPOLIS,Presencial,Integral,6
 2017,SP,ENGENHEIRO COELHO,EAD,Integral,21
 2017,SP,ENGENHEIRO COELHO,EAD,Parcial,1
@@ -24328,10 +24328,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SP,INDIANA,Presencial,Integral,6
 2017,SP,INDIAPORA,Presencial,Integral,2
 2017,SP,INUBIA PAULISTA,Presencial,Integral,2
-2017,SP,IPAUCU,EAD,Integral,5
-2017,SP,IPAUCU,EAD,Parcial,2
-2017,SP,IPAUCU,Presencial,Integral,1
-2017,SP,IPAUCU,Presencial,Parcial,1
+2017,SP,IPAUSSU,EAD,Integral,5
+2017,SP,IPAUSSU,EAD,Parcial,2
+2017,SP,IPAUSSU,Presencial,Integral,1
+2017,SP,IPAUSSU,Presencial,Parcial,1
 2017,SP,IPERO,EAD,Integral,3
 2017,SP,IPERO,Presencial,Integral,16
 2017,SP,IPERO,Presencial,Parcial,6
@@ -24603,14 +24603,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SP,MOGI DAS CRUZES,EAD,Parcial,14
 2017,SP,MOGI DAS CRUZES,Presencial,Integral,515
 2017,SP,MOGI DAS CRUZES,Presencial,Parcial,53
-2017,SP,MOGI-GUACU,EAD,Integral,21
-2017,SP,MOGI-GUACU,EAD,Parcial,4
-2017,SP,MOGI-GUACU,Presencial,Integral,80
-2017,SP,MOGI-GUACU,Presencial,Parcial,82
-2017,SP,MOGI-MIRIM,EAD,Integral,21
-2017,SP,MOGI-MIRIM,EAD,Parcial,7
-2017,SP,MOGI-MIRIM,Presencial,Integral,48
-2017,SP,MOGI-MIRIM,Presencial,Parcial,52
+2017,SP,MOGI GUACU,EAD,Integral,21
+2017,SP,MOGI GUACU,EAD,Parcial,4
+2017,SP,MOGI GUACU,Presencial,Integral,80
+2017,SP,MOGI GUACU,Presencial,Parcial,82
+2017,SP,MOGI MIRIM,EAD,Integral,21
+2017,SP,MOGI MIRIM,EAD,Parcial,7
+2017,SP,MOGI MIRIM,Presencial,Integral,48
+2017,SP,MOGI MIRIM,Presencial,Parcial,52
 2017,SP,MONGAGUA,EAD,Integral,22
 2017,SP,MONGAGUA,EAD,Parcial,4
 2017,SP,MONGAGUA,Presencial,Integral,31
@@ -24709,7 +24709,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SP,PALMARES PAULISTA,EAD,Integral,1
 2017,SP,PALMARES PAULISTA,Presencial,Integral,3
 2017,SP,PALMARES PAULISTA,Presencial,Parcial,4
-2017,SP,"PALMEIRA D""OESTE",Presencial,Integral,8
+2017,SP,PALMEIRA D OESTE,Presencial,Integral,8
 2017,SP,PALMITAL,EAD,Integral,8
 2017,SP,PALMITAL,EAD,Parcial,1
 2017,SP,PALMITAL,Presencial,Integral,9
@@ -24728,7 +24728,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SP,PARAPUA,Presencial,Integral,5
 2017,SP,PARDINHO,EAD,Parcial,1
 2017,SP,PARDINHO,Presencial,Integral,1
-2017,SP,PARIQUERA-ACU,Presencial,Integral,28
+2017,SP,PARIQUERA ACU,Presencial,Integral,28
 2017,SP,PATROCINIO PAULISTA,EAD,Integral,5
 2017,SP,PATROCINIO PAULISTA,EAD,Parcial,1
 2017,SP,PATROCINIO PAULISTA,Presencial,Integral,3
@@ -24977,10 +24977,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,SP,SANTA ADELIA,Presencial,Integral,1
 2017,SP,SANTA ADELIA,Presencial,Parcial,1
 2017,SP,SANTA ALBERTINA,Presencial,Integral,3
-2017,SP,SANTA BARBARA D`OESTE,EAD,Integral,49
-2017,SP,SANTA BARBARA D`OESTE,EAD,Parcial,4
-2017,SP,SANTA BARBARA D`OESTE,Presencial,Integral,121
-2017,SP,SANTA BARBARA D`OESTE,Presencial,Parcial,9
+2017,SP,SANTA BARBARA D OESTE,EAD,Integral,49
+2017,SP,SANTA BARBARA D OESTE,EAD,Parcial,4
+2017,SP,SANTA BARBARA D OESTE,Presencial,Integral,121
+2017,SP,SANTA BARBARA D OESTE,Presencial,Parcial,9
 2017,SP,SANTA BRANCA,EAD,Integral,4
 2017,SP,SANTA BRANCA,Presencial,Integral,7
 2017,SP,SANTA BRANCA,Presencial,Parcial,3
@@ -25346,9 +25346,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,TO,CONCEICAO DO TOCANTINS,EAD,Parcial,4
 2017,TO,CONCEICAO DO TOCANTINS,Presencial,Integral,1
 2017,TO,CONCEICAO DO TOCANTINS,Presencial,Parcial,1
-2017,TO,COUTO DE MAGALHAES,EAD,Integral,6
-2017,TO,COUTO DE MAGALHAES,Presencial,Integral,1
-2017,TO,COUTO DE MAGALHAES,Presencial,Parcial,1
+2017,TO,COUTO MAGALHAES,EAD,Integral,6
+2017,TO,COUTO MAGALHAES,Presencial,Integral,1
+2017,TO,COUTO MAGALHAES,Presencial,Parcial,1
 2017,TO,CRISTALANDIA,Presencial,Integral,2
 2017,TO,CRIXAS DO TOCANTINS,EAD,Integral,11
 2017,TO,DARCINOPOLIS,EAD,Integral,1
@@ -25414,8 +25414,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2017,TO,PARAISO DO TOCANTINS,EAD,Integral,16
 2017,TO,PARAISO DO TOCANTINS,Presencial,Integral,16
 2017,TO,PARAISO DO TOCANTINS,Presencial,Parcial,16
-2017,TO,"PAU D""ARCO",EAD,Integral,1
-2017,TO,"PAU D""ARCO",Presencial,Parcial,1
+2017,TO,PAU D ARCO,EAD,Integral,1
+2017,TO,PAU D ARCO,Presencial,Parcial,1
 2017,TO,PEDRO AFONSO,EAD,Integral,2
 2017,TO,PEDRO AFONSO,Presencial,Integral,6
 2017,TO,PEDRO AFONSO,Presencial,Parcial,8
@@ -25649,9 +25649,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,AL,MURICI,EAD,Parcial,4
 2018,AL,MURICI,Presencial,Integral,5
 2018,AL,MURICI,Presencial,Parcial,1
-2018,AL,"OLHO D""AGUA DAS FLORES",Presencial,Integral,2
-2018,AL,"OLHO D""AGUA DAS FLORES",Presencial,Parcial,1
-2018,AL,"OLHO D""AGUA DO CASADO",EAD,Integral,1
+2018,AL,OLHO D AGUA DAS FLORES,Presencial,Integral,2
+2018,AL,OLHO D AGUA DAS FLORES,Presencial,Parcial,1
+2018,AL,OLHO D AGUA DO CASADO,EAD,Integral,1
 2018,AL,OLIVENCA,EAD,Integral,1
 2018,AL,OLIVENCA,Presencial,Parcial,3
 2018,AL,OURO BRANCO,EAD,Integral,1
@@ -25724,8 +25724,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,AL,SATUBA,EAD,Parcial,1
 2018,AL,SATUBA,Presencial,Integral,8
 2018,AL,SATUBA,Presencial,Parcial,1
-2018,AL,"TANQUE D""ARCA",EAD,Integral,1
-2018,AL,"TANQUE D""ARCA",EAD,Parcial,1
+2018,AL,TANQUE D ARCA,EAD,Integral,1
+2018,AL,TANQUE D ARCA,EAD,Parcial,1
 2018,AL,TAQUARANA,EAD,Integral,1
 2018,AL,TAQUARANA,EAD,Parcial,1
 2018,AL,TAQUARANA,Presencial,Integral,2
@@ -26023,6 +26023,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,BA,BARRO ALTO,EAD,Parcial,7
 2018,BA,BARRO ALTO,Presencial,Integral,2
 2018,BA,BARRO ALTO,Presencial,Parcial,4
+2018,BA,BARRO PRETO,Presencial,Integral,1
 2018,BA,BARROCAS,EAD,Integral,3
 2018,BA,BARROCAS,EAD,Parcial,1
 2018,BA,BARROCAS,Presencial,Integral,3
@@ -26256,10 +26257,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,BA,DARIO MEIRA,EAD,Parcial,1
 2018,BA,DARIO MEIRA,Presencial,Integral,3
 2018,BA,DARIO MEIRA,Presencial,Parcial,2
-2018,BA,"DIAS D""AVILA",EAD,Integral,14
-2018,BA,"DIAS D""AVILA",EAD,Parcial,5
-2018,BA,"DIAS D""AVILA",Presencial,Integral,40
-2018,BA,"DIAS D""AVILA",Presencial,Parcial,66
+2018,BA,DIAS D AVILA,EAD,Integral,14
+2018,BA,DIAS D AVILA,EAD,Parcial,5
+2018,BA,DIAS D AVILA,Presencial,Integral,40
+2018,BA,DIAS D AVILA,Presencial,Parcial,66
 2018,BA,DOM BASILIO,EAD,Integral,1
 2018,BA,DOM BASILIO,Presencial,Integral,16
 2018,BA,DOM BASILIO,Presencial,Parcial,3
@@ -26312,7 +26313,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,BA,GAVIAO,Presencial,Integral,1
 2018,BA,GENTIO DO OURO,Presencial,Integral,1
 2018,BA,GENTIO DO OURO,Presencial,Parcial,3
-2018,BA,GOVERNADOR LOMANTO JUNIOR,Presencial,Integral,1
 2018,BA,GOVERNADOR MANGABEIRA,EAD,Integral,1
 2018,BA,GOVERNADOR MANGABEIRA,EAD,Parcial,1
 2018,BA,GOVERNADOR MANGABEIRA,Presencial,Integral,19
@@ -27070,9 +27070,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,BA,WANDERLEY,Presencial,Parcial,4
 2018,BA,WENCESLAU GUIMARAES,Presencial,Integral,5
 2018,BA,WENCESLAU GUIMARAES,Presencial,Parcial,1
-2018,BA,XIQUE-XIQUE,EAD,Integral,15
-2018,BA,XIQUE-XIQUE,Presencial,Integral,6
-2018,BA,XIQUE-XIQUE,Presencial,Parcial,3
+2018,BA,XIQUE XIQUE,EAD,Integral,15
+2018,BA,XIQUE XIQUE,Presencial,Integral,6
+2018,BA,XIQUE XIQUE,Presencial,Parcial,3
 2018,CE,ABAIARA,Presencial,Integral,9
 2018,CE,ABAIARA,Presencial,Parcial,6
 2018,CE,ACARAPE,EAD,Integral,1
@@ -28203,10 +28203,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,GO,SAO FRANCISCO DE GOIAS,EAD,Integral,1
 2018,GO,SAO FRANCISCO DE GOIAS,EAD,Parcial,1
 2018,GO,SAO FRANCISCO DE GOIAS,Presencial,Integral,1
-2018,GO,"SAO JOAO D""ALIANCA",EAD,Integral,6
-2018,GO,"SAO JOAO D""ALIANCA",EAD,Parcial,4
-2018,GO,"SAO JOAO D""ALIANCA",Presencial,Integral,3
-2018,GO,"SAO JOAO D""ALIANCA",Presencial,Parcial,3
+2018,GO,SAO JOAO D ALIANCA,EAD,Integral,6
+2018,GO,SAO JOAO D ALIANCA,EAD,Parcial,4
+2018,GO,SAO JOAO D ALIANCA,Presencial,Integral,3
+2018,GO,SAO JOAO D ALIANCA,Presencial,Parcial,3
 2018,GO,SAO LUIS DE MONTES BELOS,Presencial,Integral,2
 2018,GO,SAO LUIZ DO NORTE,EAD,Integral,3
 2018,GO,SAO LUIZ DO NORTE,Presencial,Integral,3
@@ -28296,8 +28296,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MA,ANAJATUBA,Presencial,Parcial,10
 2018,MA,ANAPURUS,Presencial,Integral,1
 2018,MA,ANAPURUS,Presencial,Parcial,2
-2018,MA,APICUM-ACU,Presencial,Integral,2
-2018,MA,APICUM-ACU,Presencial,Parcial,9
+2018,MA,APICUM ACU,Presencial,Integral,2
+2018,MA,APICUM ACU,Presencial,Parcial,9
 2018,MA,ARAGUANA,Presencial,Integral,2
 2018,MA,ARAGUANA,Presencial,Parcial,1
 2018,MA,ARAIOSES,EAD,Integral,1
@@ -28417,7 +28417,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MA,COELHO NETO,Presencial,Parcial,12
 2018,MA,COLINAS,Presencial,Integral,3
 2018,MA,COLINAS,Presencial,Parcial,12
-2018,MA,CONCEICAO DO LAGO-ACU,Presencial,Integral,1
+2018,MA,CONCEICAO DO LAGO ACU,Presencial,Integral,1
 2018,MA,COROATA,EAD,Integral,1
 2018,MA,COROATA,EAD,Parcial,3
 2018,MA,COROATA,Presencial,Integral,25
@@ -28561,9 +28561,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MA,NOVA OLINDA DO MARANHAO,EAD,Integral,1
 2018,MA,NOVA OLINDA DO MARANHAO,Presencial,Integral,2
 2018,MA,NOVA OLINDA DO MARANHAO,Presencial,Parcial,6
-2018,MA,"OLHO D""AGUA DAS CUNHAS",EAD,Parcial,2
-2018,MA,"OLHO D""AGUA DAS CUNHAS",Presencial,Integral,2
-2018,MA,"OLHO D""AGUA DAS CUNHAS",Presencial,Parcial,8
+2018,MA,OLHO D AGUA DAS CUNHAS,EAD,Parcial,2
+2018,MA,OLHO D AGUA DAS CUNHAS,Presencial,Integral,2
+2018,MA,OLHO D AGUA DAS CUNHAS,Presencial,Parcial,8
 2018,MA,OLINDA NOVA DO MARANHAO,EAD,Integral,1
 2018,MA,OLINDA NOVA DO MARANHAO,Presencial,Integral,1
 2018,MA,OLINDA NOVA DO MARANHAO,Presencial,Parcial,7
@@ -29589,8 +29589,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MG,GUARANI,EAD,Integral,5
 2018,MG,GUARANI,Presencial,Integral,1
 2018,MG,GUARARA,EAD,Integral,1
-2018,MG,GUARDA-MOR,EAD,Integral,2
-2018,MG,GUARDA-MOR,Presencial,Integral,9
+2018,MG,GUARDA MOR,EAD,Integral,2
+2018,MG,GUARDA MOR,Presencial,Integral,9
 2018,MG,GUAXUPE,EAD,Integral,6
 2018,MG,GUAXUPE,EAD,Parcial,5
 2018,MG,GUAXUPE,Presencial,Integral,37
@@ -29682,9 +29682,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MG,ITABIRA,EAD,Parcial,22
 2018,MG,ITABIRA,Presencial,Integral,76
 2018,MG,ITABIRA,Presencial,Parcial,35
-2018,MG,ITABIRINHA DE MANTENA,EAD,Integral,2
-2018,MG,ITABIRINHA DE MANTENA,Presencial,Integral,6
-2018,MG,ITABIRINHA DE MANTENA,Presencial,Parcial,1
+2018,MG,ITABIRINHA,EAD,Integral,2
+2018,MG,ITABIRINHA,Presencial,Integral,6
+2018,MG,ITABIRINHA,Presencial,Parcial,1
 2018,MG,ITABIRITO,EAD,Integral,16
 2018,MG,ITABIRITO,EAD,Parcial,3
 2018,MG,ITABIRITO,Presencial,Integral,55
@@ -30124,8 +30124,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MG,NOVO ORIENTE DE MINAS,Presencial,Integral,2
 2018,MG,NOVO ORIENTE DE MINAS,Presencial,Parcial,2
 2018,MG,OLARIA,Presencial,Integral,1
-2018,MG,OLHOS-D AGUA,EAD,Integral,2
-2018,MG,OLHOS-D AGUA,Presencial,Parcial,4
+2018,MG,OLHOS D AGUA,EAD,Integral,2
+2018,MG,OLHOS D AGUA,Presencial,Parcial,4
 2018,MG,OLIMPIO NORONHA,Presencial,Integral,1
 2018,MG,OLIMPIO NORONHA,Presencial,Parcial,1
 2018,MG,OLIVEIRA,EAD,Integral,4
@@ -30701,9 +30701,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MG,SAO TOMAS DE AQUINO,EAD,Integral,1
 2018,MG,SAO TOMAS DE AQUINO,Presencial,Parcial,2
 2018,MG,SAO VICENTE DE MINAS,Presencial,Integral,8
-2018,MG,SAPUCAI-MIRIM,EAD,Integral,8
-2018,MG,SAPUCAI-MIRIM,Presencial,Integral,3
-2018,MG,SAPUCAI-MIRIM,Presencial,Parcial,2
+2018,MG,SAPUCAI MIRIM,EAD,Integral,8
+2018,MG,SAPUCAI MIRIM,Presencial,Integral,3
+2018,MG,SAPUCAI MIRIM,Presencial,Parcial,2
 2018,MG,SARDOA,EAD,Integral,3
 2018,MG,SARDOA,EAD,Parcial,1
 2018,MG,SARDOA,Presencial,Integral,2
@@ -30799,8 +30799,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MG,TOCANTINS,EAD,Integral,5
 2018,MG,TOCANTINS,Presencial,Integral,4
 2018,MG,TOCANTINS,Presencial,Parcial,2
-2018,MG,TOCOS DO MOGI,EAD,Integral,2
-2018,MG,TOCOS DO MOGI,Presencial,Parcial,1
+2018,MG,TOCOS DO MOJI,EAD,Integral,2
+2018,MG,TOCOS DO MOJI,Presencial,Parcial,1
 2018,MG,TOLEDO,Presencial,Integral,1
 2018,MG,TOLEDO,Presencial,Parcial,4
 2018,MG,TOMBOS,EAD,Integral,1
@@ -30956,8 +30956,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MS,BATAGUASSU,EAD,Parcial,3
 2018,MS,BATAGUASSU,Presencial,Integral,9
 2018,MS,BATAGUASSU,Presencial,Parcial,3
-2018,MS,BATAIPORA,EAD,Integral,2
-2018,MS,BATAIPORA,Presencial,Integral,4
+2018,MS,BATAYPORA,EAD,Integral,2
+2018,MS,BATAYPORA,Presencial,Integral,4
 2018,MS,BELA VISTA,EAD,Integral,7
 2018,MS,BELA VISTA,EAD,Parcial,6
 2018,MS,BELA VISTA,Presencial,Integral,3
@@ -31213,7 +31213,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MT,CONFRESA,EAD,Integral,4
 2018,MT,CONFRESA,Presencial,Integral,5
 2018,MT,CONFRESA,Presencial,Parcial,1
-2018,MT,"CONQUISTA D""OESTE",EAD,Integral,3
+2018,MT,CONQUISTA D OESTE,EAD,Integral,3
 2018,MT,COTRIGUACU,EAD,Integral,1
 2018,MT,COTRIGUACU,EAD,Parcial,2
 2018,MT,COTRIGUACU,Presencial,Integral,1
@@ -31221,8 +31221,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MT,CUIABA,EAD,Parcial,50
 2018,MT,CUIABA,Presencial,Integral,741
 2018,MT,CUIABA,Presencial,Parcial,2
-2018,MT,CUVERLANDIA,EAD,Integral,1
-2018,MT,CUVERLANDIA,Presencial,Integral,1
+2018,MT,CURVELANDIA,EAD,Integral,1
+2018,MT,CURVELANDIA,Presencial,Integral,1
 2018,MT,DENISE,EAD,Integral,4
 2018,MT,DENISE,Presencial,Integral,2
 2018,MT,DIAMANTINO,EAD,Integral,2
@@ -31235,7 +31235,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MT,FELIZ NATAL,Presencial,Parcial,3
 2018,MT,GAUCHA DO NORTE,Presencial,Integral,1
 2018,MT,GENERAL CARNEIRO,Presencial,Integral,1
-2018,MT,"GLORIA D""OESTE",Presencial,Parcial,1
+2018,MT,GLORIA D OESTE,Presencial,Parcial,1
 2018,MT,GUARANTA DO NORTE,EAD,Integral,5
 2018,MT,GUARANTA DO NORTE,Presencial,Integral,7
 2018,MT,GUARANTA DO NORTE,Presencial,Parcial,7
@@ -31278,9 +31278,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,MT,MARCELANDIA,Presencial,Parcial,1
 2018,MT,MATUPA,EAD,Integral,1
 2018,MT,MATUPA,Presencial,Integral,1
-2018,MT,"MIRASSOL D""OESTE",EAD,Integral,1
-2018,MT,"MIRASSOL D""OESTE",Presencial,Integral,4
-2018,MT,"MIRASSOL D""OESTE",Presencial,Parcial,5
+2018,MT,MIRASSOL D OESTE,EAD,Integral,1
+2018,MT,MIRASSOL D OESTE,Presencial,Integral,4
+2018,MT,MIRASSOL D OESTE,Presencial,Parcial,5
 2018,MT,NOBRES,EAD,Integral,3
 2018,MT,NOBRES,EAD,Parcial,2
 2018,MT,NOBRES,Presencial,Integral,6
@@ -31582,13 +31582,13 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PA,GOIANESIA DO PARA,Presencial,Parcial,5
 2018,PA,GURUPA,Presencial,Integral,1
 2018,PA,GURUPA,Presencial,Parcial,1
-2018,PA,IGARAPE-ACU,EAD,Integral,13
-2018,PA,IGARAPE-ACU,EAD,Parcial,5
-2018,PA,IGARAPE-ACU,Presencial,Integral,2
-2018,PA,IGARAPE-MIRI,EAD,Integral,8
-2018,PA,IGARAPE-MIRI,EAD,Parcial,2
-2018,PA,IGARAPE-MIRI,Presencial,Integral,17
-2018,PA,IGARAPE-MIRI,Presencial,Parcial,8
+2018,PA,IGARAPE ACU,EAD,Integral,13
+2018,PA,IGARAPE ACU,EAD,Parcial,5
+2018,PA,IGARAPE ACU,Presencial,Integral,2
+2018,PA,IGARAPE MIRI,EAD,Integral,8
+2018,PA,IGARAPE MIRI,EAD,Parcial,2
+2018,PA,IGARAPE MIRI,Presencial,Integral,17
+2018,PA,IGARAPE MIRI,Presencial,Parcial,8
 2018,PA,INHANGAPI,EAD,Integral,2
 2018,PA,IPIXUNA DO PARA,EAD,Integral,3
 2018,PA,IPIXUNA DO PARA,EAD,Parcial,1
@@ -31706,11 +31706,11 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PA,PARAUAPEBAS,EAD,Parcial,51
 2018,PA,PARAUAPEBAS,Presencial,Integral,35
 2018,PA,PARAUAPEBAS,Presencial,Parcial,67
-2018,PA,"PAU D""ARCO",EAD,Integral,3
-2018,PA,"PAU D""ARCO",EAD,Parcial,2
-2018,PA,PEIXE-BOI,EAD,Integral,3
-2018,PA,PEIXE-BOI,EAD,Parcial,2
-2018,PA,PEIXE-BOI,Presencial,Parcial,1
+2018,PA,PAU D ARCO,EAD,Integral,3
+2018,PA,PAU D ARCO,EAD,Parcial,2
+2018,PA,PEIXE BOI,EAD,Integral,3
+2018,PA,PEIXE BOI,EAD,Parcial,2
+2018,PA,PEIXE BOI,Presencial,Parcial,1
 2018,PA,PICARRA,EAD,Integral,1
 2018,PA,PICARRA,Presencial,Integral,1
 2018,PA,PONTA DE PEDRAS,EAD,Integral,14
@@ -31824,9 +31824,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PA,TERRA SANTA,EAD,Integral,1
 2018,PA,TERRA SANTA,Presencial,Integral,1
 2018,PA,TERRA SANTA,Presencial,Parcial,2
-2018,PA,TOME-ACU,EAD,Integral,10
-2018,PA,TOME-ACU,Presencial,Integral,2
-2018,PA,TOME-ACU,Presencial,Parcial,4
+2018,PA,TOME ACU,EAD,Integral,10
+2018,PA,TOME ACU,Presencial,Integral,2
+2018,PA,TOME ACU,Presencial,Parcial,4
 2018,PA,TRACUATEUA,EAD,Integral,6
 2018,PA,TRACUATEUA,EAD,Parcial,8
 2018,PA,TRAIRAO,Presencial,Parcial,7
@@ -31967,8 +31967,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PB,CAMPINA GRANDE,EAD,Parcial,22
 2018,PB,CAMPINA GRANDE,Presencial,Integral,187
 2018,PB,CAMPINA GRANDE,Presencial,Parcial,66
-2018,PB,CAMPO DE SANTANA,Presencial,Integral,3
-2018,PB,CAMPO DE SANTANA,Presencial,Parcial,1
 2018,PB,CARAUBAS,EAD,Integral,1
 2018,PB,CARRAPATEIRA,Presencial,Integral,3
 2018,PB,CARRAPATEIRA,Presencial,Parcial,5
@@ -32077,8 +32075,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PB,LUCENA,EAD,Integral,1
 2018,PB,LUCENA,Presencial,Integral,7
 2018,PB,LUCENA,Presencial,Parcial,1
-2018,PB,"MAE D""AGUA",Presencial,Integral,1
-2018,PB,"MAE D""AGUA",Presencial,Parcial,2
+2018,PB,MAE D AGUA,Presencial,Integral,1
+2018,PB,MAE D AGUA,Presencial,Parcial,2
 2018,PB,MALTA,EAD,Integral,1
 2018,PB,MALTA,Presencial,Integral,1
 2018,PB,MALTA,Presencial,Parcial,1
@@ -32125,7 +32123,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PB,NOVA OLINDA,EAD,Integral,2
 2018,PB,NOVA OLINDA,Presencial,Integral,1
 2018,PB,NOVA OLINDA,Presencial,Parcial,3
-2018,PB,"OLHO D""AGUA",EAD,Integral,1
+2018,PB,OLHO D AGUA,EAD,Integral,1
 2018,PB,OURO VELHO,Presencial,Parcial,3
 2018,PB,PASSAGEM,EAD,Integral,1
 2018,PB,PATOS,EAD,Integral,21
@@ -32220,9 +32218,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PB,SANTANA DOS GARROTES,Presencial,Integral,1
 2018,PB,SANTANA DOS GARROTES,Presencial,Parcial,2
 2018,PB,SANTAREM,Presencial,Integral,1
+2018,PB,SAO BENTINHO,EAD,Parcial,1
 2018,PB,SAO BENTO,Presencial,Integral,12
 2018,PB,SAO BENTO,Presencial,Parcial,8
-2018,PB,SAO BENTO DE POMBAL,EAD,Parcial,1
 2018,PB,SAO DOMINGOS DO CARIRI,Presencial,Integral,1
 2018,PB,SAO FRANCISCO,EAD,Integral,1
 2018,PB,SAO JOAO DO CARIRI,EAD,Integral,1
@@ -32280,6 +32278,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PB,SUME,EAD,Integral,1
 2018,PB,SUME,EAD,Parcial,2
 2018,PB,SUME,Presencial,Integral,2
+2018,PB,TACIMA,Presencial,Integral,3
+2018,PB,TACIMA,Presencial,Parcial,1
 2018,PB,TAPEROA,EAD,Integral,1
 2018,PB,TAPEROA,Presencial,Parcial,1
 2018,PB,TAVARES,EAD,Integral,1
@@ -32362,10 +32362,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PE,BELEM DE MARIA,EAD,Parcial,6
 2018,PE,BELEM DE MARIA,Presencial,Integral,6
 2018,PE,BELEM DE MARIA,Presencial,Parcial,14
-2018,PE,BELEM DE SAO FRANCISCO,EAD,Integral,2
-2018,PE,BELEM DE SAO FRANCISCO,EAD,Parcial,10
-2018,PE,BELEM DE SAO FRANCISCO,Presencial,Integral,8
-2018,PE,BELEM DE SAO FRANCISCO,Presencial,Parcial,1
+2018,PE,BELEM DO SAO FRANCISCO,EAD,Integral,2
+2018,PE,BELEM DO SAO FRANCISCO,EAD,Parcial,10
+2018,PE,BELEM DO SAO FRANCISCO,Presencial,Integral,8
+2018,PE,BELEM DO SAO FRANCISCO,Presencial,Parcial,1
 2018,PE,BELO JARDIM,EAD,Integral,10
 2018,PE,BELO JARDIM,EAD,Parcial,2
 2018,PE,BELO JARDIM,Presencial,Integral,11
@@ -32537,6 +32537,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PE,IGARASSU,Presencial,Parcial,59
 2018,PE,IGUARACI,EAD,Integral,4
 2018,PE,IGUARACI,Presencial,Parcial,5
+2018,PE,ILHA DE ITAMARACA,EAD,Integral,3
+2018,PE,ILHA DE ITAMARACA,EAD,Parcial,3
+2018,PE,ILHA DE ITAMARACA,Presencial,Integral,5
+2018,PE,ILHA DE ITAMARACA,Presencial,Parcial,5
 2018,PE,INAJA,EAD,Integral,2
 2018,PE,INAJA,Presencial,Parcial,1
 2018,PE,IPOJUCA,EAD,Integral,7
@@ -32550,10 +32554,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PE,ITAIBA,EAD,Integral,1
 2018,PE,ITAIBA,Presencial,Integral,1
 2018,PE,ITAIBA,Presencial,Parcial,3
-2018,PE,ITAMARACA,EAD,Integral,3
-2018,PE,ITAMARACA,EAD,Parcial,3
-2018,PE,ITAMARACA,Presencial,Integral,5
-2018,PE,ITAMARACA,Presencial,Parcial,5
 2018,PE,ITAMBE,EAD,Parcial,1
 2018,PE,ITAMBE,Presencial,Integral,13
 2018,PE,ITAMBE,Presencial,Parcial,15
@@ -32592,12 +32592,12 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PE,JUREMA,EAD,Parcial,1
 2018,PE,JUREMA,Presencial,Integral,8
 2018,PE,JUREMA,Presencial,Parcial,11
+2018,PE,LAGOA DE ITAENGA,EAD,Integral,3
+2018,PE,LAGOA DE ITAENGA,Presencial,Integral,7
+2018,PE,LAGOA DE ITAENGA,Presencial,Parcial,3
 2018,PE,LAGOA DO CARRO,EAD,Integral,3
 2018,PE,LAGOA DO CARRO,Presencial,Integral,12
 2018,PE,LAGOA DO CARRO,Presencial,Parcial,6
-2018,PE,LAGOA DO ITAENGA,EAD,Integral,3
-2018,PE,LAGOA DO ITAENGA,Presencial,Integral,7
-2018,PE,LAGOA DO ITAENGA,Presencial,Parcial,3
 2018,PE,LAGOA DO OURO,EAD,Integral,1
 2018,PE,LAGOA DOS GATOS,EAD,Integral,1
 2018,PE,LAGOA DOS GATOS,Presencial,Integral,4
@@ -33296,9 +33296,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PR,BARRACAO,EAD,Parcial,1
 2018,PR,BARRACAO,Presencial,Integral,1
 2018,PR,BARRACAO,Presencial,Parcial,3
-2018,PR,BELA VISTA DO CAROBA,EAD,Integral,2
-2018,PR,BELA VISTA DO CAROBA,EAD,Parcial,1
-2018,PR,BELA VISTA DO CAROBA,Presencial,Parcial,1
+2018,PR,BELA VISTA DA CAROBA,EAD,Integral,2
+2018,PR,BELA VISTA DA CAROBA,EAD,Parcial,1
+2018,PR,BELA VISTA DA CAROBA,Presencial,Parcial,1
 2018,PR,BELA VISTA DO PARAISO,EAD,Parcial,1
 2018,PR,BELA VISTA DO PARAISO,Presencial,Integral,11
 2018,PR,BITURUNA,EAD,Integral,4
@@ -33660,9 +33660,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PR,ITAMBE,EAD,Integral,3
 2018,PR,ITAMBE,Presencial,Integral,2
 2018,PR,ITAMBE,Presencial,Parcial,3
-2018,PR,"ITAPEJARA D""OESTE",EAD,Integral,1
-2018,PR,"ITAPEJARA D""OESTE",Presencial,Integral,7
-2018,PR,"ITAPEJARA D""OESTE",Presencial,Parcial,1
+2018,PR,ITAPEJARA D OESTE,EAD,Integral,1
+2018,PR,ITAPEJARA D OESTE,Presencial,Integral,7
+2018,PR,ITAPEJARA D OESTE,Presencial,Parcial,1
 2018,PR,ITAPERUCU,EAD,Integral,5
 2018,PR,ITAPERUCU,EAD,Parcial,5
 2018,PR,ITAPERUCU,Presencial,Integral,2
@@ -33958,9 +33958,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PR,PEROBAL,Presencial,Integral,1
 2018,PR,PEROLA,EAD,Integral,3
 2018,PR,PEROLA,Presencial,Parcial,1
-2018,PR,"PEROLA D""OESTE",EAD,Integral,4
-2018,PR,"PEROLA D""OESTE",Presencial,Integral,2
-2018,PR,"PEROLA D""OESTE",Presencial,Parcial,1
+2018,PR,PEROLA D OESTE,EAD,Integral,4
+2018,PR,PEROLA D OESTE,Presencial,Integral,2
+2018,PR,PEROLA D OESTE,Presencial,Parcial,1
 2018,PR,PIEN,EAD,Integral,15
 2018,PR,PIEN,EAD,Parcial,10
 2018,PR,PIEN,Presencial,Integral,2
@@ -34053,7 +34053,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PR,QUITANDINHA,Presencial,Parcial,1
 2018,PR,RAMILANDIA,EAD,Integral,2
 2018,PR,RAMILANDIA,Presencial,Parcial,2
-2018,PR,"RANCHO ALEGRE D""OESTE",Presencial,Integral,2
+2018,PR,RANCHO ALEGRE D OESTE,Presencial,Integral,2
 2018,PR,REALEZA,EAD,Integral,5
 2018,PR,REALEZA,EAD,Parcial,5
 2018,PR,REALEZA,Presencial,Integral,4
@@ -34196,9 +34196,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,PR,SAO JOAO DO TRIUNFO,EAD,Parcial,4
 2018,PR,SAO JOAO DO TRIUNFO,Presencial,Integral,3
 2018,PR,SAO JOAO DO TRIUNFO,Presencial,Parcial,3
-2018,PR,"SAO JORGE D""OESTE",EAD,Parcial,1
-2018,PR,"SAO JORGE D""OESTE",Presencial,Integral,2
-2018,PR,"SAO JORGE D""OESTE",Presencial,Parcial,2
+2018,PR,SAO JORGE D OESTE,EAD,Parcial,1
+2018,PR,SAO JORGE D OESTE,Presencial,Integral,2
+2018,PR,SAO JORGE D OESTE,Presencial,Parcial,2
 2018,PR,SAO JORGE DO IVAI,EAD,Integral,2
 2018,PR,SAO JORGE DO IVAI,Presencial,Parcial,3
 2018,PR,SAO JORGE DO PATROCINIO,EAD,Integral,2
@@ -34518,10 +34518,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RJ,PARAIBA DO SUL,EAD,Parcial,14
 2018,RJ,PARAIBA DO SUL,Presencial,Integral,25
 2018,RJ,PARAIBA DO SUL,Presencial,Parcial,6
-2018,RJ,PARATI,EAD,Integral,7
-2018,RJ,PARATI,EAD,Parcial,1
-2018,RJ,PARATI,Presencial,Integral,5
-2018,RJ,PARATI,Presencial,Parcial,3
+2018,RJ,PARATY,EAD,Integral,7
+2018,RJ,PARATY,EAD,Parcial,1
+2018,RJ,PARATY,Presencial,Integral,5
+2018,RJ,PARATY,Presencial,Parcial,3
 2018,RJ,PATY DO ALFERES,EAD,Integral,3
 2018,RJ,PATY DO ALFERES,Presencial,Integral,12
 2018,RJ,PETROPOLIS,EAD,Integral,42
@@ -34619,9 +34619,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RJ,TERESOPOLIS,EAD,Parcial,11
 2018,RJ,TERESOPOLIS,Presencial,Integral,76
 2018,RJ,TERESOPOLIS,Presencial,Parcial,2
-2018,RJ,TRAJANO DE MORAIS,EAD,Integral,2
-2018,RJ,TRAJANO DE MORAIS,EAD,Parcial,1
-2018,RJ,TRAJANO DE MORAIS,Presencial,Integral,4
+2018,RJ,TRAJANO DE MORAES,EAD,Integral,2
+2018,RJ,TRAJANO DE MORAES,EAD,Parcial,1
+2018,RJ,TRAJANO DE MORAES,Presencial,Integral,4
 2018,RJ,TRES RIOS,EAD,Integral,23
 2018,RJ,TRES RIOS,EAD,Parcial,37
 2018,RJ,TRES RIOS,Presencial,Integral,25
@@ -34630,8 +34630,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RJ,VALENCA,EAD,Parcial,1
 2018,RJ,VALENCA,Presencial,Integral,61
 2018,RJ,VALENCA,Presencial,Parcial,1
-2018,RJ,VARRE-SAI,EAD,Integral,1
-2018,RJ,VARRE-SAI,Presencial,Parcial,1
+2018,RJ,VARRE SAI,EAD,Integral,1
+2018,RJ,VARRE SAI,Presencial,Parcial,1
 2018,RJ,VASSOURAS,EAD,Integral,5
 2018,RJ,VASSOURAS,Presencial,Integral,13
 2018,RJ,VOLTA REDONDA,EAD,Integral,20
@@ -34696,10 +34696,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RN,CARNAUBA DOS DANTAS,EAD,Integral,3
 2018,RN,CARNAUBA DOS DANTAS,Presencial,Integral,2
 2018,RN,CARNAUBAIS,Presencial,Integral,1
-2018,RN,CEARA-MIRIM,EAD,Integral,15
-2018,RN,CEARA-MIRIM,EAD,Parcial,2
-2018,RN,CEARA-MIRIM,Presencial,Integral,6
-2018,RN,CEARA-MIRIM,Presencial,Parcial,4
+2018,RN,CEARA MIRIM,EAD,Integral,15
+2018,RN,CEARA MIRIM,EAD,Parcial,2
+2018,RN,CEARA MIRIM,Presencial,Integral,6
+2018,RN,CEARA MIRIM,Presencial,Parcial,4
 2018,RN,CERRO CORA,EAD,Integral,4
 2018,RN,CERRO CORA,Presencial,Integral,1
 2018,RN,CORONEL JOAO PESSOA,Presencial,Integral,1
@@ -34730,9 +34730,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RN,GOIANINHA,EAD,Parcial,2
 2018,RN,GOIANINHA,Presencial,Integral,6
 2018,RN,GOIANINHA,Presencial,Parcial,4
-2018,RN,GOVERNADOR DIX-SEPT ROSADO,EAD,Integral,1
-2018,RN,GOVERNADOR DIX-SEPT ROSADO,Presencial,Integral,4
-2018,RN,GOVERNADOR DIX-SEPT ROSADO,Presencial,Parcial,1
+2018,RN,GOVERNADOR DIX SEPT ROSADO,EAD,Integral,1
+2018,RN,GOVERNADOR DIX SEPT ROSADO,Presencial,Integral,4
+2018,RN,GOVERNADOR DIX SEPT ROSADO,Presencial,Parcial,1
 2018,RN,GROSSOS,Presencial,Integral,4
 2018,RN,GUAMARE,EAD,Integral,1
 2018,RN,GUAMARE,Presencial,Integral,1
@@ -34757,7 +34757,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RN,JOSE DA PENHA,Presencial,Integral,5
 2018,RN,JOSE DA PENHA,Presencial,Parcial,1
 2018,RN,JUCURUTU,Presencial,Integral,3
-2018,RN,"LAGOA D""ANTA",Presencial,Integral,2
+2018,RN,LAGOA D ANTA,Presencial,Integral,2
 2018,RN,LAGOA DE PEDRAS,Presencial,Integral,1
 2018,RN,LAGOA DE VELHOS,EAD,Integral,2
 2018,RN,LAGOA DE VELHOS,Presencial,Integral,1
@@ -34801,7 +34801,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RN,NOVA CRUZ,EAD,Parcial,1
 2018,RN,NOVA CRUZ,Presencial,Integral,16
 2018,RN,NOVA CRUZ,Presencial,Parcial,5
-2018,RN,"OLHO-D""AGUA DO BORGES",Presencial,Integral,4
+2018,RN,OLHO D AGUA DO BORGES,Presencial,Integral,4
 2018,RN,OURO BRANCO,EAD,Integral,2
 2018,RN,OURO BRANCO,Presencial,Parcial,2
 2018,RN,PARANA,EAD,Parcial,1
@@ -34874,9 +34874,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RN,SAO MIGUEL,EAD,Integral,3
 2018,RN,SAO MIGUEL,Presencial,Integral,10
 2018,RN,SAO MIGUEL,Presencial,Parcial,6
-2018,RN,SAO MIGUEL DE TOUROS,EAD,Integral,2
-2018,RN,SAO MIGUEL DE TOUROS,Presencial,Integral,3
-2018,RN,SAO MIGUEL DE TOUROS,Presencial,Parcial,3
+2018,RN,SAO MIGUEL DO GOSTOSO,EAD,Integral,2
+2018,RN,SAO MIGUEL DO GOSTOSO,Presencial,Integral,3
+2018,RN,SAO MIGUEL DO GOSTOSO,Presencial,Parcial,3
 2018,RN,SAO PAULO DO POTENGI,Presencial,Integral,6
 2018,RN,SAO PAULO DO POTENGI,Presencial,Parcial,6
 2018,RN,SAO PEDRO,EAD,Integral,1
@@ -34921,9 +34921,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RN,UMARIZAL,Presencial,Parcial,1
 2018,RN,UPANEMA,Presencial,Integral,9
 2018,RN,UPANEMA,Presencial,Parcial,1
-2018,RN,VENHA-VER,EAD,Integral,1
-2018,RN,VENHA-VER,Presencial,Integral,1
-2018,RN,VENHA-VER,Presencial,Parcial,1
+2018,RN,VENHA VER,EAD,Integral,1
+2018,RN,VENHA VER,Presencial,Integral,1
+2018,RN,VENHA VER,Presencial,Parcial,1
 2018,RN,VERA CRUZ,EAD,Integral,1
 2018,RO,ALTA FLORESTA D OESTE,EAD,Integral,4
 2018,RO,ALTA FLORESTA D OESTE,EAD,Parcial,2
@@ -34981,16 +34981,16 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RO,CUJUBIM,EAD,Parcial,2
 2018,RO,CUJUBIM,Presencial,Integral,1
 2018,RO,CUJUBIM,Presencial,Parcial,4
-2018,RO,"ESPIGAO D""OESTE",EAD,Integral,12
-2018,RO,"ESPIGAO D""OESTE",Presencial,Integral,16
-2018,RO,"ESPIGAO D""OESTE",Presencial,Parcial,20
+2018,RO,ESPIGAO D OESTE,EAD,Integral,12
+2018,RO,ESPIGAO D OESTE,Presencial,Integral,16
+2018,RO,ESPIGAO D OESTE,Presencial,Parcial,20
 2018,RO,GOVERNADOR JORGE TEIXEIRA,EAD,Integral,2
 2018,RO,GOVERNADOR JORGE TEIXEIRA,EAD,Parcial,1
 2018,RO,GOVERNADOR JORGE TEIXEIRA,Presencial,Integral,1
-2018,RO,GUAJARA-MIRIM,EAD,Integral,18
-2018,RO,GUAJARA-MIRIM,EAD,Parcial,1
-2018,RO,GUAJARA-MIRIM,Presencial,Integral,4
-2018,RO,GUAJARA-MIRIM,Presencial,Parcial,17
+2018,RO,GUAJARA MIRIM,EAD,Integral,18
+2018,RO,GUAJARA MIRIM,EAD,Parcial,1
+2018,RO,GUAJARA MIRIM,Presencial,Integral,4
+2018,RO,GUAJARA MIRIM,Presencial,Parcial,17
 2018,RO,ITAPUA DO OESTE,EAD,Integral,6
 2018,RO,ITAPUA DO OESTE,Presencial,Integral,4
 2018,RO,ITAPUA DO OESTE,Presencial,Parcial,6
@@ -34998,14 +34998,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RO,JARU,EAD,Parcial,6
 2018,RO,JARU,Presencial,Integral,23
 2018,RO,JARU,Presencial,Parcial,36
-2018,RO,JI-PARANA,EAD,Integral,91
-2018,RO,JI-PARANA,EAD,Parcial,18
-2018,RO,JI-PARANA,Presencial,Integral,55
-2018,RO,JI-PARANA,Presencial,Parcial,32
-2018,RO,"MACHADINHO D""OESTE",EAD,Integral,24
-2018,RO,"MACHADINHO D""OESTE",EAD,Parcial,1
-2018,RO,"MACHADINHO D""OESTE",Presencial,Integral,2
-2018,RO,"MACHADINHO D""OESTE",Presencial,Parcial,9
+2018,RO,JI PARANA,EAD,Integral,91
+2018,RO,JI PARANA,EAD,Parcial,18
+2018,RO,JI PARANA,Presencial,Integral,55
+2018,RO,JI PARANA,Presencial,Parcial,32
+2018,RO,MACHADINHO D OESTE,EAD,Integral,24
+2018,RO,MACHADINHO D OESTE,EAD,Parcial,1
+2018,RO,MACHADINHO D OESTE,Presencial,Integral,2
+2018,RO,MACHADINHO D OESTE,Presencial,Parcial,9
 2018,RO,MINISTRO ANDREAZZA,EAD,Integral,9
 2018,RO,MINISTRO ANDREAZZA,Presencial,Integral,2
 2018,RO,MINISTRO ANDREAZZA,Presencial,Parcial,6
@@ -35061,10 +35061,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RO,ROLIM DE MOURA,EAD,Parcial,7
 2018,RO,ROLIM DE MOURA,Presencial,Integral,19
 2018,RO,ROLIM DE MOURA,Presencial,Parcial,31
-2018,RO,"SANTA LUZIA D""OESTE",EAD,Integral,7
-2018,RO,"SANTA LUZIA D""OESTE",EAD,Parcial,2
-2018,RO,"SANTA LUZIA D""OESTE",Presencial,Integral,2
-2018,RO,"SANTA LUZIA D""OESTE",Presencial,Parcial,2
+2018,RO,SANTA LUZIA D OESTE,EAD,Integral,7
+2018,RO,SANTA LUZIA D OESTE,EAD,Parcial,2
+2018,RO,SANTA LUZIA D OESTE,Presencial,Integral,2
+2018,RO,SANTA LUZIA D OESTE,Presencial,Parcial,2
 2018,RO,SAO FELIPE D OESTE,EAD,Integral,3
 2018,RO,SAO FRANCISCO DO GUAPORE,EAD,Integral,6
 2018,RO,SAO FRANCISCO DO GUAPORE,EAD,Parcial,4
@@ -35378,9 +35378,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RS,CHARQUEADAS,Presencial,Parcial,3
 2018,RS,CHARRUA,Presencial,Integral,6
 2018,RS,CHARRUA,Presencial,Parcial,2
-2018,RS,CHIAPETA,EAD,Integral,1
-2018,RS,CHIAPETA,Presencial,Integral,1
-2018,RS,CHIAPETA,Presencial,Parcial,1
+2018,RS,CHIAPETTA,EAD,Integral,1
+2018,RS,CHIAPETTA,Presencial,Integral,1
+2018,RS,CHIAPETTA,Presencial,Parcial,1
 2018,RS,CHUI,EAD,Integral,2
 2018,RS,CHUVISCA,EAD,Parcial,1
 2018,RS,CHUVISCA,Presencial,Integral,2
@@ -35458,10 +35458,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RS,ENCANTADO,Presencial,Parcial,1
 2018,RS,ENCRUZILHADA DO SUL,EAD,Integral,2
 2018,RS,ENCRUZILHADA DO SUL,Presencial,Integral,26
+2018,RS,ENTRE IJUIS,EAD,Integral,1
+2018,RS,ENTRE IJUIS,EAD,Parcial,1
+2018,RS,ENTRE IJUIS,Presencial,Integral,5
 2018,RS,ENTRE RIOS DO SUL,EAD,Parcial,3
-2018,RS,ENTRE-IJUIS,EAD,Integral,1
-2018,RS,ENTRE-IJUIS,EAD,Parcial,1
-2018,RS,ENTRE-IJUIS,Presencial,Integral,5
 2018,RS,EREBANGO,Presencial,Integral,2
 2018,RS,EREBANGO,Presencial,Parcial,3
 2018,RS,ERECHIM,EAD,Integral,8
@@ -35734,10 +35734,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RS,MOSTARDAS,Presencial,Integral,10
 2018,RS,MUITOS CAPOES,EAD,Integral,2
 2018,RS,MULITERNO,Presencial,Parcial,12
-2018,RS,NAO-ME-TOQUE,EAD,Integral,3
-2018,RS,NAO-ME-TOQUE,EAD,Parcial,1
-2018,RS,NAO-ME-TOQUE,Presencial,Integral,19
-2018,RS,NAO-ME-TOQUE,Presencial,Parcial,8
+2018,RS,NAO ME TOQUE,EAD,Integral,3
+2018,RS,NAO ME TOQUE,EAD,Parcial,1
+2018,RS,NAO ME TOQUE,Presencial,Integral,19
+2018,RS,NAO ME TOQUE,Presencial,Parcial,8
 2018,RS,NICOLAU VERGUEIRO,EAD,Integral,3
 2018,RS,NICOLAU VERGUEIRO,Presencial,Parcial,1
 2018,RS,NONOAI,EAD,Parcial,4
@@ -35963,6 +35963,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RS,SANANDUVA,EAD,Integral,1
 2018,RS,SANANDUVA,Presencial,Integral,7
 2018,RS,SANANDUVA,Presencial,Parcial,18
+2018,RS,SANT ANA DO LIVRAMENTO,EAD,Integral,46
+2018,RS,SANT ANA DO LIVRAMENTO,EAD,Parcial,16
+2018,RS,SANT ANA DO LIVRAMENTO,Presencial,Integral,21
+2018,RS,SANT ANA DO LIVRAMENTO,Presencial,Parcial,2
 2018,RS,SANTA BARBARA DO SUL,EAD,Parcial,1
 2018,RS,SANTA BARBARA DO SUL,Presencial,Integral,14
 2018,RS,SANTA BARBARA DO SUL,Presencial,Parcial,3
@@ -35990,10 +35994,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RS,SANTANA DA BOA VISTA,EAD,Integral,1
 2018,RS,SANTANA DA BOA VISTA,Presencial,Integral,2
 2018,RS,SANTANA DA BOA VISTA,Presencial,Parcial,2
-2018,RS,SANTANA DO LIVRAMENTO,EAD,Integral,46
-2018,RS,SANTANA DO LIVRAMENTO,EAD,Parcial,16
-2018,RS,SANTANA DO LIVRAMENTO,Presencial,Integral,21
-2018,RS,SANTANA DO LIVRAMENTO,Presencial,Parcial,2
 2018,RS,SANTIAGO,EAD,Integral,41
 2018,RS,SANTIAGO,EAD,Parcial,6
 2018,RS,SANTIAGO,Presencial,Integral,48
@@ -36302,8 +36302,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,RS,VISTA ALEGRE DO PRATA,Presencial,Parcial,2
 2018,RS,VITORIA DAS MISSOES,EAD,Parcial,2
 2018,RS,VITORIA DAS MISSOES,Presencial,Integral,4
-2018,RS,XANGRI-LA,EAD,Integral,2
-2018,RS,XANGRI-LA,Presencial,Integral,18
+2018,RS,XANGRI LA,EAD,Integral,2
+2018,RS,XANGRI LA,Presencial,Integral,18
 2018,SC,ABDON BATISTA,EAD,Integral,1
 2018,SC,ABDON BATISTA,EAD,Parcial,1
 2018,SC,ABELARDO LUZ,EAD,Integral,2
@@ -36366,6 +36366,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SC,BALNEARIO GAIVOTA,EAD,Parcial,3
 2018,SC,BALNEARIO GAIVOTA,Presencial,Integral,6
 2018,SC,BALNEARIO GAIVOTA,Presencial,Parcial,1
+2018,SC,BALNEARIO PICARRAS,EAD,Integral,2
+2018,SC,BALNEARIO PICARRAS,EAD,Parcial,2
+2018,SC,BALNEARIO PICARRAS,Presencial,Integral,12
 2018,SC,BALNEARIO RINCAO,EAD,Parcial,2
 2018,SC,BALNEARIO RINCAO,Presencial,Integral,1
 2018,SC,BALNEARIO RINCAO,Presencial,Parcial,2
@@ -36541,10 +36544,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SC,GUARUJA DO SUL,Presencial,Parcial,1
 2018,SC,GUATAMBU,EAD,Integral,3
 2018,SC,GUATAMBU,EAD,Parcial,1
-2018,SC,"HERVAL D""OESTE",EAD,Integral,6
-2018,SC,"HERVAL D""OESTE",EAD,Parcial,2
-2018,SC,"HERVAL D""OESTE",Presencial,Integral,9
-2018,SC,"HERVAL D""OESTE",Presencial,Parcial,5
+2018,SC,HERVAL D OESTE,EAD,Integral,6
+2018,SC,HERVAL D OESTE,EAD,Parcial,2
+2018,SC,HERVAL D OESTE,Presencial,Integral,9
+2018,SC,HERVAL D OESTE,Presencial,Parcial,5
 2018,SC,IBIAM,Presencial,Integral,1
 2018,SC,IBIAM,Presencial,Parcial,2
 2018,SC,IBICARE,EAD,Integral,1
@@ -36743,9 +36746,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SC,PESCARIA BRAVA,Presencial,Integral,3
 2018,SC,PESCARIA BRAVA,Presencial,Parcial,6
 2018,SC,PETROLANDIA,Presencial,Integral,1
-2018,SC,PICARRAS,EAD,Integral,2
-2018,SC,PICARRAS,EAD,Parcial,2
-2018,SC,PICARRAS,Presencial,Integral,12
 2018,SC,PINHALZINHO,EAD,Integral,5
 2018,SC,PINHALZINHO,Presencial,Integral,12
 2018,SC,PINHALZINHO,Presencial,Parcial,2
@@ -36771,7 +36771,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SC,POUSO REDONDO,Presencial,Integral,3
 2018,SC,PRAIA GRANDE,EAD,Integral,2
 2018,SC,PRAIA GRANDE,Presencial,Integral,7
-2018,SC,PRESIDENTE CASTELO BRANCO,Presencial,Integral,1
+2018,SC,PRESIDENTE CASTELLO BRANCO,Presencial,Integral,1
 2018,SC,PRESIDENTE GETULIO,EAD,Integral,1
 2018,SC,PRESIDENTE GETULIO,Presencial,Integral,8
 2018,SC,PRESIDENTE NEREU,EAD,Integral,2
@@ -37026,9 +37026,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SE,ITABAIANINHA,Presencial,Parcial,7
 2018,SE,ITABI,EAD,Integral,1
 2018,SE,ITABI,Presencial,Integral,1
-2018,SE,"ITAPORANGA D""AJUDA",EAD,Integral,3
-2018,SE,"ITAPORANGA D""AJUDA",Presencial,Integral,17
-2018,SE,"ITAPORANGA D""AJUDA",Presencial,Parcial,9
+2018,SE,ITAPORANGA D AJUDA,EAD,Integral,3
+2018,SE,ITAPORANGA D AJUDA,Presencial,Integral,17
+2018,SE,ITAPORANGA D AJUDA,Presencial,Parcial,9
 2018,SE,JAPARATUBA,EAD,Parcial,1
 2018,SE,JAPARATUBA,Presencial,Integral,11
 2018,SE,JAPARATUBA,Presencial,Parcial,7
@@ -37209,8 +37209,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,APARECIDA,EAD,Parcial,3
 2018,SP,APARECIDA,Presencial,Integral,22
 2018,SP,APARECIDA,Presencial,Parcial,8
-2018,SP,"APARECIDA D""OESTE",Presencial,Integral,3
-2018,SP,"APARECIDA D""OESTE",Presencial,Parcial,3
+2018,SP,APARECIDA D OESTE,Presencial,Integral,3
+2018,SP,APARECIDA D OESTE,Presencial,Parcial,3
 2018,SP,APIAI,EAD,Integral,5
 2018,SP,APIAI,EAD,Parcial,1
 2018,SP,APIAI,Presencial,Integral,6
@@ -37239,7 +37239,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,ARARAS,EAD,Parcial,2
 2018,SP,ARARAS,Presencial,Integral,90
 2018,SP,ARARAS,Presencial,Parcial,19
-2018,SP,ARCO-IRIS,Presencial,Integral,1
+2018,SP,ARCO IRIS,Presencial,Integral,1
 2018,SP,AREALVA,EAD,Integral,5
 2018,SP,AREALVA,Presencial,Integral,10
 2018,SP,AREALVA,Presencial,Parcial,2
@@ -37332,10 +37332,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,BIRIGUI,EAD,Integral,33
 2018,SP,BIRIGUI,Presencial,Integral,73
 2018,SP,BIRIGUI,Presencial,Parcial,6
-2018,SP,BIRITIBA-MIRIM,EAD,Integral,8
-2018,SP,BIRITIBA-MIRIM,EAD,Parcial,2
-2018,SP,BIRITIBA-MIRIM,Presencial,Integral,27
-2018,SP,BIRITIBA-MIRIM,Presencial,Parcial,2
+2018,SP,BIRITIBA MIRIM,EAD,Integral,8
+2018,SP,BIRITIBA MIRIM,EAD,Parcial,2
+2018,SP,BIRITIBA MIRIM,Presencial,Integral,27
+2018,SP,BIRITIBA MIRIM,Presencial,Parcial,2
 2018,SP,BOA ESPERANCA DO SUL,EAD,Integral,2
 2018,SP,BOA ESPERANCA DO SUL,Presencial,Integral,4
 2018,SP,BOA ESPERANCA DO SUL,Presencial,Parcial,3
@@ -37595,14 +37595,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,ELIAS FAUSTO,Presencial,Parcial,6
 2018,SP,ELISIARIO,Presencial,Integral,1
 2018,SP,EMBAUBA,Presencial,Integral,1
-2018,SP,EMBU,EAD,Integral,63
-2018,SP,EMBU,EAD,Parcial,6
-2018,SP,EMBU,Presencial,Integral,328
-2018,SP,EMBU,Presencial,Parcial,48
-2018,SP,EMBU-GUACU,EAD,Integral,13
-2018,SP,EMBU-GUACU,EAD,Parcial,4
-2018,SP,EMBU-GUACU,Presencial,Integral,86
-2018,SP,EMBU-GUACU,Presencial,Parcial,13
+2018,SP,EMBU DAS ARTES,EAD,Integral,63
+2018,SP,EMBU DAS ARTES,EAD,Parcial,6
+2018,SP,EMBU DAS ARTES,Presencial,Integral,328
+2018,SP,EMBU DAS ARTES,Presencial,Parcial,48
+2018,SP,EMBU GUACU,EAD,Integral,13
+2018,SP,EMBU GUACU,EAD,Parcial,4
+2018,SP,EMBU GUACU,Presencial,Integral,86
+2018,SP,EMBU GUACU,Presencial,Parcial,13
 2018,SP,ENGENHEIRO COELHO,EAD,Integral,15
 2018,SP,ENGENHEIRO COELHO,EAD,Parcial,4
 2018,SP,ENGENHEIRO COELHO,Presencial,Integral,42
@@ -37617,8 +37617,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,ESTIVA GERBI,EAD,Parcial,1
 2018,SP,ESTIVA GERBI,Presencial,Integral,5
 2018,SP,ESTIVA GERBI,Presencial,Parcial,5
-2018,SP,"ESTRELA D""OESTE",Presencial,Integral,5
-2018,SP,"ESTRELA D""OESTE",Presencial,Parcial,2
+2018,SP,ESTRELA D OESTE,Presencial,Integral,5
+2018,SP,ESTRELA D OESTE,Presencial,Parcial,2
 2018,SP,ESTRELA DO NORTE,EAD,Parcial,1
 2018,SP,ESTRELA DO NORTE,Presencial,Integral,8
 2018,SP,EUCLIDES DA CUNHA PAULISTA,EAD,Integral,4
@@ -37688,7 +37688,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,GUARACAI,Presencial,Integral,2
 2018,SP,GUARACI,Presencial,Integral,6
 2018,SP,GUARACI,Presencial,Parcial,2
-2018,SP,"GUARANI D""OESTE",Presencial,Integral,4
+2018,SP,GUARANI D OESTE,Presencial,Integral,4
 2018,SP,GUARANTA,EAD,Parcial,4
 2018,SP,GUARANTA,Presencial,Integral,6
 2018,SP,GUARANTA,Presencial,Parcial,3
@@ -37781,7 +37781,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,INDIAPORA,Presencial,Integral,3
 2018,SP,INDIAPORA,Presencial,Parcial,3
 2018,SP,INUBIA PAULISTA,Presencial,Integral,5
-2018,SP,IPAUCU,Presencial,Integral,4
+2018,SP,IPAUSSU,Presencial,Integral,4
 2018,SP,IPERO,EAD,Integral,11
 2018,SP,IPERO,EAD,Parcial,5
 2018,SP,IPERO,Presencial,Integral,13
@@ -38066,14 +38066,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,MOGI DAS CRUZES,EAD,Parcial,39
 2018,SP,MOGI DAS CRUZES,Presencial,Integral,591
 2018,SP,MOGI DAS CRUZES,Presencial,Parcial,43
-2018,SP,MOGI-GUACU,EAD,Integral,28
-2018,SP,MOGI-GUACU,EAD,Parcial,10
-2018,SP,MOGI-GUACU,Presencial,Integral,76
-2018,SP,MOGI-GUACU,Presencial,Parcial,24
-2018,SP,MOGI-MIRIM,EAD,Integral,15
-2018,SP,MOGI-MIRIM,EAD,Parcial,3
-2018,SP,MOGI-MIRIM,Presencial,Integral,55
-2018,SP,MOGI-MIRIM,Presencial,Parcial,14
+2018,SP,MOGI GUACU,EAD,Integral,28
+2018,SP,MOGI GUACU,EAD,Parcial,10
+2018,SP,MOGI GUACU,Presencial,Integral,76
+2018,SP,MOGI GUACU,Presencial,Parcial,24
+2018,SP,MOGI MIRIM,EAD,Integral,15
+2018,SP,MOGI MIRIM,EAD,Parcial,3
+2018,SP,MOGI MIRIM,Presencial,Integral,55
+2018,SP,MOGI MIRIM,Presencial,Parcial,14
 2018,SP,MOMBUCA,Presencial,Integral,2
 2018,SP,MOMBUCA,Presencial,Parcial,1
 2018,SP,MONCOES,Presencial,Integral,1
@@ -38186,7 +38186,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,PALESTINA,Presencial,Integral,1
 2018,SP,PALESTINA,Presencial,Parcial,2
 2018,SP,PALMARES PAULISTA,Presencial,Integral,16
-2018,SP,"PALMEIRA D""OESTE",Presencial,Integral,3
+2018,SP,PALMEIRA D OESTE,Presencial,Integral,3
 2018,SP,PALMITAL,EAD,Integral,10
 2018,SP,PALMITAL,Presencial,Integral,5
 2018,SP,PALMITAL,Presencial,Parcial,1
@@ -38205,9 +38205,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,PARDINHO,EAD,Integral,3
 2018,SP,PARDINHO,Presencial,Integral,6
 2018,SP,PARDINHO,Presencial,Parcial,1
-2018,SP,PARIQUERA-ACU,EAD,Integral,3
-2018,SP,PARIQUERA-ACU,EAD,Parcial,1
-2018,SP,PARIQUERA-ACU,Presencial,Integral,30
+2018,SP,PARIQUERA ACU,EAD,Integral,3
+2018,SP,PARIQUERA ACU,EAD,Parcial,1
+2018,SP,PARIQUERA ACU,Presencial,Integral,30
 2018,SP,PATROCINIO PAULISTA,EAD,Integral,3
 2018,SP,PATROCINIO PAULISTA,Presencial,Integral,4
 2018,SP,PATROCINIO PAULISTA,Presencial,Parcial,2
@@ -38468,14 +38468,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,SANDOVALINA,Presencial,Integral,5
 2018,SP,SANTA ADELIA,Presencial,Integral,6
 2018,SP,SANTA ALBERTINA,Presencial,Integral,1
-2018,SP,SANTA BARBARA D`OESTE,EAD,Integral,21
-2018,SP,SANTA BARBARA D`OESTE,EAD,Parcial,11
-2018,SP,SANTA BARBARA D`OESTE,Presencial,Integral,141
-2018,SP,SANTA BARBARA D`OESTE,Presencial,Parcial,6
+2018,SP,SANTA BARBARA D OESTE,EAD,Integral,21
+2018,SP,SANTA BARBARA D OESTE,EAD,Parcial,11
+2018,SP,SANTA BARBARA D OESTE,Presencial,Integral,141
+2018,SP,SANTA BARBARA D OESTE,Presencial,Parcial,6
 2018,SP,SANTA BRANCA,EAD,Integral,7
 2018,SP,SANTA BRANCA,EAD,Parcial,1
 2018,SP,SANTA BRANCA,Presencial,Integral,13
-2018,SP,"SANTA CLARA D""OESTE",Presencial,Integral,1
+2018,SP,SANTA CLARA D OESTE,Presencial,Integral,1
 2018,SP,SANTA CRUZ DA CONCEICAO,Presencial,Integral,4
 2018,SP,SANTA CRUZ DA CONCEICAO,Presencial,Parcial,2
 2018,SP,SANTA CRUZ DAS PALMEIRAS,EAD,Integral,5
@@ -38565,7 +38565,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,SP,SAO JOAO DE IRACEMA,EAD,Parcial,1
 2018,SP,SAO JOAO DE IRACEMA,Presencial,Integral,1
 2018,SP,SAO JOAO DE IRACEMA,Presencial,Parcial,2
-2018,SP,"SAO JOAO DO PAU D""ALHO",Presencial,Integral,1
+2018,SP,SAO JOAO DO PAU D ALHO,Presencial,Integral,1
 2018,SP,SAO JOAQUIM DA BARRA,EAD,Integral,30
 2018,SP,SAO JOAQUIM DA BARRA,EAD,Parcial,3
 2018,SP,SAO JOAQUIM DA BARRA,Presencial,Integral,45
@@ -38859,8 +38859,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,TO,CONCEICAO DO TOCANTINS,EAD,Integral,2
 2018,TO,CONCEICAO DO TOCANTINS,EAD,Parcial,1
 2018,TO,CONCEICAO DO TOCANTINS,Presencial,Parcial,1
-2018,TO,COUTO DE MAGALHAES,EAD,Integral,3
-2018,TO,COUTO DE MAGALHAES,Presencial,Integral,2
+2018,TO,COUTO MAGALHAES,EAD,Integral,3
+2018,TO,COUTO MAGALHAES,Presencial,Integral,2
 2018,TO,CRISTALANDIA,EAD,Integral,1
 2018,TO,CRISTALANDIA,Presencial,Integral,3
 2018,TO,CRIXAS DO TOCANTINS,EAD,Integral,5
@@ -38935,8 +38935,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2018,TO,PARAISO DO TOCANTINS,Presencial,Parcial,17
 2018,TO,PARANA,EAD,Integral,1
 2018,TO,PARANA,Presencial,Parcial,2
-2018,TO,"PAU D""ARCO",EAD,Integral,1
-2018,TO,"PAU D""ARCO",Presencial,Integral,3
+2018,TO,PAU D ARCO,EAD,Integral,1
+2018,TO,PAU D ARCO,Presencial,Integral,3
 2018,TO,PEDRO AFONSO,EAD,Integral,3
 2018,TO,PEDRO AFONSO,EAD,Parcial,3
 2018,TO,PEDRO AFONSO,Presencial,Integral,2
@@ -39188,12 +39188,12 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,AL,MURICI,EAD,Integral,10
 2019,AL,MURICI,Presencial,Integral,4
 2019,AL,NOVO LINO,EAD,Integral,2
-2019,AL,"OLHO D""AGUA DAS FLORES",EAD,Integral,2
-2019,AL,"OLHO D""AGUA DAS FLORES",EAD,Parcial,1
-2019,AL,"OLHO D""AGUA DAS FLORES",Presencial,Integral,1
-2019,AL,"OLHO D""AGUA DAS FLORES",Presencial,Parcial,2
-2019,AL,"OLHO D""AGUA DO CASADO",Presencial,Integral,2
-2019,AL,"OLHO D""AGUA GRANDE",EAD,Integral,2
+2019,AL,OLHO D AGUA DAS FLORES,EAD,Integral,2
+2019,AL,OLHO D AGUA DAS FLORES,EAD,Parcial,1
+2019,AL,OLHO D AGUA DAS FLORES,Presencial,Integral,1
+2019,AL,OLHO D AGUA DAS FLORES,Presencial,Parcial,2
+2019,AL,OLHO D AGUA DO CASADO,Presencial,Integral,2
+2019,AL,OLHO D AGUA GRANDE,EAD,Integral,2
 2019,AL,OLIVENCA,EAD,Integral,2
 2019,AL,OURO BRANCO,EAD,Integral,2
 2019,AL,OURO BRANCO,Presencial,Integral,2
@@ -39257,7 +39257,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,AL,SATUBA,Presencial,Integral,2
 2019,AL,SATUBA,Presencial,Parcial,1
 2019,AL,SENADOR RUI PALMEIRA,Presencial,Integral,1
-2019,AL,"TANQUE D""ARCA",EAD,Parcial,1
+2019,AL,TANQUE D ARCA,EAD,Parcial,1
 2019,AL,TAQUARANA,EAD,Integral,5
 2019,AL,TAQUARANA,Presencial,Integral,1
 2019,AL,TAQUARANA,Presencial,Parcial,3
@@ -39726,10 +39726,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,BA,CURACA,Presencial,Parcial,6
 2019,BA,DARIO MEIRA,EAD,Integral,2
 2019,BA,DARIO MEIRA,Presencial,Integral,5
-2019,BA,"DIAS D""AVILA",EAD,Integral,18
-2019,BA,"DIAS D""AVILA",EAD,Parcial,1
-2019,BA,"DIAS D""AVILA",Presencial,Integral,39
-2019,BA,"DIAS D""AVILA",Presencial,Parcial,14
+2019,BA,DIAS D AVILA,EAD,Integral,18
+2019,BA,DIAS D AVILA,EAD,Parcial,1
+2019,BA,DIAS D AVILA,Presencial,Integral,39
+2019,BA,DIAS D AVILA,Presencial,Parcial,14
 2019,BA,DOM BASILIO,EAD,Integral,8
 2019,BA,DOM BASILIO,Presencial,Integral,13
 2019,BA,DOM BASILIO,Presencial,Parcial,6
@@ -40496,9 +40496,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,BA,WANDERLEY,Presencial,Parcial,1
 2019,BA,WENCESLAU GUIMARAES,EAD,Integral,1
 2019,BA,WENCESLAU GUIMARAES,Presencial,Integral,8
-2019,BA,XIQUE-XIQUE,EAD,Integral,22
-2019,BA,XIQUE-XIQUE,Presencial,Integral,7
-2019,BA,XIQUE-XIQUE,Presencial,Parcial,1
+2019,BA,XIQUE XIQUE,EAD,Integral,22
+2019,BA,XIQUE XIQUE,Presencial,Integral,7
+2019,BA,XIQUE XIQUE,Presencial,Parcial,1
 2019,CE,ABAIARA,EAD,Integral,3
 2019,CE,ABAIARA,Presencial,Integral,3
 2019,CE,ABAIARA,Presencial,Parcial,8
@@ -41617,9 +41617,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,GO,SAO DOMINGOS,Presencial,Parcial,2
 2019,GO,SAO FRANCISCO DE GOIAS,EAD,Integral,1
 2019,GO,SAO FRANCISCO DE GOIAS,Presencial,Integral,1
-2019,GO,"SAO JOAO D""ALIANCA",EAD,Integral,7
-2019,GO,"SAO JOAO D""ALIANCA",EAD,Parcial,8
-2019,GO,"SAO JOAO D""ALIANCA",Presencial,Parcial,2
+2019,GO,SAO JOAO D ALIANCA,EAD,Integral,7
+2019,GO,SAO JOAO D ALIANCA,EAD,Parcial,8
+2019,GO,SAO JOAO D ALIANCA,Presencial,Parcial,2
 2019,GO,SAO JOAO DA PARAUNA,Presencial,Integral,1
 2019,GO,SAO LUIS DE MONTES BELOS,Presencial,Integral,5
 2019,GO,SAO LUIS DE MONTES BELOS,Presencial,Parcial,1
@@ -41639,7 +41639,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,GO,SILVANIA,Presencial,Integral,5
 2019,GO,SILVANIA,Presencial,Parcial,2
 2019,GO,SIMOLANDIA,EAD,Integral,3
-2019,GO,"SITIO D""ABADIA",Presencial,Parcial,1
+2019,GO,SITIO D ABADIA,Presencial,Parcial,1
 2019,GO,TAQUARAL DE GOIAS,EAD,Integral,1
 2019,GO,TAQUARAL DE GOIAS,Presencial,Parcial,1
 2019,GO,TERESINA DE GOIAS,EAD,Integral,1
@@ -41699,8 +41699,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MA,ANAJATUBA,Presencial,Parcial,12
 2019,MA,ANAPURUS,EAD,Integral,1
 2019,MA,ANAPURUS,Presencial,Parcial,5
-2019,MA,APICUM-ACU,Presencial,Integral,2
-2019,MA,APICUM-ACU,Presencial,Parcial,12
+2019,MA,APICUM ACU,Presencial,Integral,2
+2019,MA,APICUM ACU,Presencial,Parcial,12
 2019,MA,ARAGUANA,Presencial,Parcial,1
 2019,MA,ARAIOSES,EAD,Integral,3
 2019,MA,ARAIOSES,Presencial,Parcial,2
@@ -41970,10 +41970,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MA,NOVA COLINAS,Presencial,Parcial,3
 2019,MA,NOVA OLINDA DO MARANHAO,Presencial,Integral,2
 2019,MA,NOVA OLINDA DO MARANHAO,Presencial,Parcial,9
-2019,MA,"OLHO D""AGUA DAS CUNHAS",EAD,Integral,1
-2019,MA,"OLHO D""AGUA DAS CUNHAS",EAD,Parcial,4
-2019,MA,"OLHO D""AGUA DAS CUNHAS",Presencial,Integral,1
-2019,MA,"OLHO D""AGUA DAS CUNHAS",Presencial,Parcial,7
+2019,MA,OLHO D AGUA DAS CUNHAS,EAD,Integral,1
+2019,MA,OLHO D AGUA DAS CUNHAS,EAD,Parcial,4
+2019,MA,OLHO D AGUA DAS CUNHAS,Presencial,Integral,1
+2019,MA,OLHO D AGUA DAS CUNHAS,Presencial,Parcial,7
 2019,MA,OLINDA NOVA DO MARANHAO,Presencial,Parcial,5
 2019,MA,PACO DO LUMIAR,EAD,Integral,44
 2019,MA,PACO DO LUMIAR,EAD,Parcial,6
@@ -43007,8 +43007,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MG,GUARANI,Presencial,Integral,4
 2019,MG,GUARANI,Presencial,Parcial,1
 2019,MG,GUARARA,Presencial,Integral,2
-2019,MG,GUARDA-MOR,Presencial,Integral,4
-2019,MG,GUARDA-MOR,Presencial,Parcial,1
+2019,MG,GUARDA MOR,Presencial,Integral,4
+2019,MG,GUARDA MOR,Presencial,Parcial,1
 2019,MG,GUAXUPE,EAD,Integral,18
 2019,MG,GUAXUPE,EAD,Parcial,1
 2019,MG,GUAXUPE,Presencial,Integral,49
@@ -43092,9 +43092,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MG,ITABIRA,EAD,Parcial,10
 2019,MG,ITABIRA,Presencial,Integral,55
 2019,MG,ITABIRA,Presencial,Parcial,10
-2019,MG,ITABIRINHA DE MANTENA,EAD,Integral,1
-2019,MG,ITABIRINHA DE MANTENA,EAD,Parcial,2
-2019,MG,ITABIRINHA DE MANTENA,Presencial,Integral,2
+2019,MG,ITABIRINHA,EAD,Integral,1
+2019,MG,ITABIRINHA,EAD,Parcial,2
+2019,MG,ITABIRINHA,Presencial,Integral,2
 2019,MG,ITABIRITO,EAD,Integral,15
 2019,MG,ITABIRITO,EAD,Parcial,2
 2019,MG,ITABIRITO,Presencial,Integral,24
@@ -43539,7 +43539,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MG,NOVORIZONTE,Presencial,Integral,7
 2019,MG,OLARIA,EAD,Integral,1
 2019,MG,OLARIA,Presencial,Parcial,1
-2019,MG,OLHOS-D AGUA,Presencial,Integral,2
+2019,MG,OLHOS D AGUA,Presencial,Integral,2
 2019,MG,OLIMPIO NORONHA,EAD,Integral,1
 2019,MG,OLIMPIO NORONHA,Presencial,Integral,1
 2019,MG,OLIVEIRA,EAD,Integral,7
@@ -44100,8 +44100,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MG,SAO VICENTE DE MINAS,EAD,Integral,2
 2019,MG,SAO VICENTE DE MINAS,Presencial,Integral,9
 2019,MG,SAO VICENTE DE MINAS,Presencial,Parcial,2
-2019,MG,SAPUCAI-MIRIM,EAD,Integral,1
-2019,MG,SAPUCAI-MIRIM,Presencial,Integral,4
+2019,MG,SAPUCAI MIRIM,EAD,Integral,1
+2019,MG,SAPUCAI MIRIM,Presencial,Integral,4
 2019,MG,SARDOA,Presencial,Integral,2
 2019,MG,SARZEDO,EAD,Integral,15
 2019,MG,SARZEDO,Presencial,Integral,18
@@ -44198,7 +44198,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MG,TOCANTINS,EAD,Integral,1
 2019,MG,TOCANTINS,Presencial,Integral,4
 2019,MG,TOCANTINS,Presencial,Parcial,1
-2019,MG,TOCOS DO MOGI,Presencial,Integral,2
+2019,MG,TOCOS DO MOJI,Presencial,Integral,2
 2019,MG,TOLEDO,EAD,Integral,2
 2019,MG,TOLEDO,EAD,Parcial,1
 2019,MG,TOLEDO,Presencial,Integral,2
@@ -44333,8 +44333,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MS,BATAGUASSU,EAD,Parcial,1
 2019,MS,BATAGUASSU,Presencial,Integral,2
 2019,MS,BATAGUASSU,Presencial,Parcial,3
-2019,MS,BATAIPORA,Presencial,Integral,1
-2019,MS,BATAIPORA,Presencial,Parcial,3
+2019,MS,BATAYPORA,Presencial,Integral,1
+2019,MS,BATAYPORA,Presencial,Parcial,3
 2019,MS,BELA VISTA,EAD,Integral,1
 2019,MS,BELA VISTA,Presencial,Integral,1
 2019,MS,BELA VISTA,Presencial,Parcial,3
@@ -44582,9 +44582,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MT,CUIABA,EAD,Parcial,14
 2019,MT,CUIABA,Presencial,Integral,472
 2019,MT,CUIABA,Presencial,Parcial,21
-2019,MT,CUVERLANDIA,EAD,Integral,1
-2019,MT,CUVERLANDIA,Presencial,Integral,1
-2019,MT,CUVERLANDIA,Presencial,Parcial,2
+2019,MT,CURVELANDIA,EAD,Integral,1
+2019,MT,CURVELANDIA,Presencial,Integral,1
+2019,MT,CURVELANDIA,Presencial,Parcial,2
 2019,MT,DENISE,EAD,Integral,1
 2019,MT,DENISE,Presencial,Integral,4
 2019,MT,DIAMANTINO,Presencial,Integral,2
@@ -44594,12 +44594,12 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MT,FELIZ NATAL,EAD,Integral,2
 2019,MT,FELIZ NATAL,Presencial,Integral,1
 2019,MT,FELIZ NATAL,Presencial,Parcial,1
-2019,MT,"FIGUEIROPOLIS D""OESTE",Presencial,Parcial,1
+2019,MT,FIGUEIROPOLIS D OESTE,Presencial,Parcial,1
 2019,MT,GENERAL CARNEIRO,EAD,Integral,1
 2019,MT,GENERAL CARNEIRO,Presencial,Integral,1
 2019,MT,GENERAL CARNEIRO,Presencial,Parcial,1
-2019,MT,"GLORIA D""OESTE",Presencial,Integral,1
-2019,MT,"GLORIA D""OESTE",Presencial,Parcial,4
+2019,MT,GLORIA D OESTE,Presencial,Integral,1
+2019,MT,GLORIA D OESTE,Presencial,Parcial,4
 2019,MT,GUARANTA DO NORTE,EAD,Integral,4
 2019,MT,GUARANTA DO NORTE,Presencial,Integral,5
 2019,MT,GUARANTA DO NORTE,Presencial,Parcial,1
@@ -44630,17 +44630,17 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,MT,JUSCIMEIRA,EAD,Integral,8
 2019,MT,JUSCIMEIRA,Presencial,Integral,2
 2019,MT,JUSCIMEIRA,Presencial,Parcial,1
-2019,MT,"LAMBARI D""OESTE",EAD,Integral,1
-2019,MT,"LAMBARI D""OESTE",Presencial,Parcial,2
+2019,MT,LAMBARI D OESTE,EAD,Integral,1
+2019,MT,LAMBARI D OESTE,Presencial,Parcial,2
 2019,MT,LUCAS DO RIO VERDE,EAD,Integral,39
 2019,MT,LUCAS DO RIO VERDE,EAD,Parcial,17
 2019,MT,LUCAS DO RIO VERDE,Presencial,Integral,45
 2019,MT,LUCAS DO RIO VERDE,Presencial,Parcial,4
 2019,MT,MARCELANDIA,EAD,Integral,3
 2019,MT,MATUPA,EAD,Integral,2
-2019,MT,"MIRASSOL D""OESTE",EAD,Integral,1
-2019,MT,"MIRASSOL D""OESTE",Presencial,Integral,2
-2019,MT,"MIRASSOL D""OESTE",Presencial,Parcial,11
+2019,MT,MIRASSOL D OESTE,EAD,Integral,1
+2019,MT,MIRASSOL D OESTE,Presencial,Integral,2
+2019,MT,MIRASSOL D OESTE,Presencial,Parcial,11
 2019,MT,NOBRES,EAD,Integral,2
 2019,MT,NORTELANDIA,Presencial,Integral,5
 2019,MT,NOSSA SENHORA DO LIVRAMENTO,EAD,Integral,1
@@ -44910,14 +44910,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PA,GURUPA,EAD,Parcial,1
 2019,PA,GURUPA,Presencial,Integral,2
 2019,PA,GURUPA,Presencial,Parcial,2
-2019,PA,IGARAPE-ACU,EAD,Integral,23
-2019,PA,IGARAPE-ACU,EAD,Parcial,4
-2019,PA,IGARAPE-ACU,Presencial,Integral,1
-2019,PA,IGARAPE-ACU,Presencial,Parcial,2
-2019,PA,IGARAPE-MIRI,EAD,Integral,33
-2019,PA,IGARAPE-MIRI,EAD,Parcial,2
-2019,PA,IGARAPE-MIRI,Presencial,Integral,2
-2019,PA,IGARAPE-MIRI,Presencial,Parcial,13
+2019,PA,IGARAPE ACU,EAD,Integral,23
+2019,PA,IGARAPE ACU,EAD,Parcial,4
+2019,PA,IGARAPE ACU,Presencial,Integral,1
+2019,PA,IGARAPE ACU,Presencial,Parcial,2
+2019,PA,IGARAPE MIRI,EAD,Integral,33
+2019,PA,IGARAPE MIRI,EAD,Parcial,2
+2019,PA,IGARAPE MIRI,Presencial,Integral,2
+2019,PA,IGARAPE MIRI,Presencial,Parcial,13
 2019,PA,INHANGAPI,EAD,Integral,1
 2019,PA,INHANGAPI,Presencial,Integral,1
 2019,PA,IPIXUNA DO PARA,EAD,Integral,2
@@ -45025,8 +45025,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PA,PARAUAPEBAS,EAD,Parcial,12
 2019,PA,PARAUAPEBAS,Presencial,Integral,33
 2019,PA,PARAUAPEBAS,Presencial,Parcial,34
-2019,PA,PEIXE-BOI,EAD,Integral,1
-2019,PA,PEIXE-BOI,Presencial,Integral,1
+2019,PA,PEIXE BOI,EAD,Integral,1
+2019,PA,PEIXE BOI,Presencial,Integral,1
 2019,PA,PICARRA,Presencial,Parcial,1
 2019,PA,PLACAS,EAD,Integral,2
 2019,PA,PONTA DE PEDRAS,EAD,Integral,11
@@ -45127,9 +45127,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PA,TERRA SANTA,EAD,Integral,4
 2019,PA,TERRA SANTA,EAD,Parcial,1
 2019,PA,TERRA SANTA,Presencial,Integral,2
-2019,PA,TOME-ACU,EAD,Integral,25
-2019,PA,TOME-ACU,Presencial,Integral,3
-2019,PA,TOME-ACU,Presencial,Parcial,5
+2019,PA,TOME ACU,EAD,Integral,25
+2019,PA,TOME ACU,Presencial,Integral,3
+2019,PA,TOME ACU,Presencial,Parcial,5
 2019,PA,TRACUATEUA,EAD,Integral,4
 2019,PA,TRACUATEUA,EAD,Parcial,2
 2019,PA,TRACUATEUA,Presencial,Parcial,1
@@ -45256,7 +45256,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PB,CAMPINA GRANDE,EAD,Parcial,3
 2019,PB,CAMPINA GRANDE,Presencial,Integral,170
 2019,PB,CAMPINA GRANDE,Presencial,Parcial,59
-2019,PB,CAMPO DE SANTANA,EAD,Integral,1
 2019,PB,CAPIM,Presencial,Integral,1
 2019,PB,CARAUBAS,EAD,Integral,2
 2019,PB,CARAUBAS,Presencial,Parcial,1
@@ -45372,7 +45371,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PB,LUCENA,EAD,Integral,1
 2019,PB,LUCENA,Presencial,Integral,7
 2019,PB,LUCENA,Presencial,Parcial,1
-2019,PB,"MAE D""AGUA",Presencial,Integral,3
+2019,PB,MAE D AGUA,Presencial,Integral,3
 2019,PB,MALTA,Presencial,Parcial,1
 2019,PB,MAMANGUAPE,EAD,Integral,9
 2019,PB,MAMANGUAPE,Presencial,Integral,3
@@ -45405,8 +45404,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PB,NOVA FLORESTA,Presencial,Parcial,1
 2019,PB,NOVA OLINDA,EAD,Integral,3
 2019,PB,NOVA PALMEIRA,Presencial,Parcial,1
-2019,PB,"OLHO D""AGUA",EAD,Integral,2
-2019,PB,"OLHO D""AGUA",Presencial,Integral,2
+2019,PB,OLHO D AGUA,EAD,Integral,2
+2019,PB,OLHO D AGUA,Presencial,Integral,2
 2019,PB,PARARI,Presencial,Integral,1
 2019,PB,PARARI,Presencial,Parcial,1
 2019,PB,PASSAGEM,Presencial,Integral,1
@@ -45493,10 +45492,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PB,SANTANA DOS GARROTES,EAD,Integral,1
 2019,PB,SANTANA DOS GARROTES,Presencial,Integral,3
 2019,PB,SANTANA DOS GARROTES,Presencial,Parcial,2
+2019,PB,SAO BENTINHO,Presencial,Parcial,1
 2019,PB,SAO BENTO,EAD,Integral,7
 2019,PB,SAO BENTO,Presencial,Integral,6
 2019,PB,SAO BENTO,Presencial,Parcial,8
-2019,PB,SAO BENTO DE POMBAL,Presencial,Parcial,1
 2019,PB,SAO DOMINGOS DO CARIRI,Presencial,Integral,2
 2019,PB,SAO DOMINGOS DO CARIRI,Presencial,Parcial,1
 2019,PB,SAO FRANCISCO,EAD,Integral,1
@@ -45552,6 +45551,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PB,SOUSA,Presencial,Parcial,11
 2019,PB,SUME,EAD,Integral,1
 2019,PB,SUME,Presencial,Integral,3
+2019,PB,TACIMA,EAD,Integral,1
 2019,PB,TAPEROA,EAD,Integral,1
 2019,PB,TAPEROA,Presencial,Integral,2
 2019,PB,TAPEROA,Presencial,Parcial,4
@@ -45623,9 +45623,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PE,BELEM DE MARIA,EAD,Integral,3
 2019,PE,BELEM DE MARIA,Presencial,Integral,7
 2019,PE,BELEM DE MARIA,Presencial,Parcial,3
-2019,PE,BELEM DE SAO FRANCISCO,EAD,Integral,1
-2019,PE,BELEM DE SAO FRANCISCO,Presencial,Integral,12
-2019,PE,BELEM DE SAO FRANCISCO,Presencial,Parcial,1
+2019,PE,BELEM DO SAO FRANCISCO,EAD,Integral,1
+2019,PE,BELEM DO SAO FRANCISCO,Presencial,Integral,12
+2019,PE,BELEM DO SAO FRANCISCO,Presencial,Parcial,1
 2019,PE,BELO JARDIM,EAD,Integral,13
 2019,PE,BELO JARDIM,EAD,Parcial,2
 2019,PE,BELO JARDIM,Presencial,Integral,7
@@ -45780,6 +45780,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PE,IGARASSU,EAD,Integral,11
 2019,PE,IGARASSU,Presencial,Integral,41
 2019,PE,IGARASSU,Presencial,Parcial,23
+2019,PE,ILHA DE ITAMARACA,Presencial,Integral,6
+2019,PE,ILHA DE ITAMARACA,Presencial,Parcial,3
 2019,PE,INAJA,EAD,Integral,1
 2019,PE,INAJA,Presencial,Integral,2
 2019,PE,INAJA,Presencial,Parcial,1
@@ -45795,8 +45797,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PE,ITACURUBA,Presencial,Integral,2
 2019,PE,ITAIBA,Presencial,Integral,3
 2019,PE,ITAIBA,Presencial,Parcial,1
-2019,PE,ITAMARACA,Presencial,Integral,6
-2019,PE,ITAMARACA,Presencial,Parcial,3
 2019,PE,ITAMBE,Presencial,Integral,16
 2019,PE,ITAMBE,Presencial,Parcial,2
 2019,PE,ITAPETIM,EAD,Integral,3
@@ -45830,13 +45830,13 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PE,JUPI,Presencial,Parcial,6
 2019,PE,JUREMA,Presencial,Integral,1
 2019,PE,JUREMA,Presencial,Parcial,7
+2019,PE,LAGOA DE ITAENGA,EAD,Integral,2
+2019,PE,LAGOA DE ITAENGA,EAD,Parcial,1
+2019,PE,LAGOA DE ITAENGA,Presencial,Integral,10
+2019,PE,LAGOA DE ITAENGA,Presencial,Parcial,2
 2019,PE,LAGOA DO CARRO,EAD,Integral,1
 2019,PE,LAGOA DO CARRO,Presencial,Integral,9
 2019,PE,LAGOA DO CARRO,Presencial,Parcial,7
-2019,PE,LAGOA DO ITAENGA,EAD,Integral,2
-2019,PE,LAGOA DO ITAENGA,EAD,Parcial,1
-2019,PE,LAGOA DO ITAENGA,Presencial,Integral,10
-2019,PE,LAGOA DO ITAENGA,Presencial,Parcial,2
 2019,PE,LAGOA DOS GATOS,EAD,Integral,1
 2019,PE,LAGOA DOS GATOS,Presencial,Integral,7
 2019,PE,LAGOA DOS GATOS,Presencial,Parcial,6
@@ -46511,7 +46511,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PR,BARRACAO,EAD,Parcial,1
 2019,PR,BARRACAO,Presencial,Integral,1
 2019,PR,BARRACAO,Presencial,Parcial,2
-2019,PR,BELA VISTA DO CAROBA,EAD,Integral,1
+2019,PR,BELA VISTA DA CAROBA,EAD,Integral,1
 2019,PR,BELA VISTA DO PARAISO,EAD,Integral,2
 2019,PR,BELA VISTA DO PARAISO,Presencial,Integral,15
 2019,PR,BITURUNA,EAD,Integral,1
@@ -46685,9 +46685,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PR,CURIUVA,EAD,Integral,5
 2019,PR,CURIUVA,Presencial,Integral,5
 2019,PR,CURIUVA,Presencial,Parcial,4
-2019,PR,"DIAMANTE D""OESTE",EAD,Integral,2
-2019,PR,"DIAMANTE D""OESTE",Presencial,Integral,1
-2019,PR,"DIAMANTE D""OESTE",Presencial,Parcial,1
+2019,PR,DIAMANTE D OESTE,EAD,Integral,2
+2019,PR,DIAMANTE D OESTE,Presencial,Integral,1
+2019,PR,DIAMANTE D OESTE,Presencial,Parcial,1
 2019,PR,DIAMANTE DO NORTE,EAD,Parcial,1
 2019,PR,DIAMANTE DO NORTE,Presencial,Integral,2
 2019,PR,DIAMANTE DO SUL,EAD,Integral,1
@@ -46848,8 +46848,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PR,ITAMBE,EAD,Integral,4
 2019,PR,ITAMBE,Presencial,Integral,2
 2019,PR,ITAMBE,Presencial,Parcial,1
-2019,PR,"ITAPEJARA D""OESTE",Presencial,Integral,6
-2019,PR,"ITAPEJARA D""OESTE",Presencial,Parcial,3
+2019,PR,ITAPEJARA D OESTE,Presencial,Integral,6
+2019,PR,ITAPEJARA D OESTE,Presencial,Parcial,3
 2019,PR,ITAPERUCU,EAD,Integral,7
 2019,PR,ITAPERUCU,EAD,Parcial,3
 2019,PR,ITAPERUCU,Presencial,Integral,6
@@ -47130,9 +47130,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PR,PEROBAL,Presencial,Integral,4
 2019,PR,PEROLA,EAD,Integral,1
 2019,PR,PEROLA,Presencial,Integral,5
-2019,PR,"PEROLA D""OESTE",EAD,Integral,1
-2019,PR,"PEROLA D""OESTE",Presencial,Integral,1
-2019,PR,"PEROLA D""OESTE",Presencial,Parcial,4
+2019,PR,PEROLA D OESTE,EAD,Integral,1
+2019,PR,PEROLA D OESTE,Presencial,Integral,1
+2019,PR,PEROLA D OESTE,Presencial,Parcial,4
 2019,PR,PIEN,EAD,Integral,6
 2019,PR,PIEN,EAD,Parcial,1
 2019,PR,PIEN,Presencial,Integral,1
@@ -47218,8 +47218,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PR,RAMILANDIA,Presencial,Parcial,2
 2019,PR,RANCHO ALEGRE,EAD,Integral,3
 2019,PR,RANCHO ALEGRE,Presencial,Parcial,1
-2019,PR,"RANCHO ALEGRE D""OESTE",EAD,Integral,1
-2019,PR,"RANCHO ALEGRE D""OESTE",Presencial,Integral,1
+2019,PR,RANCHO ALEGRE D OESTE,EAD,Integral,1
+2019,PR,RANCHO ALEGRE D OESTE,Presencial,Integral,1
 2019,PR,REALEZA,EAD,Integral,7
 2019,PR,REALEZA,EAD,Parcial,3
 2019,PR,REALEZA,Presencial,Integral,8
@@ -47346,10 +47346,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,PR,SAO JOAO DO TRIUNFO,EAD,Parcial,4
 2019,PR,SAO JOAO DO TRIUNFO,Presencial,Integral,4
 2019,PR,SAO JOAO DO TRIUNFO,Presencial,Parcial,5
-2019,PR,"SAO JORGE D""OESTE",EAD,Integral,1
-2019,PR,"SAO JORGE D""OESTE",EAD,Parcial,2
-2019,PR,"SAO JORGE D""OESTE",Presencial,Integral,4
-2019,PR,"SAO JORGE D""OESTE",Presencial,Parcial,6
+2019,PR,SAO JORGE D OESTE,EAD,Integral,1
+2019,PR,SAO JORGE D OESTE,EAD,Parcial,2
+2019,PR,SAO JORGE D OESTE,Presencial,Integral,4
+2019,PR,SAO JORGE D OESTE,Presencial,Parcial,6
 2019,PR,SAO JORGE DO IVAI,Presencial,Parcial,1
 2019,PR,SAO JORGE DO PATROCINIO,EAD,Integral,2
 2019,PR,SAO JORGE DO PATROCINIO,EAD,Parcial,1
@@ -47641,10 +47641,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RJ,PARAIBA DO SUL,EAD,Parcial,8
 2019,RJ,PARAIBA DO SUL,Presencial,Integral,15
 2019,RJ,PARAIBA DO SUL,Presencial,Parcial,9
-2019,RJ,PARATI,EAD,Integral,9
-2019,RJ,PARATI,EAD,Parcial,3
-2019,RJ,PARATI,Presencial,Integral,6
-2019,RJ,PARATI,Presencial,Parcial,4
+2019,RJ,PARATY,EAD,Integral,9
+2019,RJ,PARATY,EAD,Parcial,3
+2019,RJ,PARATY,Presencial,Integral,6
+2019,RJ,PARATY,Presencial,Parcial,4
 2019,RJ,PATY DO ALFERES,EAD,Integral,3
 2019,RJ,PATY DO ALFERES,Presencial,Integral,32
 2019,RJ,PETROPOLIS,EAD,Integral,100
@@ -47749,8 +47749,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RJ,TERESOPOLIS,EAD,Integral,49
 2019,RJ,TERESOPOLIS,EAD,Parcial,2
 2019,RJ,TERESOPOLIS,Presencial,Integral,93
-2019,RJ,TRAJANO DE MORAIS,EAD,Integral,2
-2019,RJ,TRAJANO DE MORAIS,Presencial,Integral,1
+2019,RJ,TRAJANO DE MORAES,EAD,Integral,2
+2019,RJ,TRAJANO DE MORAES,Presencial,Integral,1
 2019,RJ,TRES RIOS,EAD,Integral,24
 2019,RJ,TRES RIOS,EAD,Parcial,15
 2019,RJ,TRES RIOS,Presencial,Integral,25
@@ -47758,8 +47758,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RJ,VALENCA,EAD,Integral,17
 2019,RJ,VALENCA,EAD,Parcial,1
 2019,RJ,VALENCA,Presencial,Integral,68
-2019,RJ,VARRE-SAI,EAD,Parcial,1
-2019,RJ,VARRE-SAI,Presencial,Integral,1
+2019,RJ,VARRE SAI,EAD,Parcial,1
+2019,RJ,VARRE SAI,Presencial,Integral,1
 2019,RJ,VASSOURAS,EAD,Integral,7
 2019,RJ,VASSOURAS,EAD,Parcial,1
 2019,RJ,VASSOURAS,Presencial,Integral,39
@@ -47828,10 +47828,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RN,CARNAUBA DOS DANTAS,EAD,Integral,2
 2019,RN,CARNAUBAIS,EAD,Integral,1
 2019,RN,CARNAUBAIS,Presencial,Integral,2
-2019,RN,CEARA-MIRIM,EAD,Integral,18
-2019,RN,CEARA-MIRIM,EAD,Parcial,1
-2019,RN,CEARA-MIRIM,Presencial,Integral,21
-2019,RN,CEARA-MIRIM,Presencial,Parcial,1
+2019,RN,CEARA MIRIM,EAD,Integral,18
+2019,RN,CEARA MIRIM,EAD,Parcial,1
+2019,RN,CEARA MIRIM,Presencial,Integral,21
+2019,RN,CEARA MIRIM,Presencial,Parcial,1
 2019,RN,CERRO CORA,EAD,Integral,4
 2019,RN,CERRO CORA,Presencial,Parcial,1
 2019,RN,CORONEL EZEQUIEL,EAD,Integral,1
@@ -47861,7 +47861,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RN,GOIANINHA,EAD,Integral,5
 2019,RN,GOIANINHA,Presencial,Integral,9
 2019,RN,GOIANINHA,Presencial,Parcial,4
-2019,RN,GOVERNADOR DIX-SEPT ROSADO,EAD,Integral,5
+2019,RN,GOVERNADOR DIX SEPT ROSADO,EAD,Integral,5
 2019,RN,GROSSOS,EAD,Integral,2
 2019,RN,GROSSOS,Presencial,Integral,3
 2019,RN,GROSSOS,Presencial,Parcial,1
@@ -47890,8 +47890,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RN,JOSE DA PENHA,Presencial,Integral,1
 2019,RN,JOSE DA PENHA,Presencial,Parcial,2
 2019,RN,JUNDIA,EAD,Integral,1
-2019,RN,"LAGOA D""ANTA",EAD,Integral,3
-2019,RN,"LAGOA D""ANTA",Presencial,Integral,1
+2019,RN,LAGOA D ANTA,EAD,Integral,3
+2019,RN,LAGOA D ANTA,Presencial,Integral,1
 2019,RN,LAGOA DE PEDRAS,EAD,Integral,2
 2019,RN,LAGOA DE PEDRAS,Presencial,Integral,3
 2019,RN,LAGOA DE PEDRAS,Presencial,Parcial,1
@@ -48006,7 +48006,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RN,SAO MIGUEL,EAD,Integral,3
 2019,RN,SAO MIGUEL,Presencial,Integral,7
 2019,RN,SAO MIGUEL,Presencial,Parcial,10
-2019,RN,SAO MIGUEL DE TOUROS,Presencial,Integral,2
+2019,RN,SAO MIGUEL DO GOSTOSO,Presencial,Integral,2
 2019,RN,SAO PAULO DO POTENGI,EAD,Integral,5
 2019,RN,SAO PAULO DO POTENGI,Presencial,Integral,12
 2019,RN,SAO PAULO DO POTENGI,Presencial,Parcial,8
@@ -48098,16 +48098,16 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RO,COSTA MARQUES,EAD,Integral,9
 2019,RO,CUJUBIM,Presencial,Integral,3
 2019,RO,CUJUBIM,Presencial,Parcial,2
-2019,RO,"ESPIGAO D""OESTE",EAD,Integral,11
-2019,RO,"ESPIGAO D""OESTE",Presencial,Integral,10
-2019,RO,"ESPIGAO D""OESTE",Presencial,Parcial,26
+2019,RO,ESPIGAO D OESTE,EAD,Integral,11
+2019,RO,ESPIGAO D OESTE,Presencial,Integral,10
+2019,RO,ESPIGAO D OESTE,Presencial,Parcial,26
 2019,RO,GOVERNADOR JORGE TEIXEIRA,EAD,Integral,5
 2019,RO,GOVERNADOR JORGE TEIXEIRA,Presencial,Integral,3
 2019,RO,GOVERNADOR JORGE TEIXEIRA,Presencial,Parcial,1
-2019,RO,GUAJARA-MIRIM,EAD,Integral,39
-2019,RO,GUAJARA-MIRIM,EAD,Parcial,6
-2019,RO,GUAJARA-MIRIM,Presencial,Integral,7
-2019,RO,GUAJARA-MIRIM,Presencial,Parcial,12
+2019,RO,GUAJARA MIRIM,EAD,Integral,39
+2019,RO,GUAJARA MIRIM,EAD,Parcial,6
+2019,RO,GUAJARA MIRIM,Presencial,Integral,7
+2019,RO,GUAJARA MIRIM,Presencial,Parcial,12
 2019,RO,ITAPUA DO OESTE,EAD,Integral,5
 2019,RO,ITAPUA DO OESTE,Presencial,Integral,2
 2019,RO,ITAPUA DO OESTE,Presencial,Parcial,2
@@ -48115,13 +48115,13 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RO,JARU,EAD,Parcial,1
 2019,RO,JARU,Presencial,Integral,11
 2019,RO,JARU,Presencial,Parcial,5
-2019,RO,JI-PARANA,EAD,Integral,79
-2019,RO,JI-PARANA,EAD,Parcial,8
-2019,RO,JI-PARANA,Presencial,Integral,49
-2019,RO,JI-PARANA,Presencial,Parcial,86
-2019,RO,"MACHADINHO D""OESTE",EAD,Integral,11
-2019,RO,"MACHADINHO D""OESTE",Presencial,Integral,3
-2019,RO,"MACHADINHO D""OESTE",Presencial,Parcial,4
+2019,RO,JI PARANA,EAD,Integral,79
+2019,RO,JI PARANA,EAD,Parcial,8
+2019,RO,JI PARANA,Presencial,Integral,49
+2019,RO,JI PARANA,Presencial,Parcial,86
+2019,RO,MACHADINHO D OESTE,EAD,Integral,11
+2019,RO,MACHADINHO D OESTE,Presencial,Integral,3
+2019,RO,MACHADINHO D OESTE,Presencial,Parcial,4
 2019,RO,MINISTRO ANDREAZZA,EAD,Integral,1
 2019,RO,MINISTRO ANDREAZZA,Presencial,Integral,4
 2019,RO,MINISTRO ANDREAZZA,Presencial,Parcial,2
@@ -48167,9 +48167,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RO,ROLIM DE MOURA,EAD,Parcial,1
 2019,RO,ROLIM DE MOURA,Presencial,Integral,29
 2019,RO,ROLIM DE MOURA,Presencial,Parcial,67
-2019,RO,"SANTA LUZIA D""OESTE",EAD,Integral,7
-2019,RO,"SANTA LUZIA D""OESTE",Presencial,Integral,2
-2019,RO,"SANTA LUZIA D""OESTE",Presencial,Parcial,4
+2019,RO,SANTA LUZIA D OESTE,EAD,Integral,7
+2019,RO,SANTA LUZIA D OESTE,Presencial,Integral,2
+2019,RO,SANTA LUZIA D OESTE,Presencial,Parcial,4
 2019,RO,SAO FELIPE D OESTE,EAD,Integral,3
 2019,RO,SAO FELIPE D OESTE,Presencial,Integral,4
 2019,RO,SAO FELIPE D OESTE,Presencial,Parcial,4
@@ -48458,8 +48458,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RS,CHARQUEADAS,Presencial,Integral,9
 2019,RS,CHARQUEADAS,Presencial,Parcial,2
 2019,RS,CHARRUA,Presencial,Parcial,2
-2019,RS,CHIAPETA,Presencial,Integral,3
-2019,RS,CHIAPETA,Presencial,Parcial,1
+2019,RS,CHIAPETTA,Presencial,Integral,3
+2019,RS,CHIAPETTA,Presencial,Parcial,1
 2019,RS,CHUI,EAD,Parcial,1
 2019,RS,CHUVISCA,EAD,Integral,1
 2019,RS,CHUVISCA,Presencial,Parcial,1
@@ -48532,10 +48532,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RS,ENCRUZILHADA DO SUL,EAD,Parcial,3
 2019,RS,ENCRUZILHADA DO SUL,Presencial,Integral,5
 2019,RS,ENCRUZILHADA DO SUL,Presencial,Parcial,2
+2019,RS,ENTRE IJUIS,EAD,Integral,3
+2019,RS,ENTRE IJUIS,Presencial,Integral,1
 2019,RS,ENTRE RIOS DO SUL,EAD,Integral,1
 2019,RS,ENTRE RIOS DO SUL,Presencial,Parcial,1
-2019,RS,ENTRE-IJUIS,EAD,Integral,3
-2019,RS,ENTRE-IJUIS,Presencial,Integral,1
 2019,RS,EREBANGO,Presencial,Parcial,2
 2019,RS,ERECHIM,EAD,Integral,30
 2019,RS,ERECHIM,EAD,Parcial,3
@@ -48792,10 +48792,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RS,MUITOS CAPOES,EAD,Integral,1
 2019,RS,MUITOS CAPOES,Presencial,Parcial,2
 2019,RS,MULITERNO,Presencial,Parcial,1
-2019,RS,NAO-ME-TOQUE,EAD,Integral,2
-2019,RS,NAO-ME-TOQUE,EAD,Parcial,2
-2019,RS,NAO-ME-TOQUE,Presencial,Integral,1
-2019,RS,NAO-ME-TOQUE,Presencial,Parcial,8
+2019,RS,NAO ME TOQUE,EAD,Integral,2
+2019,RS,NAO ME TOQUE,EAD,Parcial,2
+2019,RS,NAO ME TOQUE,Presencial,Integral,1
+2019,RS,NAO ME TOQUE,Presencial,Parcial,8
 2019,RS,NICOLAU VERGUEIRO,Presencial,Parcial,2
 2019,RS,NONOAI,EAD,Integral,3
 2019,RS,NONOAI,EAD,Parcial,4
@@ -49000,6 +49000,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RS,SANANDUVA,EAD,Parcial,2
 2019,RS,SANANDUVA,Presencial,Integral,2
 2019,RS,SANANDUVA,Presencial,Parcial,12
+2019,RS,SANT ANA DO LIVRAMENTO,EAD,Integral,47
+2019,RS,SANT ANA DO LIVRAMENTO,EAD,Parcial,11
+2019,RS,SANT ANA DO LIVRAMENTO,Presencial,Integral,16
+2019,RS,SANT ANA DO LIVRAMENTO,Presencial,Parcial,4
 2019,RS,SANTA BARBARA DO SUL,Presencial,Integral,1
 2019,RS,SANTA BARBARA DO SUL,Presencial,Parcial,2
 2019,RS,SANTA CECILIA DO SUL,Presencial,Parcial,5
@@ -49025,10 +49029,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RS,SANTANA DA BOA VISTA,EAD,Integral,1
 2019,RS,SANTANA DA BOA VISTA,Presencial,Integral,2
 2019,RS,SANTANA DA BOA VISTA,Presencial,Parcial,1
-2019,RS,SANTANA DO LIVRAMENTO,EAD,Integral,47
-2019,RS,SANTANA DO LIVRAMENTO,EAD,Parcial,11
-2019,RS,SANTANA DO LIVRAMENTO,Presencial,Integral,16
-2019,RS,SANTANA DO LIVRAMENTO,Presencial,Parcial,4
 2019,RS,SANTIAGO,EAD,Integral,40
 2019,RS,SANTIAGO,Presencial,Integral,23
 2019,RS,SANTO ANGELO,EAD,Integral,15
@@ -49322,8 +49322,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,RS,VISTA ALEGRE DO PRATA,Presencial,Integral,2
 2019,RS,VISTA ALEGRE DO PRATA,Presencial,Parcial,4
 2019,RS,VISTA GAUCHA,Presencial,Parcial,1
-2019,RS,XANGRI-LA,EAD,Integral,8
-2019,RS,XANGRI-LA,Presencial,Integral,2
+2019,RS,XANGRI LA,EAD,Integral,8
+2019,RS,XANGRI LA,Presencial,Integral,2
 2019,SC,ABDON BATISTA,Presencial,Integral,3
 2019,SC,ABELARDO LUZ,EAD,Integral,1
 2019,SC,ABELARDO LUZ,EAD,Parcial,1
@@ -49385,6 +49385,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SC,BALNEARIO GAIVOTA,EAD,Integral,6
 2019,SC,BALNEARIO GAIVOTA,EAD,Parcial,1
 2019,SC,BALNEARIO GAIVOTA,Presencial,Integral,1
+2019,SC,BALNEARIO PICARRAS,EAD,Integral,3
+2019,SC,BALNEARIO PICARRAS,Presencial,Integral,10
+2019,SC,BALNEARIO PICARRAS,Presencial,Parcial,1
 2019,SC,BALNEARIO RINCAO,EAD,Integral,2
 2019,SC,BALNEARIO RINCAO,Presencial,Parcial,2
 2019,SC,BANDEIRANTE,EAD,Integral,2
@@ -49552,10 +49555,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SC,GUARAMIRIM,Presencial,Integral,9
 2019,SC,GUARAMIRIM,Presencial,Parcial,5
 2019,SC,GUARUJA DO SUL,Presencial,Integral,1
-2019,SC,"HERVAL D""OESTE",EAD,Integral,12
-2019,SC,"HERVAL D""OESTE",EAD,Parcial,4
-2019,SC,"HERVAL D""OESTE",Presencial,Integral,11
-2019,SC,"HERVAL D""OESTE",Presencial,Parcial,13
+2019,SC,HERVAL D OESTE,EAD,Integral,12
+2019,SC,HERVAL D OESTE,EAD,Parcial,4
+2019,SC,HERVAL D OESTE,Presencial,Integral,11
+2019,SC,HERVAL D OESTE,Presencial,Parcial,13
 2019,SC,IBICARE,Presencial,Parcial,3
 2019,SC,IBIRAMA,EAD,Integral,3
 2019,SC,IBIRAMA,Presencial,Integral,7
@@ -49760,9 +49763,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SC,PESCARIA BRAVA,Presencial,Parcial,2
 2019,SC,PETROLANDIA,EAD,Integral,1
 2019,SC,PETROLANDIA,Presencial,Parcial,1
-2019,SC,PICARRAS,EAD,Integral,3
-2019,SC,PICARRAS,Presencial,Integral,10
-2019,SC,PICARRAS,Presencial,Parcial,1
 2019,SC,PINHALZINHO,EAD,Integral,1
 2019,SC,PINHALZINHO,Presencial,Integral,7
 2019,SC,PINHALZINHO,Presencial,Parcial,5
@@ -49791,7 +49791,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SC,PRAIA GRANDE,EAD,Integral,3
 2019,SC,PRAIA GRANDE,EAD,Parcial,1
 2019,SC,PRAIA GRANDE,Presencial,Integral,2
-2019,SC,PRESIDENTE CASTELO BRANCO,EAD,Integral,2
+2019,SC,PRESIDENTE CASTELLO BRANCO,EAD,Integral,2
 2019,SC,PRESIDENTE GETULIO,EAD,Integral,2
 2019,SC,PRESIDENTE GETULIO,Presencial,Integral,5
 2019,SC,PRINCESA,EAD,Parcial,1
@@ -50040,9 +50040,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SE,ITABAIANINHA,Presencial,Parcial,9
 2019,SE,ITABI,EAD,Integral,1
 2019,SE,ITABI,Presencial,Integral,1
-2019,SE,"ITAPORANGA D""AJUDA",EAD,Integral,4
-2019,SE,"ITAPORANGA D""AJUDA",Presencial,Integral,18
-2019,SE,"ITAPORANGA D""AJUDA",Presencial,Parcial,5
+2019,SE,ITAPORANGA D AJUDA,EAD,Integral,4
+2019,SE,ITAPORANGA D AJUDA,Presencial,Integral,18
+2019,SE,ITAPORANGA D AJUDA,Presencial,Parcial,5
 2019,SE,JAPARATUBA,EAD,Integral,1
 2019,SE,JAPARATUBA,Presencial,Integral,4
 2019,SE,JAPARATUBA,Presencial,Parcial,6
@@ -50211,7 +50211,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SP,APARECIDA,EAD,Parcial,2
 2019,SP,APARECIDA,Presencial,Integral,23
 2019,SP,APARECIDA,Presencial,Parcial,2
-2019,SP,"APARECIDA D""OESTE",Presencial,Integral,1
+2019,SP,APARECIDA D OESTE,Presencial,Integral,1
 2019,SP,APIAI,EAD,Integral,4
 2019,SP,APIAI,EAD,Parcial,4
 2019,SP,APIAI,Presencial,Integral,6
@@ -50328,10 +50328,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SP,BIRIGUI,EAD,Integral,22
 2019,SP,BIRIGUI,Presencial,Integral,93
 2019,SP,BIRIGUI,Presencial,Parcial,3
-2019,SP,BIRITIBA-MIRIM,EAD,Integral,22
-2019,SP,BIRITIBA-MIRIM,EAD,Parcial,1
-2019,SP,BIRITIBA-MIRIM,Presencial,Integral,33
-2019,SP,BIRITIBA-MIRIM,Presencial,Parcial,1
+2019,SP,BIRITIBA MIRIM,EAD,Integral,22
+2019,SP,BIRITIBA MIRIM,EAD,Parcial,1
+2019,SP,BIRITIBA MIRIM,Presencial,Integral,33
+2019,SP,BIRITIBA MIRIM,Presencial,Parcial,1
 2019,SP,BOA ESPERANCA DO SUL,Presencial,Integral,3
 2019,SP,BOA ESPERANCA DO SUL,Presencial,Parcial,1
 2019,SP,BOCAINA,EAD,Integral,1
@@ -50577,14 +50577,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SP,ELIAS FAUSTO,Presencial,Parcial,1
 2019,SP,EMBAUBA,EAD,Integral,2
 2019,SP,EMBAUBA,Presencial,Integral,1
-2019,SP,EMBU,EAD,Integral,61
-2019,SP,EMBU,EAD,Parcial,4
-2019,SP,EMBU,Presencial,Integral,379
-2019,SP,EMBU,Presencial,Parcial,34
-2019,SP,EMBU-GUACU,EAD,Integral,32
-2019,SP,EMBU-GUACU,EAD,Parcial,4
-2019,SP,EMBU-GUACU,Presencial,Integral,115
-2019,SP,EMBU-GUACU,Presencial,Parcial,6
+2019,SP,EMBU DAS ARTES,EAD,Integral,61
+2019,SP,EMBU DAS ARTES,EAD,Parcial,4
+2019,SP,EMBU DAS ARTES,Presencial,Integral,379
+2019,SP,EMBU DAS ARTES,Presencial,Parcial,34
+2019,SP,EMBU GUACU,EAD,Integral,32
+2019,SP,EMBU GUACU,EAD,Parcial,4
+2019,SP,EMBU GUACU,Presencial,Integral,115
+2019,SP,EMBU GUACU,Presencial,Parcial,6
 2019,SP,ENGENHEIRO COELHO,EAD,Integral,41
 2019,SP,ENGENHEIRO COELHO,Presencial,Integral,44
 2019,SP,ENGENHEIRO COELHO,Presencial,Parcial,2
@@ -50596,7 +50596,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SP,ESTIVA GERBI,EAD,Integral,5
 2019,SP,ESTIVA GERBI,Presencial,Integral,5
 2019,SP,ESTIVA GERBI,Presencial,Parcial,1
-2019,SP,"ESTRELA D""OESTE",Presencial,Integral,2
+2019,SP,ESTRELA D OESTE,Presencial,Integral,2
 2019,SP,ESTRELA DO NORTE,Presencial,Integral,3
 2019,SP,EUCLIDES DA CUNHA PAULISTA,EAD,Integral,5
 2019,SP,EUCLIDES DA CUNHA PAULISTA,Presencial,Integral,3
@@ -50664,7 +50664,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SP,GUARA,Presencial,Parcial,5
 2019,SP,GUARACAI,Presencial,Integral,3
 2019,SP,GUARACI,Presencial,Integral,3
-2019,SP,"GUARANI D""OESTE",Presencial,Parcial,1
+2019,SP,GUARANI D OESTE,Presencial,Parcial,1
 2019,SP,GUARANTA,EAD,Integral,2
 2019,SP,GUARANTA,Presencial,Integral,9
 2019,SP,GUARANTA,Presencial,Parcial,2
@@ -50753,8 +50753,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SP,INDIANA,Presencial,Integral,2
 2019,SP,INDIAPORA,Presencial,Integral,4
 2019,SP,INUBIA PAULISTA,Presencial,Integral,3
-2019,SP,IPAUCU,EAD,Parcial,1
-2019,SP,IPAUCU,Presencial,Integral,11
+2019,SP,IPAUSSU,EAD,Parcial,1
+2019,SP,IPAUSSU,Presencial,Integral,11
 2019,SP,IPERO,EAD,Integral,3
 2019,SP,IPERO,EAD,Parcial,2
 2019,SP,IPERO,Presencial,Integral,19
@@ -51029,13 +51029,13 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SP,MOGI DAS CRUZES,EAD,Parcial,20
 2019,SP,MOGI DAS CRUZES,Presencial,Integral,495
 2019,SP,MOGI DAS CRUZES,Presencial,Parcial,19
-2019,SP,MOGI-GUACU,EAD,Integral,44
-2019,SP,MOGI-GUACU,EAD,Parcial,1
-2019,SP,MOGI-GUACU,Presencial,Integral,102
-2019,SP,MOGI-GUACU,Presencial,Parcial,30
-2019,SP,MOGI-MIRIM,EAD,Integral,19
-2019,SP,MOGI-MIRIM,Presencial,Integral,42
-2019,SP,MOGI-MIRIM,Presencial,Parcial,13
+2019,SP,MOGI GUACU,EAD,Integral,44
+2019,SP,MOGI GUACU,EAD,Parcial,1
+2019,SP,MOGI GUACU,Presencial,Integral,102
+2019,SP,MOGI GUACU,Presencial,Parcial,30
+2019,SP,MOGI MIRIM,EAD,Integral,19
+2019,SP,MOGI MIRIM,Presencial,Integral,42
+2019,SP,MOGI MIRIM,Presencial,Parcial,13
 2019,SP,MONCOES,Presencial,Integral,1
 2019,SP,MONGAGUA,EAD,Integral,27
 2019,SP,MONGAGUA,Presencial,Integral,39
@@ -51134,8 +51134,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SP,PALESTINA,Presencial,Parcial,2
 2019,SP,PALMARES PAULISTA,EAD,Integral,2
 2019,SP,PALMARES PAULISTA,Presencial,Integral,6
-2019,SP,"PALMEIRA D""OESTE",EAD,Integral,3
-2019,SP,"PALMEIRA D""OESTE",Presencial,Integral,7
+2019,SP,PALMEIRA D OESTE,EAD,Integral,3
+2019,SP,PALMEIRA D OESTE,Presencial,Integral,7
 2019,SP,PALMITAL,EAD,Integral,7
 2019,SP,PALMITAL,EAD,Parcial,1
 2019,SP,PALMITAL,Presencial,Integral,7
@@ -51161,8 +51161,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SP,PARDINHO,EAD,Integral,1
 2019,SP,PARDINHO,Presencial,Integral,3
 2019,SP,PARDINHO,Presencial,Parcial,1
-2019,SP,PARIQUERA-ACU,EAD,Integral,2
-2019,SP,PARIQUERA-ACU,Presencial,Integral,10
+2019,SP,PARIQUERA ACU,EAD,Integral,2
+2019,SP,PARIQUERA ACU,Presencial,Integral,10
 2019,SP,PARISI,EAD,Integral,1
 2019,SP,PATROCINIO PAULISTA,EAD,Integral,3
 2019,SP,PATROCINIO PAULISTA,Presencial,Integral,9
@@ -51421,10 +51421,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,SP,SANTA ADELIA,Presencial,Integral,6
 2019,SP,SANTA ADELIA,Presencial,Parcial,1
 2019,SP,SANTA ALBERTINA,Presencial,Integral,2
-2019,SP,SANTA BARBARA D`OESTE,EAD,Integral,25
-2019,SP,SANTA BARBARA D`OESTE,EAD,Parcial,3
-2019,SP,SANTA BARBARA D`OESTE,Presencial,Integral,137
-2019,SP,SANTA BARBARA D`OESTE,Presencial,Parcial,7
+2019,SP,SANTA BARBARA D OESTE,EAD,Integral,25
+2019,SP,SANTA BARBARA D OESTE,EAD,Parcial,3
+2019,SP,SANTA BARBARA D OESTE,Presencial,Integral,137
+2019,SP,SANTA BARBARA D OESTE,Presencial,Parcial,7
 2019,SP,SANTA BRANCA,EAD,Integral,4
 2019,SP,SANTA BRANCA,Presencial,Integral,6
 2019,SP,SANTA CRUZ DA CONCEICAO,Presencial,Integral,3
@@ -51902,8 +51902,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2019,TO,PARAISO DO TOCANTINS,Presencial,Integral,27
 2019,TO,PARAISO DO TOCANTINS,Presencial,Parcial,23
 2019,TO,PARANA,Presencial,Parcial,2
-2019,TO,"PAU D""ARCO",EAD,Integral,1
-2019,TO,"PAU D""ARCO",Presencial,Parcial,1
+2019,TO,PAU D ARCO,EAD,Integral,1
+2019,TO,PAU D ARCO,Presencial,Parcial,1
 2019,TO,PEDRO AFONSO,EAD,Integral,6
 2019,TO,PEDRO AFONSO,Presencial,Integral,6
 2019,TO,PEDRO AFONSO,Presencial,Parcial,13
@@ -52150,11 +52150,11 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,AL,MURICI,Presencial,Parcial,1
 2020,AL,NOVO LINO,Presencial,Integral,1
 2020,AL,NOVO LINO,Presencial,Parcial,1
-2020,AL,"OLHO D""AGUA DAS FLORES",Presencial,Integral,1
-2020,AL,"OLHO D""AGUA DAS FLORES",Presencial,Parcial,1
-2020,AL,"OLHO D""AGUA DO CASADO",Presencial,Integral,1
-2020,AL,"OLHO D""AGUA DO CASADO",Presencial,Parcial,1
-2020,AL,"OLHO D""AGUA GRANDE",EAD,Integral,1
+2020,AL,OLHO D AGUA DAS FLORES,Presencial,Integral,1
+2020,AL,OLHO D AGUA DAS FLORES,Presencial,Parcial,1
+2020,AL,OLHO D AGUA DO CASADO,Presencial,Integral,1
+2020,AL,OLHO D AGUA DO CASADO,Presencial,Parcial,1
+2020,AL,OLHO D AGUA GRANDE,EAD,Integral,1
 2020,AL,OLIVENCA,EAD,Integral,1
 2020,AL,OURO BRANCO,Presencial,Integral,1
 2020,AL,PALESTINA,EAD,Integral,7
@@ -52218,7 +52218,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,AL,SATUBA,Presencial,Integral,4
 2020,AL,SATUBA,Presencial,Parcial,1
 2020,AL,SENADOR RUI PALMEIRA,EAD,Integral,3
-2020,AL,"TANQUE D""ARCA",EAD,Integral,5
+2020,AL,TANQUE D ARCA,EAD,Integral,5
 2020,AL,TAQUARANA,EAD,Integral,4
 2020,AL,TAQUARANA,Presencial,Integral,2
 2020,AL,TEOTONIO VILELA,EAD,Integral,25
@@ -52475,6 +52475,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,BA,BARRO ALTO,EAD,Integral,6
 2020,BA,BARRO ALTO,Presencial,Integral,1
 2020,BA,BARRO ALTO,Presencial,Parcial,4
+2020,BA,BARRO PRETO,EAD,Integral,1
+2020,BA,BARRO PRETO,Presencial,Integral,1
 2020,BA,BARROCAS,EAD,Integral,10
 2020,BA,BARROCAS,Presencial,Integral,4
 2020,BA,BELMONTE,EAD,Integral,3
@@ -52685,10 +52687,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,BA,CURACA,Presencial,Parcial,2
 2020,BA,DARIO MEIRA,EAD,Integral,3
 2020,BA,DARIO MEIRA,Presencial,Integral,4
-2020,BA,"DIAS D""AVILA",EAD,Integral,13
-2020,BA,"DIAS D""AVILA",EAD,Parcial,1
-2020,BA,"DIAS D""AVILA",Presencial,Integral,22
-2020,BA,"DIAS D""AVILA",Presencial,Parcial,8
+2020,BA,DIAS D AVILA,EAD,Integral,13
+2020,BA,DIAS D AVILA,EAD,Parcial,1
+2020,BA,DIAS D AVILA,Presencial,Integral,22
+2020,BA,DIAS D AVILA,Presencial,Parcial,8
 2020,BA,DOM BASILIO,EAD,Integral,2
 2020,BA,DOM BASILIO,Presencial,Integral,10
 2020,BA,DOM BASILIO,Presencial,Parcial,1
@@ -52743,8 +52745,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,BA,GLORIA,Presencial,Integral,1
 2020,BA,GONGOGI,EAD,Integral,1
 2020,BA,GONGOGI,Presencial,Integral,2
-2020,BA,GOVERNADOR LOMANTO JUNIOR,EAD,Integral,1
-2020,BA,GOVERNADOR LOMANTO JUNIOR,Presencial,Integral,1
 2020,BA,GOVERNADOR MANGABEIRA,EAD,Integral,4
 2020,BA,GOVERNADOR MANGABEIRA,Presencial,Integral,8
 2020,BA,GUAJERU,Presencial,Parcial,1
@@ -53420,9 +53420,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,BA,WENCESLAU GUIMARAES,EAD,Integral,1
 2020,BA,WENCESLAU GUIMARAES,Presencial,Integral,6
 2020,BA,WENCESLAU GUIMARAES,Presencial,Parcial,2
-2020,BA,XIQUE-XIQUE,EAD,Integral,8
-2020,BA,XIQUE-XIQUE,Presencial,Integral,4
-2020,BA,XIQUE-XIQUE,Presencial,Parcial,4
+2020,BA,XIQUE XIQUE,EAD,Integral,8
+2020,BA,XIQUE XIQUE,Presencial,Integral,4
+2020,BA,XIQUE XIQUE,Presencial,Parcial,4
 2020,CE,ABAIARA,EAD,Integral,2
 2020,CE,ABAIARA,Presencial,Parcial,3
 2020,CE,ACARAPE,EAD,Integral,3
@@ -54565,10 +54565,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,GO,SAO DOMINGOS,EAD,Integral,2
 2020,GO,SAO DOMINGOS,Presencial,Integral,1
 2020,GO,SAO FRANCISCO DE GOIAS,Presencial,Integral,1
-2020,GO,"SAO JOAO D""ALIANCA",EAD,Integral,2
-2020,GO,"SAO JOAO D""ALIANCA",EAD,Parcial,1
-2020,GO,"SAO JOAO D""ALIANCA",Presencial,Integral,1
-2020,GO,"SAO JOAO D""ALIANCA",Presencial,Parcial,3
+2020,GO,SAO JOAO D ALIANCA,EAD,Integral,2
+2020,GO,SAO JOAO D ALIANCA,EAD,Parcial,1
+2020,GO,SAO JOAO D ALIANCA,Presencial,Integral,1
+2020,GO,SAO JOAO D ALIANCA,Presencial,Parcial,3
 2020,GO,SAO LUIS DE MONTES BELOS,EAD,Integral,1
 2020,GO,SAO LUIS DE MONTES BELOS,Presencial,Integral,4
 2020,GO,SAO LUIZ DO NORTE,EAD,Integral,3
@@ -54661,10 +54661,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MA,ANAJATUBA,Presencial,Parcial,5
 2020,MA,ANAPURUS,EAD,Integral,1
 2020,MA,ANAPURUS,Presencial,Parcial,6
-2020,MA,APICUM-ACU,EAD,Integral,1
-2020,MA,APICUM-ACU,EAD,Parcial,1
-2020,MA,APICUM-ACU,Presencial,Integral,3
-2020,MA,APICUM-ACU,Presencial,Parcial,5
+2020,MA,APICUM ACU,EAD,Integral,1
+2020,MA,APICUM ACU,EAD,Parcial,1
+2020,MA,APICUM ACU,Presencial,Integral,3
+2020,MA,APICUM ACU,Presencial,Parcial,5
 2020,MA,ARAGUANA,EAD,Integral,2
 2020,MA,ARAGUANA,Presencial,Parcial,4
 2020,MA,ARAIOSES,EAD,Integral,3
@@ -54778,8 +54778,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MA,COLINAS,EAD,Integral,1
 2020,MA,COLINAS,Presencial,Integral,1
 2020,MA,COLINAS,Presencial,Parcial,8
-2020,MA,CONCEICAO DO LAGO-ACU,EAD,Integral,1
-2020,MA,CONCEICAO DO LAGO-ACU,Presencial,Parcial,1
+2020,MA,CONCEICAO DO LAGO ACU,EAD,Integral,1
+2020,MA,CONCEICAO DO LAGO ACU,Presencial,Parcial,1
 2020,MA,COROATA,EAD,Integral,5
 2020,MA,COROATA,Presencial,Integral,17
 2020,MA,COROATA,Presencial,Parcial,23
@@ -54929,10 +54929,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MA,NOVA OLINDA DO MARANHAO,EAD,Integral,2
 2020,MA,NOVA OLINDA DO MARANHAO,Presencial,Integral,2
 2020,MA,NOVA OLINDA DO MARANHAO,Presencial,Parcial,5
-2020,MA,"OLHO D""AGUA DAS CUNHAS",EAD,Integral,4
-2020,MA,"OLHO D""AGUA DAS CUNHAS",EAD,Parcial,1
-2020,MA,"OLHO D""AGUA DAS CUNHAS",Presencial,Integral,2
-2020,MA,"OLHO D""AGUA DAS CUNHAS",Presencial,Parcial,5
+2020,MA,OLHO D AGUA DAS CUNHAS,EAD,Integral,4
+2020,MA,OLHO D AGUA DAS CUNHAS,EAD,Parcial,1
+2020,MA,OLHO D AGUA DAS CUNHAS,Presencial,Integral,2
+2020,MA,OLHO D AGUA DAS CUNHAS,Presencial,Parcial,5
 2020,MA,OLINDA NOVA DO MARANHAO,EAD,Integral,1
 2020,MA,OLINDA NOVA DO MARANHAO,Presencial,Integral,1
 2020,MA,OLINDA NOVA DO MARANHAO,Presencial,Parcial,6
@@ -55906,8 +55906,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MG,GUARARA,EAD,Integral,1
 2020,MG,GUARARA,Presencial,Integral,1
 2020,MG,GUARARA,Presencial,Parcial,1
-2020,MG,GUARDA-MOR,Presencial,Integral,3
-2020,MG,GUARDA-MOR,Presencial,Parcial,1
+2020,MG,GUARDA MOR,Presencial,Integral,3
+2020,MG,GUARDA MOR,Presencial,Parcial,1
 2020,MG,GUAXUPE,EAD,Integral,18
 2020,MG,GUAXUPE,Presencial,Integral,21
 2020,MG,GUAXUPE,Presencial,Parcial,3
@@ -55984,9 +55984,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MG,ITABIRA,EAD,Parcial,9
 2020,MG,ITABIRA,Presencial,Integral,49
 2020,MG,ITABIRA,Presencial,Parcial,7
-2020,MG,ITABIRINHA DE MANTENA,EAD,Integral,2
-2020,MG,ITABIRINHA DE MANTENA,Presencial,Integral,4
-2020,MG,ITABIRINHA DE MANTENA,Presencial,Parcial,2
+2020,MG,ITABIRINHA,EAD,Integral,2
+2020,MG,ITABIRINHA,Presencial,Integral,4
+2020,MG,ITABIRINHA,Presencial,Parcial,2
 2020,MG,ITABIRITO,EAD,Integral,13
 2020,MG,ITABIRITO,EAD,Parcial,2
 2020,MG,ITABIRITO,Presencial,Integral,28
@@ -56413,10 +56413,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MG,OLARIA,EAD,Integral,2
 2020,MG,OLARIA,Presencial,Integral,1
 2020,MG,OLARIA,Presencial,Parcial,1
-2020,MG,OLHOS-D AGUA,EAD,Integral,1
-2020,MG,OLHOS-D AGUA,EAD,Parcial,1
-2020,MG,OLHOS-D AGUA,Presencial,Integral,2
-2020,MG,OLHOS-D AGUA,Presencial,Parcial,3
+2020,MG,OLHOS D AGUA,EAD,Integral,1
+2020,MG,OLHOS D AGUA,EAD,Parcial,1
+2020,MG,OLHOS D AGUA,Presencial,Integral,2
+2020,MG,OLHOS D AGUA,Presencial,Parcial,3
 2020,MG,OLIMPIO NORONHA,Presencial,Integral,2
 2020,MG,OLIVEIRA,EAD,Integral,6
 2020,MG,OLIVEIRA,EAD,Parcial,2
@@ -56956,9 +56956,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MG,SAO VICENTE DE MINAS,EAD,Integral,5
 2020,MG,SAO VICENTE DE MINAS,Presencial,Integral,4
 2020,MG,SAO VICENTE DE MINAS,Presencial,Parcial,1
-2020,MG,SAPUCAI-MIRIM,EAD,Integral,2
-2020,MG,SAPUCAI-MIRIM,Presencial,Integral,3
-2020,MG,SAPUCAI-MIRIM,Presencial,Parcial,1
+2020,MG,SAPUCAI MIRIM,EAD,Integral,2
+2020,MG,SAPUCAI MIRIM,Presencial,Integral,3
+2020,MG,SAPUCAI MIRIM,Presencial,Parcial,1
 2020,MG,SARDOA,EAD,Integral,1
 2020,MG,SARZEDO,EAD,Integral,15
 2020,MG,SARZEDO,EAD,Parcial,1
@@ -57048,7 +57048,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MG,TOCANTINS,EAD,Integral,3
 2020,MG,TOCANTINS,Presencial,Integral,7
 2020,MG,TOCANTINS,Presencial,Parcial,1
-2020,MG,TOCOS DO MOGI,Presencial,Integral,2
+2020,MG,TOCOS DO MOJI,Presencial,Integral,2
 2020,MG,TOLEDO,EAD,Integral,3
 2020,MG,TOLEDO,EAD,Parcial,1
 2020,MG,TOLEDO,Presencial,Integral,1
@@ -57184,7 +57184,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MS,BATAGUASSU,EAD,Parcial,1
 2020,MS,BATAGUASSU,Presencial,Integral,6
 2020,MS,BATAGUASSU,Presencial,Parcial,2
-2020,MS,BATAIPORA,EAD,Integral,1
+2020,MS,BATAYPORA,EAD,Integral,1
 2020,MS,BELA VISTA,EAD,Integral,2
 2020,MS,BELA VISTA,EAD,Parcial,2
 2020,MS,BELA VISTA,Presencial,Integral,2
@@ -57401,14 +57401,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MT,COMODORO,Presencial,Parcial,3
 2020,MT,CONFRESA,EAD,Integral,2
 2020,MT,CONFRESA,Presencial,Integral,1
-2020,MT,"CONQUISTA D""OESTE",EAD,Integral,1
+2020,MT,CONQUISTA D OESTE,EAD,Integral,1
 2020,MT,COTRIGUACU,EAD,Integral,3
 2020,MT,CUIABA,EAD,Integral,215
 2020,MT,CUIABA,EAD,Parcial,2
 2020,MT,CUIABA,Presencial,Integral,158
 2020,MT,CUIABA,Presencial,Parcial,13
-2020,MT,CUVERLANDIA,Presencial,Integral,3
-2020,MT,CUVERLANDIA,Presencial,Parcial,3
+2020,MT,CURVELANDIA,Presencial,Integral,3
+2020,MT,CURVELANDIA,Presencial,Parcial,3
 2020,MT,DENISE,EAD,Integral,1
 2020,MT,DENISE,Presencial,Integral,4
 2020,MT,DIAMANTINO,EAD,Integral,3
@@ -57419,8 +57419,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MT,GAUCHA DO NORTE,Presencial,Integral,1
 2020,MT,GENERAL CARNEIRO,Presencial,Integral,1
 2020,MT,GENERAL CARNEIRO,Presencial,Parcial,1
-2020,MT,"GLORIA D""OESTE",Presencial,Integral,1
-2020,MT,"GLORIA D""OESTE",Presencial,Parcial,2
+2020,MT,GLORIA D OESTE,Presencial,Integral,1
+2020,MT,GLORIA D OESTE,Presencial,Parcial,2
 2020,MT,GUARANTA DO NORTE,EAD,Integral,1
 2020,MT,GUARANTA DO NORTE,Presencial,Integral,1
 2020,MT,GUARANTA DO NORTE,Presencial,Parcial,1
@@ -57451,15 +57451,15 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,MT,JUSCIMEIRA,EAD,Integral,4
 2020,MT,JUSCIMEIRA,Presencial,Integral,3
 2020,MT,JUSCIMEIRA,Presencial,Parcial,1
-2020,MT,"LAMBARI D""OESTE",Presencial,Parcial,1
+2020,MT,LAMBARI D OESTE,Presencial,Parcial,1
 2020,MT,LUCAS DO RIO VERDE,EAD,Integral,20
 2020,MT,LUCAS DO RIO VERDE,EAD,Parcial,6
 2020,MT,LUCAS DO RIO VERDE,Presencial,Integral,59
 2020,MT,LUCAS DO RIO VERDE,Presencial,Parcial,1
 2020,MT,MATUPA,EAD,Integral,1
-2020,MT,"MIRASSOL D""OESTE",EAD,Integral,5
-2020,MT,"MIRASSOL D""OESTE",Presencial,Integral,6
-2020,MT,"MIRASSOL D""OESTE",Presencial,Parcial,5
+2020,MT,MIRASSOL D OESTE,EAD,Integral,5
+2020,MT,MIRASSOL D OESTE,Presencial,Integral,6
+2020,MT,MIRASSOL D OESTE,Presencial,Parcial,5
 2020,MT,NOBRES,EAD,Integral,3
 2020,MT,NORTELANDIA,Presencial,Integral,1
 2020,MT,NOSSA SENHORA DO LIVRAMENTO,Presencial,Integral,2
@@ -57716,13 +57716,13 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PA,GURUPA,EAD,Integral,1
 2020,PA,GURUPA,Presencial,Integral,1
 2020,PA,GURUPA,Presencial,Parcial,1
-2020,PA,IGARAPE-ACU,EAD,Integral,18
-2020,PA,IGARAPE-ACU,EAD,Parcial,2
-2020,PA,IGARAPE-ACU,Presencial,Integral,3
-2020,PA,IGARAPE-ACU,Presencial,Parcial,1
-2020,PA,IGARAPE-MIRI,EAD,Integral,24
-2020,PA,IGARAPE-MIRI,Presencial,Integral,4
-2020,PA,IGARAPE-MIRI,Presencial,Parcial,7
+2020,PA,IGARAPE ACU,EAD,Integral,18
+2020,PA,IGARAPE ACU,EAD,Parcial,2
+2020,PA,IGARAPE ACU,Presencial,Integral,3
+2020,PA,IGARAPE ACU,Presencial,Parcial,1
+2020,PA,IGARAPE MIRI,EAD,Integral,24
+2020,PA,IGARAPE MIRI,Presencial,Integral,4
+2020,PA,IGARAPE MIRI,Presencial,Parcial,7
 2020,PA,INHANGAPI,EAD,Integral,3
 2020,PA,INHANGAPI,Presencial,Integral,1
 2020,PA,IPIXUNA DO PARA,EAD,Integral,5
@@ -57816,8 +57816,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PA,PARAUAPEBAS,EAD,Parcial,6
 2020,PA,PARAUAPEBAS,Presencial,Integral,20
 2020,PA,PARAUAPEBAS,Presencial,Parcial,11
-2020,PA,"PAU D""ARCO",EAD,Integral,2
-2020,PA,PEIXE-BOI,EAD,Integral,3
+2020,PA,PAU D ARCO,EAD,Integral,2
+2020,PA,PEIXE BOI,EAD,Integral,3
 2020,PA,PICARRA,EAD,Integral,1
 2020,PA,PLACAS,Presencial,Integral,2
 2020,PA,PONTA DE PEDRAS,EAD,Integral,19
@@ -57911,8 +57911,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PA,TERRA SANTA,EAD,Integral,1
 2020,PA,TERRA SANTA,Presencial,Integral,2
 2020,PA,TERRA SANTA,Presencial,Parcial,2
-2020,PA,TOME-ACU,EAD,Integral,32
-2020,PA,TOME-ACU,Presencial,Integral,3
+2020,PA,TOME ACU,EAD,Integral,32
+2020,PA,TOME ACU,Presencial,Integral,3
 2020,PA,TRACUATEUA,EAD,Integral,1
 2020,PA,TRACUATEUA,Presencial,Integral,1
 2020,PA,TRACUATEUA,Presencial,Parcial,2
@@ -58048,8 +58048,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PB,CAMPINA GRANDE,EAD,Parcial,2
 2020,PB,CAMPINA GRANDE,Presencial,Integral,109
 2020,PB,CAMPINA GRANDE,Presencial,Parcial,44
-2020,PB,CAMPO DE SANTANA,EAD,Integral,2
-2020,PB,CAMPO DE SANTANA,Presencial,Parcial,1
 2020,PB,CAPIM,EAD,Integral,1
 2020,PB,CAPIM,Presencial,Integral,2
 2020,PB,CAPIM,Presencial,Parcial,1
@@ -58179,8 +58177,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PB,LUCENA,EAD,Integral,3
 2020,PB,LUCENA,Presencial,Integral,2
 2020,PB,LUCENA,Presencial,Parcial,1
-2020,PB,"MAE D""AGUA",Presencial,Integral,1
-2020,PB,"MAE D""AGUA",Presencial,Parcial,1
+2020,PB,MAE D AGUA,Presencial,Integral,1
+2020,PB,MAE D AGUA,Presencial,Parcial,1
 2020,PB,MALTA,EAD,Integral,1
 2020,PB,MALTA,Presencial,Integral,1
 2020,PB,MAMANGUAPE,EAD,Integral,8
@@ -58228,8 +58226,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PB,NOVA PALMEIRA,EAD,Integral,1
 2020,PB,NOVA PALMEIRA,Presencial,Integral,1
 2020,PB,NOVA PALMEIRA,Presencial,Parcial,1
-2020,PB,"OLHO D""AGUA",EAD,Integral,3
-2020,PB,"OLHO D""AGUA",Presencial,Integral,1
+2020,PB,OLHO D AGUA,EAD,Integral,3
+2020,PB,OLHO D AGUA,Presencial,Integral,1
 2020,PB,OLIVEDOS,Presencial,Integral,2
 2020,PB,OURO VELHO,Presencial,Integral,1
 2020,PB,OURO VELHO,Presencial,Parcial,1
@@ -58320,12 +58318,12 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PB,SANTAREM,EAD,Integral,1
 2020,PB,SANTAREM,Presencial,Parcial,2
 2020,PB,SANTO ANDRE,Presencial,Integral,1
+2020,PB,SAO BENTINHO,EAD,Integral,1
+2020,PB,SAO BENTINHO,EAD,Parcial,1
 2020,PB,SAO BENTO,EAD,Integral,3
 2020,PB,SAO BENTO,EAD,Parcial,1
 2020,PB,SAO BENTO,Presencial,Integral,6
 2020,PB,SAO BENTO,Presencial,Parcial,11
-2020,PB,SAO BENTO DE POMBAL,EAD,Integral,1
-2020,PB,SAO BENTO DE POMBAL,EAD,Parcial,1
 2020,PB,SAO DOMINGOS DE POMBAL,Presencial,Parcial,1
 2020,PB,SAO DOMINGOS DO CARIRI,Presencial,Integral,1
 2020,PB,SAO FRANCISCO,Presencial,Parcial,1
@@ -58389,6 +58387,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PB,SOUSA,Presencial,Parcial,13
 2020,PB,SUME,EAD,Integral,1
 2020,PB,SUME,Presencial,Parcial,2
+2020,PB,TACIMA,EAD,Integral,2
+2020,PB,TACIMA,Presencial,Parcial,1
 2020,PB,TAPEROA,EAD,Integral,2
 2020,PB,TAPEROA,Presencial,Integral,2
 2020,PB,TAPEROA,Presencial,Parcial,3
@@ -58465,9 +58465,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PE,BELEM DE MARIA,EAD,Integral,3
 2020,PE,BELEM DE MARIA,Presencial,Integral,3
 2020,PE,BELEM DE MARIA,Presencial,Parcial,2
-2020,PE,BELEM DE SAO FRANCISCO,EAD,Integral,2
-2020,PE,BELEM DE SAO FRANCISCO,Presencial,Integral,8
-2020,PE,BELEM DE SAO FRANCISCO,Presencial,Parcial,2
+2020,PE,BELEM DO SAO FRANCISCO,EAD,Integral,2
+2020,PE,BELEM DO SAO FRANCISCO,Presencial,Integral,8
+2020,PE,BELEM DO SAO FRANCISCO,Presencial,Parcial,2
 2020,PE,BELO JARDIM,EAD,Integral,9
 2020,PE,BELO JARDIM,Presencial,Integral,3
 2020,PE,BELO JARDIM,Presencial,Parcial,19
@@ -58629,6 +58629,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PE,IGUARACI,EAD,Integral,2
 2020,PE,IGUARACI,Presencial,Integral,1
 2020,PE,IGUARACI,Presencial,Parcial,2
+2020,PE,ILHA DE ITAMARACA,EAD,Integral,2
+2020,PE,ILHA DE ITAMARACA,Presencial,Integral,3
+2020,PE,ILHA DE ITAMARACA,Presencial,Parcial,2
 2020,PE,INAJA,EAD,Integral,1
 2020,PE,INAJA,Presencial,Integral,1
 2020,PE,INGAZEIRA,Presencial,Integral,2
@@ -58641,9 +58644,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PE,IPUBI,Presencial,Parcial,4
 2020,PE,ITACURUBA,Presencial,Integral,3
 2020,PE,ITAIBA,Presencial,Integral,2
-2020,PE,ITAMARACA,EAD,Integral,2
-2020,PE,ITAMARACA,Presencial,Integral,3
-2020,PE,ITAMARACA,Presencial,Parcial,2
 2020,PE,ITAMBE,EAD,Integral,3
 2020,PE,ITAMBE,Presencial,Integral,10
 2020,PE,ITAMBE,Presencial,Parcial,1
@@ -58675,12 +58675,12 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PE,JUREMA,EAD,Integral,1
 2020,PE,JUREMA,Presencial,Integral,1
 2020,PE,JUREMA,Presencial,Parcial,1
+2020,PE,LAGOA DE ITAENGA,EAD,Integral,6
+2020,PE,LAGOA DE ITAENGA,Presencial,Integral,11
+2020,PE,LAGOA DE ITAENGA,Presencial,Parcial,6
 2020,PE,LAGOA DO CARRO,EAD,Integral,11
 2020,PE,LAGOA DO CARRO,Presencial,Integral,8
 2020,PE,LAGOA DO CARRO,Presencial,Parcial,5
-2020,PE,LAGOA DO ITAENGA,EAD,Integral,6
-2020,PE,LAGOA DO ITAENGA,Presencial,Integral,11
-2020,PE,LAGOA DO ITAENGA,Presencial,Parcial,6
 2020,PE,LAGOA DO OURO,EAD,Integral,2
 2020,PE,LAGOA DO OURO,Presencial,Integral,2
 2020,PE,LAGOA DOS GATOS,EAD,Integral,5
@@ -59368,7 +59368,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PR,BARRACAO,EAD,Parcial,2
 2020,PR,BARRACAO,Presencial,Integral,1
 2020,PR,BARRACAO,Presencial,Parcial,4
-2020,PR,BELA VISTA DO CAROBA,EAD,Integral,1
+2020,PR,BELA VISTA DA CAROBA,EAD,Integral,1
 2020,PR,BELA VISTA DO PARAISO,EAD,Integral,2
 2020,PR,BELA VISTA DO PARAISO,Presencial,Integral,3
 2020,PR,BITURUNA,EAD,Integral,6
@@ -59538,7 +59538,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PR,CURIUVA,EAD,Parcial,2
 2020,PR,CURIUVA,Presencial,Integral,6
 2020,PR,CURIUVA,Presencial,Parcial,3
-2020,PR,"DIAMANTE D""OESTE",Presencial,Integral,2
+2020,PR,DIAMANTE D OESTE,Presencial,Integral,2
 2020,PR,DIAMANTE DO NORTE,EAD,Integral,2
 2020,PR,DIAMANTE DO NORTE,Presencial,Integral,4
 2020,PR,DIAMANTE DO NORTE,Presencial,Parcial,2
@@ -59688,9 +59688,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PR,ITAMBE,EAD,Integral,3
 2020,PR,ITAMBE,Presencial,Integral,2
 2020,PR,ITAMBE,Presencial,Parcial,5
-2020,PR,"ITAPEJARA D""OESTE",EAD,Integral,2
-2020,PR,"ITAPEJARA D""OESTE",Presencial,Integral,2
-2020,PR,"ITAPEJARA D""OESTE",Presencial,Parcial,1
+2020,PR,ITAPEJARA D OESTE,EAD,Integral,2
+2020,PR,ITAPEJARA D OESTE,Presencial,Integral,2
+2020,PR,ITAPEJARA D OESTE,Presencial,Parcial,1
 2020,PR,ITAPERUCU,EAD,Integral,1
 2020,PR,ITAPERUCU,Presencial,Integral,1
 2020,PR,ITAPERUCU,Presencial,Parcial,2
@@ -59946,8 +59946,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PR,PEROBAL,Presencial,Integral,3
 2020,PR,PEROLA,EAD,Integral,2
 2020,PR,PEROLA,Presencial,Integral,8
-2020,PR,"PEROLA D""OESTE",EAD,Parcial,1
-2020,PR,"PEROLA D""OESTE",Presencial,Integral,3
+2020,PR,PEROLA D OESTE,EAD,Parcial,1
+2020,PR,PEROLA D OESTE,Presencial,Integral,3
 2020,PR,PIEN,EAD,Integral,2
 2020,PR,PIEN,EAD,Parcial,5
 2020,PR,PINHAIS,EAD,Integral,55
@@ -60149,10 +60149,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,PR,SAO JOAO DO TRIUNFO,EAD,Parcial,1
 2020,PR,SAO JOAO DO TRIUNFO,Presencial,Integral,2
 2020,PR,SAO JOAO DO TRIUNFO,Presencial,Parcial,2
-2020,PR,"SAO JORGE D""OESTE",EAD,Integral,2
-2020,PR,"SAO JORGE D""OESTE",EAD,Parcial,1
-2020,PR,"SAO JORGE D""OESTE",Presencial,Integral,3
-2020,PR,"SAO JORGE D""OESTE",Presencial,Parcial,2
+2020,PR,SAO JORGE D OESTE,EAD,Integral,2
+2020,PR,SAO JORGE D OESTE,EAD,Parcial,1
+2020,PR,SAO JORGE D OESTE,Presencial,Integral,3
+2020,PR,SAO JORGE D OESTE,Presencial,Parcial,2
 2020,PR,SAO JORGE DO IVAI,EAD,Integral,1
 2020,PR,SAO JORGE DO IVAI,Presencial,Integral,1
 2020,PR,SAO JORGE DO IVAI,Presencial,Parcial,1
@@ -60447,9 +60447,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RJ,PARAIBA DO SUL,EAD,Parcial,2
 2020,RJ,PARAIBA DO SUL,Presencial,Integral,13
 2020,RJ,PARAIBA DO SUL,Presencial,Parcial,5
-2020,RJ,PARATI,EAD,Integral,3
-2020,RJ,PARATI,Presencial,Integral,7
-2020,RJ,PARATI,Presencial,Parcial,1
+2020,RJ,PARATY,EAD,Integral,3
+2020,RJ,PARATY,Presencial,Integral,7
+2020,RJ,PARATY,Presencial,Parcial,1
 2020,RJ,PATY DO ALFERES,EAD,Integral,10
 2020,RJ,PATY DO ALFERES,Presencial,Integral,21
 2020,RJ,PATY DO ALFERES,Presencial,Parcial,1
@@ -60548,8 +60548,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RJ,TERESOPOLIS,EAD,Integral,24
 2020,RJ,TERESOPOLIS,Presencial,Integral,70
 2020,RJ,TERESOPOLIS,Presencial,Parcial,2
-2020,RJ,TRAJANO DE MORAIS,EAD,Integral,1
-2020,RJ,TRAJANO DE MORAIS,Presencial,Integral,2
+2020,RJ,TRAJANO DE MORAES,EAD,Integral,1
+2020,RJ,TRAJANO DE MORAES,Presencial,Integral,2
 2020,RJ,TRES RIOS,EAD,Integral,25
 2020,RJ,TRES RIOS,EAD,Parcial,2
 2020,RJ,TRES RIOS,Presencial,Integral,20
@@ -60557,7 +60557,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RJ,VALENCA,EAD,Integral,36
 2020,RJ,VALENCA,Presencial,Integral,54
 2020,RJ,VALENCA,Presencial,Parcial,1
-2020,RJ,VARRE-SAI,Presencial,Integral,1
+2020,RJ,VARRE SAI,Presencial,Integral,1
 2020,RJ,VASSOURAS,EAD,Integral,4
 2020,RJ,VASSOURAS,Presencial,Integral,17
 2020,RJ,VASSOURAS,Presencial,Parcial,2
@@ -60619,9 +60619,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RN,CARAUBAS,Presencial,Integral,4
 2020,RN,CARAUBAS,Presencial,Parcial,1
 2020,RN,CARNAUBAIS,EAD,Integral,1
-2020,RN,CEARA-MIRIM,EAD,Integral,12
-2020,RN,CEARA-MIRIM,Presencial,Integral,15
-2020,RN,CEARA-MIRIM,Presencial,Parcial,4
+2020,RN,CEARA MIRIM,EAD,Integral,12
+2020,RN,CEARA MIRIM,Presencial,Integral,15
+2020,RN,CEARA MIRIM,Presencial,Parcial,4
 2020,RN,CERRO CORA,EAD,Integral,3
 2020,RN,CERRO CORA,Presencial,Integral,1
 2020,RN,CORONEL EZEQUIEL,EAD,Integral,2
@@ -60655,9 +60655,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RN,GOIANINHA,EAD,Parcial,1
 2020,RN,GOIANINHA,Presencial,Integral,6
 2020,RN,GOIANINHA,Presencial,Parcial,2
-2020,RN,GOVERNADOR DIX-SEPT ROSADO,EAD,Integral,3
-2020,RN,GOVERNADOR DIX-SEPT ROSADO,EAD,Parcial,1
-2020,RN,GOVERNADOR DIX-SEPT ROSADO,Presencial,Integral,1
+2020,RN,GOVERNADOR DIX SEPT ROSADO,EAD,Integral,3
+2020,RN,GOVERNADOR DIX SEPT ROSADO,EAD,Parcial,1
+2020,RN,GOVERNADOR DIX SEPT ROSADO,Presencial,Integral,1
 2020,RN,GROSSOS,EAD,Integral,2
 2020,RN,GUAMARE,EAD,Integral,2
 2020,RN,GUAMARE,EAD,Parcial,1
@@ -60693,8 +60693,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RN,JUCURUTU,EAD,Integral,7
 2020,RN,JUCURUTU,Presencial,Integral,5
 2020,RN,JUNDIA,Presencial,Integral,2
-2020,RN,"LAGOA D""ANTA",EAD,Integral,3
-2020,RN,"LAGOA D""ANTA",Presencial,Integral,2
+2020,RN,LAGOA D ANTA,EAD,Integral,3
+2020,RN,LAGOA D ANTA,Presencial,Integral,2
 2020,RN,LAGOA DE PEDRAS,EAD,Integral,1
 2020,RN,LAGOA DE PEDRAS,Presencial,Integral,1
 2020,RN,LAGOA DE VELHOS,EAD,Integral,4
@@ -60740,10 +60740,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RN,NOVA CRUZ,EAD,Parcial,1
 2020,RN,NOVA CRUZ,Presencial,Integral,6
 2020,RN,NOVA CRUZ,Presencial,Parcial,1
-2020,RN,"OLHO-D""AGUA DO BORGES",EAD,Integral,1
-2020,RN,"OLHO-D""AGUA DO BORGES",EAD,Parcial,1
-2020,RN,"OLHO-D""AGUA DO BORGES",Presencial,Integral,1
-2020,RN,"OLHO-D""AGUA DO BORGES",Presencial,Parcial,1
+2020,RN,OLHO D AGUA DO BORGES,EAD,Integral,1
+2020,RN,OLHO D AGUA DO BORGES,EAD,Parcial,1
+2020,RN,OLHO D AGUA DO BORGES,Presencial,Integral,1
+2020,RN,OLHO D AGUA DO BORGES,Presencial,Parcial,1
 2020,RN,OURO BRANCO,EAD,Integral,1
 2020,RN,OURO BRANCO,Presencial,Integral,3
 2020,RN,OURO BRANCO,Presencial,Parcial,2
@@ -60824,8 +60824,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RN,SAO MIGUEL,EAD,Integral,1
 2020,RN,SAO MIGUEL,Presencial,Integral,12
 2020,RN,SAO MIGUEL,Presencial,Parcial,15
-2020,RN,SAO MIGUEL DE TOUROS,EAD,Integral,1
-2020,RN,SAO MIGUEL DE TOUROS,Presencial,Integral,1
+2020,RN,SAO MIGUEL DO GOSTOSO,EAD,Integral,1
+2020,RN,SAO MIGUEL DO GOSTOSO,Presencial,Integral,1
 2020,RN,SAO PAULO DO POTENGI,EAD,Integral,3
 2020,RN,SAO PAULO DO POTENGI,Presencial,Integral,8
 2020,RN,SAO PEDRO,EAD,Integral,2
@@ -60872,8 +60872,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RN,UPANEMA,Presencial,Integral,2
 2020,RN,UPANEMA,Presencial,Parcial,1
 2020,RN,VARZEA,EAD,Integral,2
-2020,RN,VENHA-VER,EAD,Integral,1
-2020,RN,VENHA-VER,Presencial,Parcial,7
+2020,RN,VENHA VER,EAD,Integral,1
+2020,RN,VENHA VER,Presencial,Parcial,7
 2020,RN,VERA CRUZ,EAD,Integral,4
 2020,RN,VERA CRUZ,Presencial,Integral,2
 2020,RN,VICOSA,Presencial,Integral,1
@@ -60925,16 +60925,16 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RO,CUJUBIM,EAD,Parcial,1
 2020,RO,CUJUBIM,Presencial,Integral,1
 2020,RO,CUJUBIM,Presencial,Parcial,2
-2020,RO,"ESPIGAO D""OESTE",EAD,Integral,12
-2020,RO,"ESPIGAO D""OESTE",EAD,Parcial,1
-2020,RO,"ESPIGAO D""OESTE",Presencial,Integral,14
-2020,RO,"ESPIGAO D""OESTE",Presencial,Parcial,27
+2020,RO,ESPIGAO D OESTE,EAD,Integral,12
+2020,RO,ESPIGAO D OESTE,EAD,Parcial,1
+2020,RO,ESPIGAO D OESTE,Presencial,Integral,14
+2020,RO,ESPIGAO D OESTE,Presencial,Parcial,27
 2020,RO,GOVERNADOR JORGE TEIXEIRA,EAD,Integral,4
 2020,RO,GOVERNADOR JORGE TEIXEIRA,Presencial,Parcial,1
-2020,RO,GUAJARA-MIRIM,EAD,Integral,15
-2020,RO,GUAJARA-MIRIM,EAD,Parcial,1
-2020,RO,GUAJARA-MIRIM,Presencial,Integral,10
-2020,RO,GUAJARA-MIRIM,Presencial,Parcial,4
+2020,RO,GUAJARA MIRIM,EAD,Integral,15
+2020,RO,GUAJARA MIRIM,EAD,Parcial,1
+2020,RO,GUAJARA MIRIM,Presencial,Integral,10
+2020,RO,GUAJARA MIRIM,Presencial,Parcial,4
 2020,RO,ITAPUA DO OESTE,EAD,Integral,2
 2020,RO,ITAPUA DO OESTE,EAD,Parcial,1
 2020,RO,ITAPUA DO OESTE,Presencial,Integral,5
@@ -60942,13 +60942,13 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RO,JARU,EAD,Integral,13
 2020,RO,JARU,Presencial,Integral,32
 2020,RO,JARU,Presencial,Parcial,12
-2020,RO,JI-PARANA,EAD,Integral,93
-2020,RO,JI-PARANA,EAD,Parcial,6
-2020,RO,JI-PARANA,Presencial,Integral,205
-2020,RO,JI-PARANA,Presencial,Parcial,84
-2020,RO,"MACHADINHO D""OESTE",EAD,Integral,11
-2020,RO,"MACHADINHO D""OESTE",Presencial,Integral,9
-2020,RO,"MACHADINHO D""OESTE",Presencial,Parcial,5
+2020,RO,JI PARANA,EAD,Integral,93
+2020,RO,JI PARANA,EAD,Parcial,6
+2020,RO,JI PARANA,Presencial,Integral,205
+2020,RO,JI PARANA,Presencial,Parcial,84
+2020,RO,MACHADINHO D OESTE,EAD,Integral,11
+2020,RO,MACHADINHO D OESTE,Presencial,Integral,9
+2020,RO,MACHADINHO D OESTE,Presencial,Parcial,5
 2020,RO,MINISTRO ANDREAZZA,EAD,Integral,4
 2020,RO,MINISTRO ANDREAZZA,Presencial,Integral,8
 2020,RO,MINISTRO ANDREAZZA,Presencial,Parcial,4
@@ -60997,10 +60997,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RO,ROLIM DE MOURA,EAD,Parcial,2
 2020,RO,ROLIM DE MOURA,Presencial,Integral,48
 2020,RO,ROLIM DE MOURA,Presencial,Parcial,76
-2020,RO,"SANTA LUZIA D""OESTE",EAD,Integral,1
-2020,RO,"SANTA LUZIA D""OESTE",EAD,Parcial,1
-2020,RO,"SANTA LUZIA D""OESTE",Presencial,Integral,5
-2020,RO,"SANTA LUZIA D""OESTE",Presencial,Parcial,10
+2020,RO,SANTA LUZIA D OESTE,EAD,Integral,1
+2020,RO,SANTA LUZIA D OESTE,EAD,Parcial,1
+2020,RO,SANTA LUZIA D OESTE,Presencial,Integral,5
+2020,RO,SANTA LUZIA D OESTE,Presencial,Parcial,10
 2020,RO,SAO FELIPE D OESTE,EAD,Integral,1
 2020,RO,SAO FELIPE D OESTE,Presencial,Integral,3
 2020,RO,SAO FELIPE D OESTE,Presencial,Parcial,4
@@ -61307,9 +61307,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RS,CHARQUEADAS,Presencial,Parcial,3
 2020,RS,CHARRUA,Presencial,Integral,1
 2020,RS,CHARRUA,Presencial,Parcial,7
-2020,RS,CHIAPETA,EAD,Integral,1
-2020,RS,CHIAPETA,Presencial,Integral,1
-2020,RS,CHIAPETA,Presencial,Parcial,2
+2020,RS,CHIAPETTA,EAD,Integral,1
+2020,RS,CHIAPETTA,Presencial,Integral,1
+2020,RS,CHIAPETTA,Presencial,Parcial,2
 2020,RS,CHUVISCA,EAD,Integral,17
 2020,RS,CHUVISCA,Presencial,Integral,2
 2020,RS,CIDREIRA,EAD,Integral,5
@@ -61385,11 +61385,11 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RS,ENCRUZILHADA DO SUL,EAD,Parcial,1
 2020,RS,ENCRUZILHADA DO SUL,Presencial,Integral,9
 2020,RS,ENCRUZILHADA DO SUL,Presencial,Parcial,3
+2020,RS,ENTRE IJUIS,EAD,Integral,2
+2020,RS,ENTRE IJUIS,Presencial,Integral,4
+2020,RS,ENTRE IJUIS,Presencial,Parcial,1
 2020,RS,ENTRE RIOS DO SUL,EAD,Integral,1
 2020,RS,ENTRE RIOS DO SUL,Presencial,Parcial,2
-2020,RS,ENTRE-IJUIS,EAD,Integral,2
-2020,RS,ENTRE-IJUIS,Presencial,Integral,4
-2020,RS,ENTRE-IJUIS,Presencial,Parcial,1
 2020,RS,EREBANGO,EAD,Integral,2
 2020,RS,ERECHIM,EAD,Integral,24
 2020,RS,ERECHIM,EAD,Parcial,2
@@ -61651,9 +61651,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RS,MUITOS CAPOES,Presencial,Parcial,1
 2020,RS,MULITERNO,Presencial,Integral,1
 2020,RS,MULITERNO,Presencial,Parcial,2
-2020,RS,NAO-ME-TOQUE,EAD,Integral,2
-2020,RS,NAO-ME-TOQUE,Presencial,Integral,9
-2020,RS,NAO-ME-TOQUE,Presencial,Parcial,16
+2020,RS,NAO ME TOQUE,EAD,Integral,2
+2020,RS,NAO ME TOQUE,Presencial,Integral,9
+2020,RS,NAO ME TOQUE,Presencial,Parcial,16
 2020,RS,NONOAI,EAD,Integral,2
 2020,RS,NONOAI,EAD,Parcial,1
 2020,RS,NONOAI,Presencial,Parcial,3
@@ -61839,6 +61839,10 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RS,SANANDUVA,EAD,Integral,1
 2020,RS,SANANDUVA,Presencial,Integral,7
 2020,RS,SANANDUVA,Presencial,Parcial,22
+2020,RS,SANT ANA DO LIVRAMENTO,EAD,Integral,23
+2020,RS,SANT ANA DO LIVRAMENTO,EAD,Parcial,16
+2020,RS,SANT ANA DO LIVRAMENTO,Presencial,Integral,26
+2020,RS,SANT ANA DO LIVRAMENTO,Presencial,Parcial,2
 2020,RS,SANTA BARBARA DO SUL,EAD,Parcial,1
 2020,RS,SANTA BARBARA DO SUL,Presencial,Integral,5
 2020,RS,SANTA CECILIA DO SUL,Presencial,Integral,2
@@ -61862,10 +61866,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RS,SANTA VITORIA DO PALMAR,EAD,Parcial,1
 2020,RS,SANTA VITORIA DO PALMAR,Presencial,Integral,3
 2020,RS,SANTANA DA BOA VISTA,EAD,Parcial,1
-2020,RS,SANTANA DO LIVRAMENTO,EAD,Integral,23
-2020,RS,SANTANA DO LIVRAMENTO,EAD,Parcial,16
-2020,RS,SANTANA DO LIVRAMENTO,Presencial,Integral,26
-2020,RS,SANTANA DO LIVRAMENTO,Presencial,Parcial,2
 2020,RS,SANTIAGO,EAD,Integral,30
 2020,RS,SANTIAGO,EAD,Parcial,2
 2020,RS,SANTIAGO,Presencial,Integral,27
@@ -62158,8 +62158,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,RS,VISTA GAUCHA,Presencial,Integral,1
 2020,RS,VITORIA DAS MISSOES,Presencial,Integral,2
 2020,RS,VITORIA DAS MISSOES,Presencial,Parcial,2
-2020,RS,XANGRI-LA,EAD,Integral,6
-2020,RS,XANGRI-LA,Presencial,Integral,1
+2020,RS,XANGRI LA,EAD,Integral,6
+2020,RS,XANGRI LA,Presencial,Integral,1
 2020,SC,ABDON BATISTA,EAD,Integral,2
 2020,SC,ABDON BATISTA,Presencial,Integral,1
 2020,SC,ABELARDO LUZ,EAD,Integral,1
@@ -62213,6 +62213,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SC,BALNEARIO GAIVOTA,EAD,Parcial,3
 2020,SC,BALNEARIO GAIVOTA,Presencial,Integral,5
 2020,SC,BALNEARIO GAIVOTA,Presencial,Parcial,1
+2020,SC,BALNEARIO PICARRAS,EAD,Integral,10
+2020,SC,BALNEARIO PICARRAS,EAD,Parcial,1
+2020,SC,BALNEARIO PICARRAS,Presencial,Integral,10
 2020,SC,BALNEARIO RINCAO,EAD,Integral,2
 2020,SC,BALNEARIO RINCAO,EAD,Parcial,1
 2020,SC,BALNEARIO RINCAO,Presencial,Integral,5
@@ -62391,9 +62394,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SC,GUARUJA DO SUL,Presencial,Parcial,1
 2020,SC,GUATAMBU,EAD,Integral,1
 2020,SC,GUATAMBU,Presencial,Parcial,2
-2020,SC,"HERVAL D""OESTE",EAD,Integral,6
-2020,SC,"HERVAL D""OESTE",Presencial,Integral,9
-2020,SC,"HERVAL D""OESTE",Presencial,Parcial,5
+2020,SC,HERVAL D OESTE,EAD,Integral,6
+2020,SC,HERVAL D OESTE,Presencial,Integral,9
+2020,SC,HERVAL D OESTE,Presencial,Parcial,5
 2020,SC,IBIAM,EAD,Integral,3
 2020,SC,IBIAM,Presencial,Integral,1
 2020,SC,IBICARE,Presencial,Integral,2
@@ -62581,9 +62584,6 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SC,PESCARIA BRAVA,EAD,Integral,9
 2020,SC,PESCARIA BRAVA,Presencial,Integral,8
 2020,SC,PESCARIA BRAVA,Presencial,Parcial,2
-2020,SC,PICARRAS,EAD,Integral,10
-2020,SC,PICARRAS,EAD,Parcial,1
-2020,SC,PICARRAS,Presencial,Integral,10
 2020,SC,PINHALZINHO,Presencial,Integral,11
 2020,SC,PINHALZINHO,Presencial,Parcial,7
 2020,SC,PINHEIRO PRETO,EAD,Parcial,1
@@ -62611,7 +62611,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SC,PRAIA GRANDE,EAD,Parcial,1
 2020,SC,PRAIA GRANDE,Presencial,Integral,2
 2020,SC,PRAIA GRANDE,Presencial,Parcial,1
-2020,SC,PRESIDENTE CASTELO BRANCO,EAD,Integral,2
+2020,SC,PRESIDENTE CASTELLO BRANCO,EAD,Integral,2
 2020,SC,PRESIDENTE GETULIO,EAD,Integral,3
 2020,SC,PRESIDENTE GETULIO,EAD,Parcial,1
 2020,SC,PRINCESA,EAD,Parcial,2
@@ -62861,9 +62861,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SE,ITABAIANINHA,Presencial,Parcial,4
 2020,SE,ITABI,EAD,Integral,2
 2020,SE,ITABI,Presencial,Parcial,2
-2020,SE,"ITAPORANGA D""AJUDA",EAD,Integral,10
-2020,SE,"ITAPORANGA D""AJUDA",Presencial,Integral,4
-2020,SE,"ITAPORANGA D""AJUDA",Presencial,Parcial,4
+2020,SE,ITAPORANGA D AJUDA,EAD,Integral,10
+2020,SE,ITAPORANGA D AJUDA,Presencial,Integral,4
+2020,SE,ITAPORANGA D AJUDA,Presencial,Parcial,4
 2020,SE,JAPARATUBA,EAD,Integral,4
 2020,SE,JAPARATUBA,Presencial,Integral,4
 2020,SE,JAPARATUBA,Presencial,Parcial,1
@@ -63027,7 +63027,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SP,APARECIDA,EAD,Parcial,1
 2020,SP,APARECIDA,Presencial,Integral,15
 2020,SP,APARECIDA,Presencial,Parcial,3
-2020,SP,"APARECIDA D""OESTE",Presencial,Integral,1
+2020,SP,APARECIDA D OESTE,Presencial,Integral,1
 2020,SP,APIAI,EAD,Integral,4
 2020,SP,APIAI,EAD,Parcial,2
 2020,SP,APIAI,Presencial,Integral,6
@@ -63054,8 +63054,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SP,ARARAS,EAD,Integral,10
 2020,SP,ARARAS,Presencial,Integral,70
 2020,SP,ARARAS,Presencial,Parcial,25
-2020,SP,ARCO-IRIS,EAD,Integral,1
-2020,SP,ARCO-IRIS,Presencial,Integral,1
+2020,SP,ARCO IRIS,EAD,Integral,1
+2020,SP,ARCO IRIS,Presencial,Integral,1
 2020,SP,AREALVA,EAD,Integral,2
 2020,SP,AREALVA,Presencial,Integral,5
 2020,SP,AREIAS,Presencial,Integral,1
@@ -63136,9 +63136,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SP,BIRIGUI,EAD,Integral,17
 2020,SP,BIRIGUI,Presencial,Integral,56
 2020,SP,BIRIGUI,Presencial,Parcial,4
-2020,SP,BIRITIBA-MIRIM,EAD,Integral,19
-2020,SP,BIRITIBA-MIRIM,Presencial,Integral,20
-2020,SP,BIRITIBA-MIRIM,Presencial,Parcial,1
+2020,SP,BIRITIBA MIRIM,EAD,Integral,19
+2020,SP,BIRITIBA MIRIM,Presencial,Integral,20
+2020,SP,BIRITIBA MIRIM,Presencial,Parcial,1
 2020,SP,BOA ESPERANCA DO SUL,EAD,Parcial,1
 2020,SP,BOA ESPERANCA DO SUL,Presencial,Integral,2
 2020,SP,BOA ESPERANCA DO SUL,Presencial,Parcial,2
@@ -63374,12 +63374,12 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SP,ELIAS FAUSTO,EAD,Integral,1
 2020,SP,ELIAS FAUSTO,Presencial,Integral,7
 2020,SP,ELISIARIO,Presencial,Integral,1
-2020,SP,EMBU,EAD,Integral,64
-2020,SP,EMBU,Presencial,Integral,278
-2020,SP,EMBU,Presencial,Parcial,33
-2020,SP,EMBU-GUACU,EAD,Integral,20
-2020,SP,EMBU-GUACU,Presencial,Integral,56
-2020,SP,EMBU-GUACU,Presencial,Parcial,5
+2020,SP,EMBU DAS ARTES,EAD,Integral,64
+2020,SP,EMBU DAS ARTES,Presencial,Integral,278
+2020,SP,EMBU DAS ARTES,Presencial,Parcial,33
+2020,SP,EMBU GUACU,EAD,Integral,20
+2020,SP,EMBU GUACU,Presencial,Integral,56
+2020,SP,EMBU GUACU,Presencial,Parcial,5
 2020,SP,EMILIANOPOLIS,EAD,Integral,2
 2020,SP,EMILIANOPOLIS,Presencial,Integral,2
 2020,SP,ENGENHEIRO COELHO,EAD,Integral,12
@@ -63391,7 +63391,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SP,ESPIRITO SANTO DO TURVO,Presencial,Integral,4
 2020,SP,ESTIVA GERBI,EAD,Integral,1
 2020,SP,ESTIVA GERBI,Presencial,Integral,4
-2020,SP,"ESTRELA D""OESTE",Presencial,Integral,2
+2020,SP,ESTRELA D OESTE,Presencial,Integral,2
 2020,SP,ESTRELA DO NORTE,EAD,Integral,1
 2020,SP,ESTRELA DO NORTE,Presencial,Integral,5
 2020,SP,ESTRELA DO NORTE,Presencial,Parcial,3
@@ -63537,9 +63537,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SP,INDAIATUBA,Presencial,Parcial,10
 2020,SP,INDIANA,Presencial,Integral,1
 2020,SP,INUBIA PAULISTA,Presencial,Integral,1
-2020,SP,IPAUCU,EAD,Integral,3
-2020,SP,IPAUCU,Presencial,Integral,4
-2020,SP,IPAUCU,Presencial,Parcial,2
+2020,SP,IPAUSSU,EAD,Integral,3
+2020,SP,IPAUSSU,Presencial,Integral,4
+2020,SP,IPAUSSU,Presencial,Parcial,2
 2020,SP,IPERO,EAD,Integral,4
 2020,SP,IPERO,Presencial,Integral,11
 2020,SP,IPERO,Presencial,Parcial,2
@@ -63805,14 +63805,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SP,MOGI DAS CRUZES,EAD,Parcial,4
 2020,SP,MOGI DAS CRUZES,Presencial,Integral,349
 2020,SP,MOGI DAS CRUZES,Presencial,Parcial,11
-2020,SP,MOGI-GUACU,EAD,Integral,20
-2020,SP,MOGI-GUACU,EAD,Parcial,2
-2020,SP,MOGI-GUACU,Presencial,Integral,61
-2020,SP,MOGI-GUACU,Presencial,Parcial,13
-2020,SP,MOGI-MIRIM,EAD,Integral,10
-2020,SP,MOGI-MIRIM,EAD,Parcial,1
-2020,SP,MOGI-MIRIM,Presencial,Integral,34
-2020,SP,MOGI-MIRIM,Presencial,Parcial,13
+2020,SP,MOGI GUACU,EAD,Integral,20
+2020,SP,MOGI GUACU,EAD,Parcial,2
+2020,SP,MOGI GUACU,Presencial,Integral,61
+2020,SP,MOGI GUACU,Presencial,Parcial,13
+2020,SP,MOGI MIRIM,EAD,Integral,10
+2020,SP,MOGI MIRIM,EAD,Parcial,1
+2020,SP,MOGI MIRIM,Presencial,Integral,34
+2020,SP,MOGI MIRIM,Presencial,Parcial,13
 2020,SP,MONGAGUA,EAD,Integral,13
 2020,SP,MONGAGUA,Presencial,Integral,24
 2020,SP,MONGAGUA,Presencial,Parcial,5
@@ -63908,7 +63908,7 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SP,PACAEMBU,Presencial,Integral,3
 2020,SP,PALESTINA,Presencial,Integral,6
 2020,SP,PALMARES PAULISTA,Presencial,Integral,8
-2020,SP,"PALMEIRA D""OESTE",Presencial,Integral,3
+2020,SP,PALMEIRA D OESTE,Presencial,Integral,3
 2020,SP,PALMITAL,EAD,Integral,3
 2020,SP,PALMITAL,Presencial,Integral,8
 2020,SP,PALMITAL,Presencial,Parcial,3
@@ -63926,9 +63926,9 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SP,PARAPUA,EAD,Integral,1
 2020,SP,PARAPUA,Presencial,Integral,5
 2020,SP,PARDINHO,Presencial,Integral,2
-2020,SP,PARIQUERA-ACU,EAD,Integral,7
-2020,SP,PARIQUERA-ACU,Presencial,Integral,14
-2020,SP,PARIQUERA-ACU,Presencial,Parcial,1
+2020,SP,PARIQUERA ACU,EAD,Integral,7
+2020,SP,PARIQUERA ACU,Presencial,Integral,14
+2020,SP,PARIQUERA ACU,Presencial,Parcial,1
 2020,SP,PATROCINIO PAULISTA,EAD,Integral,4
 2020,SP,PATROCINIO PAULISTA,Presencial,Integral,2
 2020,SP,PAULINIA,EAD,Integral,8
@@ -64176,14 +64176,14 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,SP,SANTA ADELIA,Presencial,Integral,5
 2020,SP,SANTA ADELIA,Presencial,Parcial,1
 2020,SP,SANTA ALBERTINA,Presencial,Integral,1
-2020,SP,SANTA BARBARA D`OESTE,EAD,Integral,32
-2020,SP,SANTA BARBARA D`OESTE,EAD,Parcial,3
-2020,SP,SANTA BARBARA D`OESTE,Presencial,Integral,99
-2020,SP,SANTA BARBARA D`OESTE,Presencial,Parcial,5
+2020,SP,SANTA BARBARA D OESTE,EAD,Integral,32
+2020,SP,SANTA BARBARA D OESTE,EAD,Parcial,3
+2020,SP,SANTA BARBARA D OESTE,Presencial,Integral,99
+2020,SP,SANTA BARBARA D OESTE,Presencial,Parcial,5
 2020,SP,SANTA BRANCA,EAD,Integral,3
 2020,SP,SANTA BRANCA,Presencial,Integral,4
 2020,SP,SANTA BRANCA,Presencial,Parcial,1
-2020,SP,"SANTA CLARA D""OESTE",EAD,Integral,1
+2020,SP,SANTA CLARA D OESTE,EAD,Integral,1
 2020,SP,SANTA CRUZ DA CONCEICAO,EAD,Integral,1
 2020,SP,SANTA CRUZ DA CONCEICAO,Presencial,Integral,1
 2020,SP,SANTA CRUZ DA ESPERANCA,EAD,Integral,1
@@ -64533,8 +64533,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,TO,COLMEIA,Presencial,Parcial,26
 2020,TO,COMBINADO,Presencial,Integral,3
 2020,TO,CONCEICAO DO TOCANTINS,EAD,Integral,1
-2020,TO,COUTO DE MAGALHAES,EAD,Integral,2
-2020,TO,COUTO DE MAGALHAES,Presencial,Integral,1
+2020,TO,COUTO MAGALHAES,EAD,Integral,2
+2020,TO,COUTO MAGALHAES,Presencial,Integral,1
 2020,TO,CRISTALANDIA,EAD,Integral,1
 2020,TO,CRISTALANDIA,Presencial,Integral,1
 2020,TO,CRISTALANDIA,Presencial,Parcial,2
@@ -64620,8 +64620,8 @@ ano,uf,municipio,modalidade,tipo_bolsa,bolsas
 2020,TO,PARAISO DO TOCANTINS,Presencial,Parcial,12
 2020,TO,PARANA,Presencial,Integral,1
 2020,TO,PARANA,Presencial,Parcial,1
-2020,TO,"PAU D""ARCO",Presencial,Integral,1
-2020,TO,"PAU D""ARCO",Presencial,Parcial,2
+2020,TO,PAU D ARCO,Presencial,Integral,1
+2020,TO,PAU D ARCO,Presencial,Parcial,2
 2020,TO,PEDRO AFONSO,EAD,Integral,2
 2020,TO,PEDRO AFONSO,Presencial,Integral,8
 2020,TO,PEDRO AFONSO,Presencial,Parcial,26

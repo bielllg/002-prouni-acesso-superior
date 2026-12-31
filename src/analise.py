@@ -104,7 +104,7 @@ def descobertas(linhas):
             "ir": {"tela": "geral", "lugar": "BR", "ano": 2020, "dim": "tipo"},
         },
         {
-            "titulo": "Belo Horizonte perdeu mais", "numero": pct(muda(lugar="BH")), "medida": "em bolsas em BH",
+            "titulo": "BH perdeu mais que o país", "numero": pct(muda(lugar="BH")), "medida": "em bolsas em BH",
             "texto": f"A queda em BH foi maior que em Minas Gerais ({pct(muda(lugar='MG'))}) e no Brasil ({pct(muda())}). "
                      f"Em 2020, o EAD era {br(fatia(2020, 'EAD', 'BH'))}% das bolsas na cidade, contra {br(fatia(2020, 'EAD'))}% no país.",
             "barras": [[nome, -muda(lugar=l), pct(muda(lugar=l)), l.lower()]
