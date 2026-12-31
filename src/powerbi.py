@@ -12,6 +12,7 @@ from analise import ENTRADA, RAIZ, descobertas
 PASTA = RAIZ / "powerbi"
 MODELO = PASTA / "ProUni.SemanticModel"
 RELATORIO = PASTA / "ProUni.Report"
+LOGO = RAIZ / "imagens" / "logo-prouni.png"
 ESQUEMA = "https://developer.microsoft.com/json-schemas/fabric/"
 COLUNAS = {"ano": "int64", "uf": "string", "municipio": "string", "cidade": "string",
            "modalidade": "string", "tipo_bolsa": "string", "quantidade": "int64"}
@@ -147,6 +148,12 @@ def texto(nome, caixa, *paragrafos):
     return visual(nome, "textbox", caixa, objetos={"general": [{"properties": {"paragraphs": blocos}}]})
 
 
+def logo(y):
+    imagem = {"expr": {"ResourcePackageItem": {"PackageName": "RegisteredResources", "PackageType": 1, "ItemName": LOGO.name}}}
+    return visual("logo", "image", (20, y, 236, 78), alt="Prouni, Programa Universidade para Todos",
+                  objetos={"general": [{"properties": {"imageUrl": imagem}}], "imageScaling": props(imageScalingType="Fit")})
+
+
 def cores_por_categoria(coluna, *valores):
     return {"dataPoint": [{
         "properties": {"fill": cor(CORES[v])},
@@ -186,7 +193,7 @@ def paginas(achados):
     rodape = ("Fonte: MEC, ProUni, bolsas concedidas 2016–2020 (ODbL). MG e BH: residência do beneficiário. "
               "2016 confere com o Sisprouni (via ABMES); 2017–2018 até 1,8% abaixo; 2019–2020 sem fonte independente.", 9, FRACA, False)
 
-    descoberta = [texto("titulo", (24, 10, 1232, 90), ("O que mudou no ProUni entre 2016 e 2020", 22, TINTA, True),
+    descoberta = [logo(14), texto("titulo", (268, 14, 988, 78), ("O que mudou no ProUni entre 2016 e 2020", 20, TINTA, True),
                         ("Brasil. Quatro pontos principais.", 11, FRACA, False))]
     tons = ["#3b6ef5", "#3b6ef5", "#0fa678", "#ea7a0c"]
     for i, (d, tom) in enumerate(zip(achados, tons)):
@@ -197,10 +204,12 @@ def paginas(achados):
 
     barras_ano = {"Category": ["ano"], "Y": ["Bolsas"]}
     geral = [
-        texto("titulo", (20, 4, 640, 78), ("Visão geral", 20, TINTA, True), ("Sem lugar marcado, vale o Brasil.", 10, FRACA, False)),
-        visual("filtro-lugar", "slicer", (700, 12, 300, 60), {"Values": ["uf", "cidade"]},
-               objetos={"data": [{"properties": {"mode": lit("Dropdown")}}]}, alt="Escolha do estado e da cidade"),
-        filtro_ano("filtro-ano", (1012, 12, 248, 60)),
+        logo(4),
+        texto("titulo", (268, 4, 420, 78), ("Visão geral", 20, TINTA, True), ("Sem lugar marcado, vale o Brasil.", 10, FRACA, False)),
+        visual("filtro-lugar", "slicer", (700, 4, 300, 78), {"Values": ["uf", "cidade"]},
+               objetos={"data": [{"properties": {"mode": lit("Dropdown")}}], "general": props(selfFilterEnabled=True)},
+               alt="Escolha do estado e da cidade"),
+        filtro_ano("filtro-ano", (1012, 4, 248, 78)),
         *[visual(f"cartao-{i + 1}", "card", (20 + 313 * i, 84, 301, 100), {"Values": [m]}, titulo=t, alt=t,
                  objetos={"categoryLabels": props(show=False), "labels": props(labelDisplayUnits=1.0)})
           for i, (m, t) in enumerate((("Bolsas", "Bolsas concedidas"), ("Variação desde 2016", "Variação desde 2016"),
@@ -227,8 +236,9 @@ def paginas(achados):
     ]
 
     estados = [
-        texto("titulo", (20, 4, 640, 78), ("Estados e cidades", 20, TINTA, True), ("No ano escolhido.", 10, FRACA, False)),
-        filtro_ano("filtro-ano-estados", (1012, 12, 248, 60)),
+        logo(4),
+        texto("titulo", (268, 4, 420, 78), ("Estados e cidades", 20, TINTA, True), ("No ano escolhido.", 10, FRACA, False)),
+        filtro_ano("filtro-ano-estados", (1012, 4, 248, 78)),
         visual("uf-bolsas", "barChart", (20, 84, 410, 596), {"Category": ["uf"], "Y": ["Bolsas"]}, ordem="Bolsas", objetos=estados_cabem,
                titulo="Bolsas por estado", alt="Barras com o total de bolsas de cada estado, do maior para o menor"),
         visual("uf-ead", "barChart", (442, 84, 410, 596), {"Category": ["uf"], "Y": ["% EAD"]}, ordem="% EAD", objetos=estados_cabem,
@@ -261,11 +271,13 @@ def relatorio(achados):
         },
         "layoutOptimization": "None",
         "resourcePackages": [{"name": "RegisteredResources", "type": "RegisteredResources",
-                              "items": [{"name": "ProUni.json", "path": "ProUni.json", "type": "CustomTheme"}]}],
+                              "items": [{"name": "ProUni.json", "path": "ProUni.json", "type": "CustomTheme"},
+                                        {"name": LOGO.name, "path": LOGO.name, "type": "Image"}]}],
     })
     tema = RELATORIO / "StaticResources" / "RegisteredResources" / "ProUni.json"
     tema.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(PASTA / "tema.json", tema)
+    shutil.copyfile(LOGO, tema.with_name(LOGO.name))
 
     todas = paginas(achados)
     gravar(pasta / "pages" / "pages.json", {"$schema": base + "pagesMetadata/1.0.0/schema.json",
@@ -281,7 +293,7 @@ def relatorio(achados):
         for ordem, v in enumerate(visuais):
             p = v["position"]
             assert p["x"] + p["width"] <= 1280 and p["y"] + p["height"] <= 720, (nome, v["name"])
-            p["tabOrder"] = ordem  # teclado segue a ordem de leitura
+            p["tabOrder"] = len(visuais) - 1 - ordem  # o Power BI vai do maior para o menor
             gravar(pasta / "pages" / nome / "visuals" / v["name"] / "visual.json", v)
 
 

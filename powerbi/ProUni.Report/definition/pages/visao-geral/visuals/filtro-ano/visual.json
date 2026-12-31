@@ -3,11 +3,11 @@
   "name": "filtro-ano",
   "position": {
     "x": 1012,
-    "y": 12,
+    "y": 4,
     "z": 0,
     "width": 248,
-    "height": 60,
-    "tabOrder": 2
+    "height": 78,
+    "tabOrder": 9
   },
   "visual": {
     "visualType": "slicer",

@@ -1,6 +1,6 @@
 # Versão Power BI
 
-Situação: **aberto e conferido no Power BI Desktop 2.161** em 30/12/2026. As três páginas abrem, os dados carregam e os números abaixo batem. O `.pbix` ainda não foi salvo.
+Situação: **aberto e conferido no Power BI Desktop 2.161** em 30/12/2026. As três páginas abrem, os números abaixo batem e os filtros funcionam com o mouse.
 
 ![Visão geral no Power BI](../imagens/powerbi-visao-geral.png)
 
@@ -8,10 +8,13 @@ Situação: **aberto e conferido no Power BI Desktop 2.161** em 30/12/2026. As t
 
 ## Abrir
 
-1. Instale o Power BI Desktop (gratuito, pela Microsoft Store).
-2. Abra `powerbi/ProUni.pbip`. Se o programa recusar o formato, ative os recursos de projeto do Power BI em **Arquivo > Opções > Recursos de visualização**.
-3. **Página inicial > Transformar dados > Editar parâmetros**: em `PastaDados`, cole o caminho completo da pasta `dados\tratado` deste projeto.
-4. Clique em **Atualizar agora** e, se aparecer o aviso de alterações pendentes, em **Aplicar alterações**.
+Para ver o relatório, instale o Power BI Desktop (gratuito, pela Microsoft Store) e abra [`ProUni.pbix`](ProUni.pbix). Os dados já estão dentro.
+
+Para editar o projeto gerado pelo código:
+
+1. Abra `powerbi/ProUni.pbip`. Se o programa recusar o formato, ative os recursos de projeto do Power BI em **Arquivo > Opções > Recursos de visualização**.
+2. **Página inicial > Transformar dados > Editar parâmetros**: em `PastaDados`, cole o caminho completo da pasta `dados\tratado` deste projeto.
+3. Clique em **Atualizar agora** e, se aparecer o aviso de alterações pendentes, em **Aplicar alterações**.
 
 ## Páginas
 
@@ -20,6 +23,8 @@ Situação: **aberto e conferido no Power BI Desktop 2.161** em 30/12/2026. As t
 | Descobertas | O que mudou? | Quatro textos com o número principal de cada descoberta |
 | Visão geral | Como mudou no meu lugar? | Filtros de lugar e ano, 4 cartões, colunas por modalidade e por tipo, matriz, linhas de EAD |
 | Estados e cidades | Onde? | Bolsas e parte em EAD por estado, tabela de cidades |
+
+O filtro de lugar tem busca: digite a cidade, abra o estado e marque. O ano escolhido vale também na página Estados e cidades; o lugar, não.
 
 Na Visão geral, os gráficos com todos os anos ignoram o filtro de ano. Os textos da página Descobertas são fixos (Brasil, 2016 contra 2020).
 
@@ -40,9 +45,9 @@ Se algum número divergir, pare e revise os filtros antes de continuar.
 - [x] Os três lugares batem com a tabela acima.
 - [x] Nenhum visual mostra erro ou texto cortado; os 27 estados aparecem sem rolagem.
 - [x] Print em `imagens/`.
-- [ ] Usar os filtros com o mouse (lugar, ano e a troca de página). MG e BH foram conferidos com o filtro já marcado no arquivo.
-- [ ] A navegação por teclado segue a ordem de leitura.
-- [ ] Salvar em **Arquivo > Salvar como** `powerbi/prouni.pbix`.
+- [x] Filtros com o mouse: busca por Belo Horizonte, ano 2018 e troca de página, com os números iguais aos do HTML.
+- [x] Na Visão geral, a tecla Tab segue a ordem de leitura. As outras páginas usam a mesma regra, mas não foram testadas.
+- [x] `ProUni.pbix` salvo com os dados. Se o projeto mudar, salve de novo em **Arquivo > Salvar como**.
 - Não usar **Publicar na Web**, que deixa o relatório público.
 
 ## Alterar

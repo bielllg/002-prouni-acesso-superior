@@ -22,6 +22,11 @@
           "name": "ProUni.json",
           "path": "ProUni.json",
           "type": "CustomTheme"
+        },
+        {
+          "name": "logo-prouni.png",
+          "path": "logo-prouni.png",
+          "type": "Image"
         }
       ]
     }

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
   "name": "titulo",
   "position": {
-    "x": 20,
+    "x": 268,
     "y": 4,
     "z": 0,
-    "width": 640,
+    "width": 420,
     "height": 78,
-    "tabOrder": 0
+    "tabOrder": 5
   },
   "visual": {
     "visualType": "textbox",
