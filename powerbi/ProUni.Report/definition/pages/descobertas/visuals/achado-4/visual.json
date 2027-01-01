@@ -5,9 +5,9 @@
     "x": 646,
     "y": 394,
     "z": 0,
-    "width": 610,
+    "width": 316,
     "height": 278,
-    "tabOrder": 1
+    "tabOrder": 2
   },
   "visual": {
     "visualType": "textbox",
@@ -35,7 +35,7 @@
                     "value": "−46,6%",
                     "textStyle": {
                       "fontSize": "34pt",
-                      "color": "#ea7a0c",
+                      "color": "#0fa678",
                       "fontWeight": "bold"
                     }
                   }
@@ -64,6 +64,54 @@
                 ]
               }
             ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "padding": [
+        {
+          "properties": {
+            "top": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "left": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
           }
         }
       ]

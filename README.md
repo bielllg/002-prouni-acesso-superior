@@ -50,6 +50,8 @@ Há filtros por lugar e ano e tema claro ou escuro.
 
 [`powerbi/ProUni.pbix`](powerbi/ProUni.pbix) abre direto no Power BI Desktop, já com os dados. Tem três páginas, filtros por estado, cidade e ano e medidas DAX. As medidas batem com os números do HTML em todos os estados e anos, e os filtros foram testados com o mouse. O projeto editável é o `powerbi/ProUni.pbip`, gerado por `src/powerbi.py`; veja o [guia](powerbi/GUIA.md).
 
+![Descobertas no Power BI](imagens/powerbi-descobertas.png)
+
 ![Visão geral no Power BI](imagens/powerbi-visao-geral.png)
 
 ## De onde vieram os dados

@@ -4,5 +4,67 @@
   "displayName": "Descobertas",
   "displayOption": "FitToPage",
   "height": 720,
-  "width": 1280
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "grafico-1",
+      "target": "grafico-2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-1",
+      "target": "grafico-3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-1",
+      "target": "grafico-4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-2",
+      "target": "grafico-1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-2",
+      "target": "grafico-3",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-2",
+      "target": "grafico-4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-3",
+      "target": "grafico-1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-3",
+      "target": "grafico-2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-3",
+      "target": "grafico-4",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-4",
+      "target": "grafico-1",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-4",
+      "target": "grafico-2",
+      "type": "NoFilter"
+    },
+    {
+      "source": "grafico-4",
+      "target": "grafico-3",
+      "type": "NoFilter"
+    }
+  ]
 }

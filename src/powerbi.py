@@ -20,7 +20,7 @@ CORES = {"Presencial": "#3b6ef5", "EAD": "#f26b2c", "Integral": "#7c5cfc", "Parc
 TINTA, FRACA = "#161b33", "#69718c"
 ROTULOS = {"ano": "Ano", "uf": "UF", "cidade": "Cidade", "modalidade": "Modalidade", "tipo_bolsa": "Tipo"}
 LUGARES = {"Brasil": "#2f55d4", "Minas Gerais": "#ea7a0c", "Belo Horizonte": "#0fa678"}
-ROTULOS |= {f"{m} {l}": l for m in ("% EAD", "% Integral") for l in LUGARES}  # legenda curta
+ROTULOS |= {f"{m} {l}": l for m in ("% EAD", "% Integral", "Variação") for l in LUGARES}  # legenda curta
 
 
 def gravar(caminho, conteudo):
@@ -127,7 +127,8 @@ def visual(nome, tipo, caixa, papeis=None, titulo=None, alt=None, objetos=None, 
     if papeis:
         v["query"] = {"queryState": {p: {"projections": [projecao(c) for c in cs]} for p, cs in papeis.items()}}
         if ordem:
-            v["query"]["sortDefinition"] = {"sort": [{"field": campo(ordem), "direction": "Descending"}], "isDefaultSort": False}
+            pares = [(ordem, "Descending")] if isinstance(ordem, str) else ordem
+            v["query"]["sortDefinition"] = {"sort": [{"field": campo(c), "direction": d} for c, d in pares], "isDefaultSort": False}
     if objetos:
         v["objects"] = objetos
     moldura = {}
@@ -199,28 +200,65 @@ def tabela_cidades():
     return objetos
 
 
+def so_anos(*anos):
+    return {"Version": 2, "From": [{"Name": "b", "Entity": "bolsas", "Type": 0}],
+            "Where": [{"Condition": {"In": {
+                "Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "b"}}, "Property": "ano"}}],
+                "Values": [[{"Literal": {"Value": f"{a}L"}}] for a in anos]}}}]}
+
+
 def filtro_ano(nome, caixa):
     objetos = {
         "data": [{"properties": {"mode": lit("Dropdown")}}],
         "selection": [{"properties": {"singleSelect": lit(True)}}],
-        "general": [{"properties": {"filter": {"filter": {
-            "Version": 2,
-            "From": [{"Name": "b", "Entity": "bolsas", "Type": 0}],
-            "Where": [{"Condition": {"In": {
-                "Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "b"}}, "Property": "ano"}}],
-                "Values": [[{"Literal": {"Value": "2020L"}}]]}}}],
-        }}}}],
+        "general": [{"properties": {"filter": {"filter": so_anos(2020)}}}],
     }
     return visual(nome, "slicer", caixa, {"Values": ["ano"]}, objetos=objetos, alt="Escolha do ano",
                   extra={"syncGroup": {"groupName": "ano", "fieldChanges": True, "filterChanges": True}})
 
 
-def linhas(nome, x, medida, titulo, teto):
+def linhas(nome, caixa, medida, titulo, **eixo):
     """Uma medida nos três lugares da pergunta, ano a ano."""
-    return visual(nome, "lineChart", (x, 460, 614, 220), {"Category": ["ano"], "Y": [f"{medida} {l}" for l in LUGARES]},
+    return visual(nome, "lineChart", caixa, {"Category": ["ano"], "Y": [f"{medida} {l}" for l in LUGARES]},
                   titulo=titulo, alt=f"Linhas: {titulo[0].lower() + titulo[1:]} (Brasil, Minas Gerais e Belo Horizonte), de 2016 a 2020",
-                  objetos={**eixos(start=0.0, end=teto), "dataPoint": [
+                  objetos={**eixos(**eixo), "dataPoint": [
                       {"properties": {"fill": cor(c)}, "selector": {"metadata": f"bolsas.{medida} {l}"}} for l, c in LUGARES.items()]})
+
+
+def meio_quadro(v, **margem):
+    """Texto e gráfico encostados e sem borda formam um quadro só; sobrepostos, um clique no texto esconderia o gráfico."""
+    v["visual"]["visualContainerObjects"] = {**v["visual"].get("visualContainerObjects", {}), "title": props(show=False),
+                                             "border": props(show=False), "padding": props(**margem)}
+    return v
+
+
+def graficos_achados(caixas):
+    """Um gráfico para cada descoberta, na mesma ordem de descobertas()."""
+    numeros = {"categoryAxis": props(showAxisTitle=False, fontSize=8.0, axisType="Categorical"), "legend": props(show=False),
+               "valueAxis": props(show=False, showAxisTitle=False, start=0.0, gridlineShow=False),
+               "labels": props(show=True, fontSize=9.0, labelDisplayUnits=1.0)}
+
+    def duas_pontas(nome, caixa, coluna, sentido, *valores):
+        # a coluna entra também como série só para cada valor manter a cor que tem nas outras páginas
+        v = visual(nome, "barChart", caixa, {"Category": [coluna, "ano"], "Y": ["Bolsas"], "Series": [coluna]},
+                   ordem=[(coluna, sentido), ("ano", "Ascending")], objetos={**cores_por_categoria(coluna, *valores), **numeros,
+                            "categoryAxis": props(showAxisTitle=False, fontSize=9.0, concatenateLabels=True, maxMarginFactor=50)},
+                   alt=f"Barras: bolsas {valores[0]} e {valores[1]} em 2016 e em 2020")
+        for p in v["visual"]["query"]["queryState"]["Category"]["projections"]:
+            p["active"] = True  # mostra os dois níveis, "Presencial 2016"
+        v["filterConfig"] = {"filters": [{"name": f"anos-{nome}", "field": campo("ano"), "type": "Categorical", "filter": so_anos(2016, 2020)}]}
+        return v
+
+    lugares = linhas("grafico-4", caixas[3], "Variação", "Variação das bolsas desde 2016")
+    lugares["visual"]["objects"] |= {"legend": props(show=True, position="Top", showTitle=False, fontSize=9.0),
+                                    "categoryAxis": props(showAxisTitle=False, fontSize=8.0, axisType="Categorical")}
+    return [meio_quadro(v, top=34.0, bottom=14.0, left=4.0, right=14.0) for v in (
+        visual("grafico-1", "columnChart", caixas[0], {"Category": ["ano"], "Y": ["Bolsas"]}, ordem=[("ano", "Ascending")],
+               objetos={"dataPoint": [{"properties": {"fill": cor(CORES["Presencial"])}}], **numeros},
+               alt="Colunas: total de bolsas de 2016 a 2020"),
+        duas_pontas("grafico-2", caixas[1], "modalidade", "Descending", "Presencial", "EAD"),
+        duas_pontas("grafico-3", caixas[2], "tipo_bolsa", "Ascending", "Integral", "Parcial"),
+        lugares)]
 
 
 def paginas(achados):
@@ -231,11 +269,14 @@ def paginas(achados):
 
     descoberta = [logo(14), texto("titulo", (268, 14, 988, 78), ("O que mudou no ProUni entre 2016 e 2020", 20, TINTA, True),
                         ("Brasil. Quatro pontos principais.", 11, FRACA, False))]
-    tons = ["#3b6ef5", "#3b6ef5", "#0fa678", "#ea7a0c"]
+    tons = ["#3b6ef5", CORES["Presencial"], CORES["Parcial"], LUGARES["Belo Horizonte"]]
+    cantos = [(24 + 622 * (i % 2), 104 + 290 * (i // 2)) for i in range(4)]
+    mini = graficos_achados([(x + 316, y, 294, 278) for x, y in cantos])
     for i, (d, tom) in enumerate(zip(achados, tons)):
-        caixa = (24 + 622 * (i % 2), 104 + 290 * (i // 2), 610, 278)
-        descoberta.append(texto(f"achado-{i + 1}", caixa, (d["titulo"], 14, TINTA, True), (d["numero"], 34, tom, True),
-                                (d["medida"], 10, FRACA, False), (d["texto"], 12, TINTA, False)))
+        caixa = (*cantos[i], 316, 278)
+        descoberta.append(meio_quadro(texto(f"achado-{i + 1}", caixa, (d["titulo"], 14, TINTA, True), (d["numero"], 34, tom, True),
+                                            (d["medida"], 10, FRACA, False), (d["texto"], 12, TINTA, False)), top=10.0, left=12.0))
+        descoberta.append(mini[i])
     descoberta.append(texto("rodape", (24, 676, 1232, 42), rodape))
 
     barras_ano = {"Category": ["ano"], "Y": ["Bolsas"]}
@@ -261,8 +302,8 @@ def paginas(achados):
         visual("matriz", "pivotTable", (864, 196, 396, 252),
                {"Rows": ["modalidade"], "Columns": ["tipo_bolsa"], "Values": ["Bolsas"]},
                titulo="Modalidade por tipo no ano", objetos=tabela(12.0, 8.0), alt="Matriz de bolsas por modalidade e tipo no ano escolhido"),
-        linhas("linhas-ead", 20, "% EAD", "Parte em EAD por lugar", 0.4),
-        linhas("linhas-integral", 646, "% Integral", "Parte integral por lugar", 1.0),
+        linhas("linhas-ead", (20, 460, 614, 220), "% EAD", "Parte em EAD por lugar", start=0.0, end=0.4),
+        linhas("linhas-integral", (646, 460, 614, 220), "% Integral", "Parte integral por lugar", start=0.0, end=1.0),
         texto("rodape", (20, 682, 1240, 38), rodape),
     ]
 
@@ -287,7 +328,10 @@ def paginas(achados):
     # pares (origem, destino) em que o clique não filtra: os gráficos mostram todos os anos e as tabelas são só leitura
     fixos = [("filtro-ano", g) for g in graficos]
     fixos += [("matriz", v) for v in graficos + [f"cartao-{i}" for i in range(1, 5)]]
-    return [("descobertas", "Descobertas", descoberta, []), ("visao-geral", "Visão geral", geral, fixos),
+    # cada descoberta é fixa: clicar num gráfico não muda os outros
+    nomes = [v["name"] for v in mini]
+    isolados = [(o, d) for o in nomes for d in nomes if o != d]
+    return [("descobertas", "Descobertas", descoberta, isolados), ("visao-geral", "Visão geral", geral, fixos),
             ("estados", "Estados e cidades", estados, [("cidades", "uf-bolsas"), ("cidades", "uf-ead")])]
 
 

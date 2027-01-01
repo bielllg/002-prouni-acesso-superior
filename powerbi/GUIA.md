@@ -1,6 +1,6 @@
 # Versão Power BI
 
-Situação: **aberto e conferido no Power BI Desktop 2.161** em 30/12/2026. As três páginas abrem, os números abaixo batem e os filtros funcionam com o mouse.
+Situação: **aberto e conferido no Power BI Desktop 2.161** em 01/01/2027. As três páginas abrem, os números abaixo batem e os filtros funcionam com o mouse.
 
 ![Visão geral no Power BI](../imagens/powerbi-visao-geral.png)
 
@@ -20,7 +20,7 @@ Para editar o projeto gerado pelo código:
 
 | Página | Pergunta que responde | Conteúdo |
 | --- | --- | --- |
-| Descobertas | O que mudou? | Quatro textos com o número principal de cada descoberta |
+| Descobertas | O que mudou? | Quatro descobertas, cada uma com o número principal e um gráfico |
 | Visão geral | Como mudou no meu lugar? | Filtros de lugar e ano, 4 cartões, colunas por modalidade e por tipo, matriz, linhas da parte em EAD e da parte integral no Brasil, em MG e em BH |
 | Estados e cidades | Onde? | Bolsas e parte em EAD por estado, tabela de cidades |
 
@@ -28,7 +28,7 @@ O filtro de lugar tem busca: digite a cidade, abra o estado e marque. O ano esco
 
 Em Estados e cidades, clicar na barra de um estado mostra só as cidades dele; clicar de novo desfaz. As tabelas são só leitura: clicar numa linha não muda os outros visuais, e clicar no cabeçalho ordena.
 
-Na Visão geral, os gráficos com todos os anos ignoram o filtro de ano. Os textos da página Descobertas são fixos (Brasil, 2016 contra 2020).
+Na Visão geral, os gráficos com todos os anos ignoram o filtro de ano. A página Descobertas é fixa (2016 contra 2020, sem filtros): os textos vêm de `src/analise.py` e os gráficos, do modelo. Clicar num gráfico não muda os outros.
 
 ## Conferir (ano 2020)
 
@@ -38,7 +38,7 @@ Na Visão geral, os gráficos com todos os anos ignoram o filtro de ano. Os text
 | Minas Gerais (`MG`) | 18.938 | 28,2% | 73,0% | −24,8% |
 | Belo Horizonte (`MG` > `Belo Horizonte`) | 3.064 | 20,4% | 68,9% | −46,6% |
 
-Em 30/12/2026, as 12 medidas foram consultadas no modelo aberto, por estado e ano, e comparadas com uma recontagem dos arquivos originais: 1.740 valores, nenhuma diferença.
+Em 30/12/2026, 12 medidas foram consultadas no modelo aberto, por estado e ano, e comparadas com uma recontagem dos arquivos originais: 1.740 valores, nenhuma diferença. Em 01/01/2027, a consulta foi repetida contra o HTML, sem diferença, e as 3 medidas de variação por lugar bateram com os dados tratados nos cinco anos.
 
 Se algum número divergir, pare e revise os filtros antes de continuar.
 

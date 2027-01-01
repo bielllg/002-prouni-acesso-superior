@@ -1,5 +1,5 @@
 -- Tabela do modelo: bolsas (dados/tratado/bolsas.csv). Crie uma medida por vez, na ordem.
--- Conferidas em 30/12/2026 no Power BI Desktop com a recontagem dos arquivos originais, por estado e ano.
+-- Conferidas em 01/01/2027 no Power BI Desktop com a recontagem dos arquivos originais, por estado e ano.
 
 Bolsas = SUM ( bolsas[quantidade] )
 
@@ -44,3 +44,12 @@ CALCULATE ( [% Integral], REMOVEFILTERS ( bolsas[municipio], bolsas[cidade] ), b
 
 % Integral Belo Horizonte =
 CALCULATE ( [% Integral], REMOVEFILTERS ( bolsas[cidade] ), bolsas[uf] = "MG", bolsas[municipio] = "BELO HORIZONTE" )
+
+Variação Brasil =
+CALCULATE ( [Variação desde 2016], REMOVEFILTERS ( bolsas[uf], bolsas[municipio], bolsas[cidade] ) )
+
+Variação Minas Gerais =
+CALCULATE ( [Variação desde 2016], REMOVEFILTERS ( bolsas[municipio], bolsas[cidade] ), bolsas[uf] = "MG" )
+
+Variação Belo Horizonte =
+CALCULATE ( [Variação desde 2016], REMOVEFILTERS ( bolsas[cidade] ), bolsas[uf] = "MG", bolsas[municipio] = "BELO HORIZONTE" )
