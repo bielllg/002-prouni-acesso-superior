@@ -5,53 +5,55 @@
 <title>Dashboard ProUni 2016–2020</title>
 <style>
   :root {
-    --fundo: #f4f6fc; --cartao: #ffffff; --borda: #e8ebf5; --tinta: #161b33; --fraca: #69718c; --trilho: #eef1fa;
-    --azul: #3b6ef5; --presencial: #3b6ef5; --ead: #f26b2c; --integral: #7c5cfc; --parcial: #0fa678;
-    --br: #2f55d4; --mg: #ea7a0c; --bh: #0fa678; --uf: #161b33;
-    --sobe: #0b7a48; --desce: #c0283d; --sombra: 0 6px 24px rgb(32 45 105 / .07);
+    --fundo: #f3f5fa; --cartao: #ffffff; --borda: #e6e9f2; --tinta: #161b33; --fraca: #5f6780; --trilho: #edf0f7;
+    --destaque: #2746d8; --sobre: #ffffff; --resto: #a9b2c7; --sobre-resto: #161b33; --linha: #98a2ba;
+    --ead: #d16100; --integral: #0b9488; --total: var(--destaque); --parcial: var(--linha);
+    --azul: var(--destaque); --presencial: var(--resto); --br: var(--destaque); --mg: #ea7a0c; --bh: #0fa678; --uf: #161b33; --sobe: #0b7a48; --desce: #c0283d;
     --altura: clamp(160px, calc((100vh - 416px) / 2), 290px);
   }
   :root[data-tema="escuro"] {
-    --fundo: #14141f; --cartao: #1d1e2c; --borda: #2c2e42; --tinta: #f1f2fa; --fraca: #9ea4bf; --trilho: #282a3d;
-    --azul: #5b86f7; --presencial: #4f7ef5; --ead: #e8743b; --integral: #8f76f5; --parcial: #1fa97e;
-    --br: #5b86f7; --mg: #d98a1f; --bh: #1fa97e; --uf: #f1f2fa;
-    --sobe: #4ad295; --desce: #ff7a8a; --sombra: none;
+    --fundo: #12131d; --cartao: #1d1f2e; --borda: #2d3044; --tinta: #f1f2fa; --fraca: #a5abc4; --trilho: #292c40;
+    --destaque: #93a5ff; --sobre: #12131d; --resto: #5d6580; --sobre-resto: #ffffff; --linha: #7f88a3;
+    --ead: #f0924a; --integral: #3fc2b4; --mg: #d98a1f; --bh: #1fa97e; --uf: #f1f2fa; --sobe: #4ad295; --desce: #ff8593;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   body { font: 13px/1.45 Inter, "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; color: var(--tinta); background: var(--fundo); }
   [hidden] { display: none !important; }
   .app { display: grid; grid-template-columns: 224px minmax(0, 1fr); min-height: 100vh; }
 
-  aside { display: flex; flex-direction: column; gap: 6px; padding: 20px 14px; background: var(--cartao); border-right: 1px solid var(--borda); position: sticky; top: 0; height: 100vh; overflow-y: auto; }
+  aside { display: flex; flex-direction: column; gap: 6px; padding: 20px 14px; background: var(--cartao); position: sticky; top: 0; height: 100vh; overflow-y: auto; }
   .marca { padding: 0 8px 16px; }
   .marca img { display: block; width: 100%; max-width: 180px; height: auto; }
   :root[data-tema="escuro"] .marca img { padding: 8px 10px; background: #fff; border-radius: 10px; }  /* o logo tem letras pretas */
   nav { display: grid; gap: 4px; }
-  nav button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; font: inherit; font-weight: 500; text-align: left; color: var(--fraca); background: none; border: 0; border-radius: 10px; cursor: pointer; }
+  nav button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; font: inherit; font-weight: 500; text-align: left; color: var(--fraca); background: none; border: 0; border-radius: 999px; cursor: pointer; }
   nav button:hover { color: var(--tinta); background: var(--trilho); }
-  nav button[aria-current="page"] { color: #fff; background: var(--azul); box-shadow: 0 6px 16px rgb(59 110 245 / .3); }
+  nav button[aria-current="page"] { color: var(--cartao); background: var(--tinta); }
   .icone { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
   .sobre { margin-top: auto; padding: 14px; border-radius: 14px; background: var(--trilho); font-size: 11.5px; color: var(--fraca); }
   .sobre strong { display: block; margin-bottom: 4px; font-size: 13px; color: var(--tinta); }
-  .sobre a { display: block; width: max-content; margin-top: 8px; padding: 6px 12px; border-radius: 999px; background: var(--azul); color: #fff; text-decoration: none; font-weight: 600; }
+  .sobre a { display: block; width: max-content; margin-top: 8px; padding: 6px 12px; border-radius: 999px; background: var(--tinta); color: var(--cartao); text-decoration: none; font-weight: 600; }
 
   main { min-width: 0; padding: 18px 22px 22px; }
-  header { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 16px; }
-  h1 { font-size: 24px; line-height: 1.2; letter-spacing: -.01em; }
+  header { display: flex; align-items: center; gap: 10px 14px; margin-bottom: 16px; }
+  h1 { font-size: 25px; text-wrap: balance; line-height: 1.2; letter-spacing: -.01em; }
   header p { color: var(--fraca); }
-  .controles { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-left: auto; }
-  select, .botao { font: inherit; color: var(--tinta); background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; padding: 7px 12px; cursor: pointer; box-shadow: var(--sombra); }
+  .controles { display: flex; flex: none; align-items: center; gap: 10px; margin-left: auto; }
+  select, .botao { font: inherit; color: var(--tinta); background: var(--cartao); border: 0; border-radius: 999px; padding: 8px 14px; cursor: pointer; }
   .botao { display: inline-flex; align-items: center; gap: 7px; }
-  .abas { display: inline-flex; gap: 2px; padding: 3px; background: var(--cartao); border: 1px solid var(--borda); border-radius: 10px; }
-  .abas button { font: inherit; color: var(--fraca); background: none; border: 0; border-radius: 7px; padding: 4px 10px; cursor: pointer; }
-  .abas button[aria-pressed="true"] { color: #fff; background: var(--azul); font-weight: 600; }
-  button:focus-visible, select:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--azul); outline-offset: 2px; }
+  .abas { display: inline-flex; gap: 2px; padding: 3px; background: var(--trilho); border-radius: 999px; }
+  .controles .abas { background: var(--cartao); }
+  .abas button { font: inherit; color: var(--fraca); background: none; border: 0; border-radius: 999px; padding: 5px 12px; cursor: pointer; }
+  .abas button[aria-pressed="true"] { color: var(--cartao); background: var(--tinta); font-weight: 600; }
+  button:focus-visible, select:focus-visible, a:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--destaque); outline-offset: 2px; }
 
   .grade { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; }
-  .cartao { min-width: 0; padding: 16px 18px; background: var(--cartao); border: 1px solid var(--borda); border-radius: 16px; box-shadow: var(--sombra); }
+  .cartao { min-width: 0; padding: 18px 20px; background: var(--cartao); border-radius: 16px; }
   .c3 { grid-column: span 3; } .c4 { grid-column: span 4; } .c5 { grid-column: span 5; } .c6 { grid-column: span 6; } .c7 { grid-column: span 7; } .c8 { grid-column: span 8; } .c12 { grid-column: span 12; }
-  .cab { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
-  h2 { font-size: 15px; font-weight: 650; }
+  .cab { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+  .cab .abas, .cab .botao { flex: none; }
+  .cab p { margin-top: 2px; color: var(--fraca); font-size: 12.5px; }
+  h2 { font-size: 16px; font-weight: 650; line-height: 1.3; }
   .legenda { display: flex; flex-wrap: wrap; gap: 14px; color: var(--fraca); font-size: 12px; }
   .legenda i { display: inline-block; width: 9px; height: 9px; margin-right: 6px; border-radius: 50%; }
 
@@ -61,6 +63,7 @@
   .kpi .meio { display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; }
   .kpi strong { font-size: 30px; line-height: 1.1; letter-spacing: -.02em; }
   .kpi svg.faisca { width: 92px; height: 34px; flex: none; }
+  .pintado { background: var(--destaque); color: var(--sobre); --fraca: color-mix(in srgb, var(--sobre) 85%, var(--destaque)); --tinta: var(--sobre); --trilho: color-mix(in srgb, var(--sobre) 18%, var(--destaque)); }
   .kpi .nota { margin-top: 4px; color: var(--fraca); font-size: 12px; }
   .variacao { display: inline-block; margin-right: 6px; padding: 1px 8px; border-radius: 999px; font-weight: 650; color: var(--tom); background: color-mix(in srgb, var(--tom) 13%, transparent); }
 
@@ -73,7 +76,7 @@
 
   .rosca { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 14px; min-height: var(--altura); }
   .rosca svg { width: 160px; height: 160px; flex: none; }
-  .rosca ul { list-style: none; display: grid; gap: 6px; flex: 1; min-width: 130px; }
+  .rosca ul { list-style: none; display: grid; gap: 6px; flex: 1; min-width: 130px; max-width: 240px; }
   .rosca li { display: grid; grid-template-columns: 10px 1fr auto; align-items: center; gap: 0 8px; font-size: 12px; color: var(--fraca); }
   .rosca li i { width: 10px; height: 10px; border-radius: 3px; }
   .rosca li b { color: var(--tinta); }
@@ -85,32 +88,36 @@
   th { color: var(--fraca); font-size: 11.5px; font-weight: 600; }
   th.esq, td.esq { text-align: left; }
   tr:last-child td { border-bottom: 0; }
-  tr.marcada td { background: color-mix(in srgb, var(--azul) 10%, transparent); }
+  tr.marcada td { background: var(--trilho); }
   td button { font: inherit; font-weight: 600; color: var(--tinta); background: none; border: 0; cursor: pointer; }
-  .barra { display: flex; gap: 1px; width: 100%; min-width: 60px; height: 7px; border-radius: 9px; background: var(--trilho); overflow: hidden; }
+  .barra { display: flex; gap: 1px; width: 100%; min-width: 60px; height: 10px; }
+  .barra div { border-radius: 0 4px 4px 0; }
   td.larga { width: 45%; }
 
-  #maiores th, #maiores td { padding-block: 4.500px; }
+  #maiores th, #maiores td { padding-block: 8px; }
   #maiores button { padding: 0; }
   .escala { display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--fraca); font-size: 12px; }
-  .escala span { width: 130px; height: 8px; border-radius: 9px; background: linear-gradient(90deg, color-mix(in srgb, var(--azul) 10%, var(--cartao)), var(--azul)); }
-  .achado { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: center; padding: 22px; }
-  .achado h2 { font-size: 17px; line-height: 1.3; }
-  .achado strong { display: block; margin-top: 10px; font-size: 40px; line-height: 1.05; letter-spacing: -.02em; }
+  .escala span { width: 130px; height: 8px; border-radius: 9px; background: linear-gradient(90deg, color-mix(in srgb, var(--medida) 10%, var(--cartao)), var(--medida)); }
+  .achado { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: center; padding: 24px; min-height: calc((100vh - 190px) / 2); }
+  .achado h2 { font-size: 19px; line-height: 1.3; }
+  .achado strong { display: block; margin-top: 10px; font-size: 54px; line-height: 1.05; letter-spacing: -.02em; }
   .achado .medida { color: var(--fraca); font-size: 12px; }
-  .achado .texto { margin: 10px 0 14px; font-size: 13.5px; }
-  .achado ul { list-style: none; display: grid; gap: 10px; }
-  .achado li { display: grid; grid-template-columns: 96px minmax(0, 1fr) 62px; align-items: center; gap: 8px; font-size: 12px; color: var(--fraca); }
+  .achado .texto { margin: 12px 0 18px; font-size: 15px; }
+  .achado ul { list-style: none; display: grid; gap: 16px; }
+  .pintado .botao { background: var(--sobre); color: var(--destaque); }
+  .achado:not(.pintado) .botao { background: var(--trilho); }
+  .achado li { display: grid; grid-template-columns: 104px minmax(0, 1fr) 54px; align-items: center; gap: 6px; font-size: 13px; color: var(--fraca); }
   .achado li b { color: var(--tinta); text-align: right; font-variant-numeric: tabular-nums; }
-  .achado li .barra { height: 10px; min-width: 0; }
+  .achado li .barra { height: 24px; min-width: 0; }
   .movel { display: none; }
   .ressalva { color: var(--fraca); font-size: 12px; }
-  #dica { position: fixed; z-index: 9; pointer-events: none; padding: 8px 11px; border-radius: 10px; background: #161b33; color: #fff; font-size: 12px; white-space: pre; box-shadow: 0 8px 24px rgb(0 0 0 / .25); }
+  #dica { position: fixed; z-index: 9; pointer-events: none; padding: 8px 11px; border-radius: 10px; background: var(--tinta); color: var(--cartao); font-size: 12px; white-space: pre; }
 
-  @media (max-width: 1180px) { .c3 { grid-column: span 6; } .c4, .c5, .c6, .c7, .c8 { grid-column: span 12; } }
+  @media (max-width: 1180px) { header { flex-wrap: wrap; } .controles { flex-wrap: wrap; flex: 0 1 auto; margin-left: 0; } .c3 { grid-column: span 6; } .c4, .c5, .c6, .c7, .c8 { grid-column: span 12; } }
   @media (max-width: 1400px) { .achado { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
   @media (max-width: 800px) {
-    .achado { grid-template-columns: minmax(0, 1fr); }
+    .achado { grid-template-columns: minmax(0, 1fr); min-height: 0; }
+    .cab { flex-wrap: wrap; }
     .app { display: block; }
     aside { position: static; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; padding: 12px; }
     .marca { flex: 0 0 150px; padding: 0 8px 0 0; }
@@ -171,12 +178,12 @@
       <article class="cartao kpi c3" id="k0"></article><article class="cartao kpi c3" id="k1"></article>
       <article class="cartao kpi c3" id="k2"></article><article class="cartao kpi c3" id="k3"></article>
 
-      <section class="cartao c8">
-        <div class="cab"><h2>Bolsas por ano</h2><div class="legenda" id="legendaBarras"></div>
+      <section class="cartao c7">
+        <div class="cab"><div><h2 id="tituloBarras"></h2><p>Bolsas concedidas por ano</p></div>
           <div class="abas" role="group" aria-label="Dividir por"><button data-dim="mod">Modalidade</button><button data-dim="tipo">Tipo</button></div></div>
         <div class="grafico"><svg id="barras" role="img"></svg></div>
       </section>
-      <section class="cartao c4">
+      <section class="cartao c5">
         <div class="cab"><h2 id="tituloRosca"></h2></div>
         <div class="rosca" id="rosca"></div>
       </section>
@@ -194,13 +201,13 @@
 
     <div class="grade" data-vista="estados" hidden>
       <section class="cartao c5">
-        <div class="cab"><h2>Mapa dos estados</h2>
+        <div class="cab"><h2 id="tituloMapa"></h2>
           <div class="abas" role="group" aria-label="Indicador do mapa"><button data-metrica="n">Bolsas</button><button data-metrica="ead">% EAD</button><button data-metrica="int">% integral</button></div></div>
         <div class="grafico alto"><svg id="mapa" role="group" aria-label="Mapa em blocos dos estados"></svg></div>
         <div class="escala" id="escala"></div>
       </section>
       <section class="cartao c7">
-        <div class="cab"><h2 id="tituloCalor"></h2></div>
+        <div class="cab"><div><h2 id="tituloCalor"></h2><p id="notaCalor"></p></div><button class="botao" id="todos" style="background:var(--trilho)"></button></div>
         <div class="grafico alto"><svg id="calor" role="group" aria-label="Mapa de calor por estado e ano"></svg></div>
       </section>
       <section class="cartao c12">
@@ -212,7 +219,7 @@
     <div class="grade" data-vista="dados" hidden>
       <section class="cartao c12">
         <div class="cab"><h2 id="tituloTabela"></h2>
-          <button class="botao" id="exportar"><svg class="icone"><use href="#i-baixar"/></svg>Exportar CSV</button></div>
+          <button class="botao" id="exportar" style="background:var(--trilho)"><svg class="icone"><use href="#i-baixar"/></svg>Exportar CSV</button></div>
         <div class="rolagem"><table id="tabela"></table></div>
       </section>
     </div>
@@ -234,7 +241,7 @@ const UFS = {
 };
 const TELAS = { descobertas: 'Descobertas', geral: 'Visão geral', estados: 'Estados e cidades', dados: 'Dados' };
 const NOME = l => l === 'BR' ? 'Brasil' : l === 'BH' ? 'Belo Horizonte' : UFS[l][0];
-const estado = { tela: location.hash.slice(1) in TELAS ? location.hash.slice(1) : 'descobertas', lugar: 'BR', ano: 2020, dim: 'mod', campo: 'ead', metrica: 'n' };
+const estado = { tela: location.hash.slice(1) in TELAS ? location.hash.slice(1) : 'descobertas', lugar: 'BR', ano: 2020, dim: 'mod', campo: 'ead', metrica: 'n', todos: false };
 
 const $ = id => document.getElementById(id);
 const num = v => Math.round(v).toLocaleString('pt-BR');
@@ -242,7 +249,7 @@ const curto = v => v >= 1000 ? (v / 1000).toLocaleString('pt-BR', { maximumFract
 const dec = v => v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
 const sinal = v => v > 0 ? '+' : v < 0 ? '−' : '';
 const ufDe = l => l === 'BH' ? 'MG' : l;
-const mistura = t => `color-mix(in srgb, var(--azul) ${Math.round(10 + 90 * t)}%, var(--cartao))`;
+const mistura = t => `color-mix(in srgb, var(--medida) ${Math.round(10 + 90 * t)}%, var(--cartao))`;
 const legenda = itens => itens.map(([nome, cor]) => `<span><i style="background:${cor}"></i>${nome}</span>`).join('');
 
 function r(lugar, ano) {
@@ -250,10 +257,13 @@ function r(lugar, ano) {
   const total = pi + pp + ei + ep;
   return { total, pi, pp, ei, ep, Presencial: pi + pp, EAD: ei + ep, Integral: pi + ei, Parcial: pp + ep, ead: 100 * (ei + ep) / total, int: 100 * (pi + ei) / total };
 }
+// a primeira é a da história: fica na base, com cor; a outra fica cinza
 const DIMENSOES = {
-  mod: [['Presencial', 'var(--presencial)'], ['EAD', 'var(--ead)']],
-  tipo: [['Integral', 'var(--integral)'], ['Parcial', 'var(--parcial)']],
+  mod: [['EAD', 'var(--ead)'], ['Presencial', 'var(--resto)']],
+  tipo: [['Integral', 'var(--integral)'], ['Parcial', 'var(--resto)']],
 };
+const COR_MEDIDA = { n: 'var(--total)', ead: 'var(--ead)', int: 'var(--integral)' };
+const MEDIDA = { ead: 'EAD', int: 'integral' };
 
 // desenha no tamanho real da caixa, para o texto não encolher nem esticar
 function desenho(id, fn) {
@@ -296,31 +306,24 @@ function indicadores() {
   });
 }
 
-// intervalo "redondo" para o eixo: 1, 2, 2,5 ou 5 vezes uma potência de 10
-function intervalo(m) {
-  const p = 10 ** Math.floor(Math.log10(m / 4));
-  return [1, 2, 2.5, 5, 10].map(k => k * p).find(s => s * 4 >= m);
-}
-
 function barras(w, h) {
   const [[baixo, corBaixo], [cima, corCima]] = DIMENSOES[estado.dim];
   const serie = ANOS.map(a => r(estado.lugar, a));
-  const maior = Math.max(...serie.map(s => s.total)), passo = intervalo(maior), max = Math.ceil(maior / passo) * passo, topo = 20, base = h - 22, util = base - topo;
-  const esq = 62, faixa = (w - esq) / 5, larg = Math.min(46, faixa * 0.5);
+  const max = Math.max(...serie.map(s => s.total)), topo = 20, base = h - 22, util = base - topo;
+  const esq = 8, dir = 92, faixa = (w - esq - dir) / 5, larg = Math.min(64, faixa * 0.7);
   $('barras').setAttribute('aria-label', serie.map((s, i) => `${ANOS[i]}: ${baixo} ${num(s[baixo])}, ${cima} ${num(s[cima])}`).join('; '));
-  const grade = Array.from({ length: max / passo + 1 }, (_, k) => { const y = base - util * k * passo / max; return `<line x1="${esq}" x2="${w}" y1="${y}" y2="${y}" stroke="var(--borda)"/>
-    <text class="fraco" x="${esq - 8}" y="${y + 4}" text-anchor="end">${curto(k * passo)}</text>`; }).join('');
-  return grade + serie.map((s, i) => {
+  const fim = serie[4], yb = base - util * fim[baixo] / max / 2, yc = base - util * (fim[baixo] + fim[cima] / 2) / max;
+  const nomes = `<text x="${w - dir + 4}" y="${yb + 5}" style="fill:${corBaixo};font-weight:700;font-size:13px">${baixo}</text><text class="fraco" x="${w - dir + 4}" y="${yc + 5}" style="font-size:13px">${cima}</text>`;
+  return nomes + serie.map((s, i) => {
     const x = esq + i * faixa + (faixa - larg) / 2, hb = util * s[baixo] / max, hc = util * s[cima] / max, ativo = ANOS[i] === estado.ano;
-    const parte = (v, alt, y) => alt > 18 ? `<text x="${x + larg / 2}" y="${y + alt / 2 + 4}" text-anchor="middle" style="fill:#fff;font-size:10.5px">${Math.round(100 * v / s.total)}%</text>` : '';
+    const parte = (v, alt, y, tinta) => alt > 18 ? `<text x="${x + larg / 2}" y="${y + alt / 2 + 4}" text-anchor="middle" style="fill:${tinta};font-size:12px;font-weight:600">${Math.round(100 * v / s.total)}%</text>` : '';
     return `<g data-ano="${ANOS[i]}" data-dica="${ANOS[i]}\n${baixo}: ${num(s[baixo])} (${dec(100 * s[baixo] / s.total)}%)\n${cima}: ${num(s[cima])} (${dec(100 * s[cima] / s.total)}%)">
       <rect x="${esq + i * faixa + 4}" y="0" width="${faixa - 8}" height="${h}" rx="10" fill="${ativo ? 'var(--trilho)' : 'transparent'}"/>
-      <rect x="${x}" y="${topo}" width="${larg}" height="${util}" rx="8" fill="${ativo ? 'var(--cartao)' : 'var(--trilho)'}" opacity=".9"/>
-      <clipPath id="cb${i}"><rect x="${x}" y="${base - hb - hc}" width="${larg}" height="${hb + hc}" rx="8"/></clipPath>
+      <clipPath id="cb${i}"><rect x="${x}" y="${base - hb - hc}" width="${larg}" height="${hb + hc}" rx="4"/><rect x="${x}" y="${base - 6}" width="${larg}" height="6"/></clipPath>
       <g clip-path="url(#cb${i})"><rect x="${x}" y="${base - hb}" width="${larg}" height="${hb}" fill="${corBaixo}"/>
       <rect x="${x}" y="${base - hb - hc}" width="${larg}" height="${Math.max(0, hc - 2)}" fill="${corCima}"/></g>
-      ${parte(s[baixo], hb, base - hb)}${parte(s[cima], hc, base - hb - hc)}
-      <text x="${x + larg / 2}" y="${base - hb - hc - 6}" text-anchor="middle" style="font-weight:650">${curto(s.total)}</text>
+      ${parte(s[baixo], hb, base - hb, 'var(--sobre)')}${parte(s[cima], hc, base - hb - hc, 'var(--sobre-resto)')}
+      <text x="${x + larg / 2}" y="${base - hb - hc - 6}" text-anchor="middle" style="font-weight:650;font-size:${w < 480 ? 11 : 12.5}px">${w < 480 && s.total >= 1e5 ? Math.round(s.total / 1000) + ' mil' : curto(s.total)}</text>
       <text class="${ativo ? '' : 'fraco'}" x="${x + larg / 2}" y="${h - 5}" text-anchor="middle" style="font-weight:${ativo ? 700 : 400}">${ANOS[i]}</text></g>`;
   }).join('');
 }
@@ -397,41 +400,49 @@ function forca(min, max) {
 function mapa(w, h) {
   const todos = Object.keys(UFS).map(valorUF), min = Math.min(...todos), max = Math.max(...todos), f = forca(min, max);
   const lado = Math.min(w / 7, h / 8), x0 = (w - lado * 7) / 2, y0 = (h - lado * 8) / 2, sel = ufDe(estado.lugar);
+  const ord = Object.keys(UFS).sort((a, b) => valorUF(b) - valorUF(a)), br = r('BR', estado.ano).total;
+  $('tituloMapa').textContent = estado.metrica === 'n' ? `${ord.slice(0, 3).join(', ').replace(/, (?=[^,]*$)/, ' e ')} somam ${dec(100 * ord.slice(0, 3).reduce((t, u) => t + r(u, estado.ano).total, 0) / br)}% das bolsas`
+    : `De ${formatoUF(min)} (${ord[26]}) a ${formatoUF(max)} (${ord[0]}) ${MEDIDA[estado.metrica]} em ${estado.ano}`;
   $('escala').innerHTML = `${formatoUF(min)}<span></span>${formatoUF(max)}`;
   return Object.entries(UFS).map(([uf, [nome, col, lin]]) => {
-    const v = valorUF(uf), t = f(v), x = x0 + col * lado, y = y0 + lin * lado, tinta = t > 0.85 ? '#fff' : 'var(--tinta)';
+    const v = valorUF(uf), t = f(v), x = x0 + col * lado, y = y0 + lin * lado, tinta = t > 0.72 ? 'var(--sobre)' : 'var(--tinta)';
     return `<g data-uf="${uf}" tabindex="0" role="button" aria-label="${nome}: ${formatoUF(v)}" data-dica="${nome}\n${formatoUF(v)}">
-      <rect x="${x + 2}" y="${y + 2}" width="${lado - 4}" height="${lado - 4}" rx="9" fill="${mistura(t)}" stroke="${uf === sel ? 'var(--ead)' : 'none'}" stroke-width="3"/>
+      <rect x="${x + 2}" y="${y + 2}" width="${lado - 4}" height="${lado - 4}" rx="9" fill="${mistura(t)}" stroke="${uf === sel ? 'var(--tinta)' : 'none'}" stroke-width="3"/>
       <text x="${x + lado / 2}" y="${y + lado / 2 + (lado > 44 ? -2 : 4)}" text-anchor="middle" style="fill:${tinta};font-weight:700">${uf}</text>
       ${lado > 44 ? `<text x="${x + lado / 2}" y="${y + lado / 2 + 13}" text-anchor="middle" style="fill:${tinta};font-size:10px">${formatoUF(v)}</text>` : ''}</g>`;
   }).join('');
 }
 
 function calor(w, h) {
-  const ordem = Object.keys(UFS).sort((a, b) => valorUF(b) - valorUF(a));
+  const todas = Object.keys(UFS).sort((a, b) => valorUF(b) - valorUF(a));
+  const ordem = estado.todos ? todas : todas.filter((u, i) => i < 8 || u === ufDe(estado.lugar));
   const celula = (uf, ano) => estado.metrica === 'n' ? r(uf, ano).total : r(uf, ano)[estado.metrica];
-  const todos = ordem.flatMap(uf => ANOS.map(a => celula(uf, a))), f = forca(Math.min(...todos), Math.max(...todos));
-  const esq = 30, alt = (h - 18) / 27, larg = (w - esq) / 5, sel = ufDe(estado.lugar);
+  const todos = todas.flatMap(uf => ANOS.map(a => celula(uf, a))), f = forca(Math.min(...todos), Math.max(...todos));
+  const queda = todas.filter(u => celula(u, 2020) < celula(u, 2016)).length;
+  $('tituloCalor').textContent = estado.metrica === 'n' ? `${queda} dos 27 estados tinham menos bolsas em 2020 que em 2016` : `A parte ${estado.metrica === 'ead' ? 'em EAD' : 'integral'} subiu em ${27 - queda} dos 27 estados desde 2016`;
+  $('notaCalor').textContent = estado.todos ? `Todos os estados, pela ordem de ${estado.ano}` : `Os 8 primeiros de ${estado.ano}${ordem.length > 8 ? ` e ${NOME(ordem[8])}` : ''}`;
+  $('todos').textContent = estado.todos ? 'Ver só os 8 primeiros' : 'Ver todos os 27';
+  const esq = 52, alt = (h - 18) / ordem.length, folga = estado.todos ? 10 : 13, larg = (w - esq) / 5, sel = ufDe(estado.lugar);
   return ANOS.map((a, i) => `<text class="${a === estado.ano ? '' : 'fraco'}" x="${esq + i * larg + larg / 2}" y="11" text-anchor="middle" style="font-weight:${a === estado.ano ? 700 : 400}">${a}</text>`).join('') +
     ordem.map((uf, j) => {
       const y = 18 + j * alt;
       return `<g data-uf="${uf}" tabindex="0" role="button" aria-label="${NOME(uf)}: ${ANOS.map(a => a + ' ' + formatoUF(celula(uf, a))).join(', ')}">
-        <text x="0" y="${y + alt / 2 + 4}" style="font-weight:${uf === sel ? 700 : 400};fill:${uf === sel ? 'var(--ead)' : 'var(--tinta)'}">${uf}</text>` +
+        <text x="0" y="${y + alt / 2 + 4}" style="font-weight:${uf === sel ? 700 : 400};font-size:${folga}px">${todas.indexOf(uf) + 1}º ${uf}</text>` +
         ANOS.map((a, i) => {
           const v = celula(uf, a), t = f(v);
           return `<rect x="${esq + i * larg + 1.500}" y="${y + 1}" width="${larg - 3}" height="${alt - 2}" rx="4" fill="${mistura(t)}" data-dica="${NOME(uf)}, ${a}\n${formatoUF(v)}"/>
-            <text x="${esq + i * larg + larg / 2}" y="${y + alt / 2 + 3.500}" text-anchor="middle" pointer-events="none" style="fill:${t > 0.85 ? '#fff' : 'var(--tinta)'};font-size:10px">${formatoUF(v)}</text>`;
+            <text x="${esq + i * larg + larg / 2}" y="${y + alt / 2 + 3.500}" text-anchor="middle" pointer-events="none" style="fill:${t > 0.72 ? 'var(--sobre)' : 'var(--tinta)'};font-size:${folga}px">${formatoUF(v)}</text>`;
         }).join('') + '</g>';
     }).join('');
 }
 
 function cidades() {
   const chave = ufDe(estado.lugar), lista = DADOS.ranking[chave][estado.ano], max = lista[0][2];
-  $('tituloCidades').textContent = `Cidades com mais bolsas em ${estado.ano}, ${NOME(chave)}`;
+  $('tituloCidades').textContent = `${lista[0][0]} lidera com ${num(lista[0][2])} bolsas em ${estado.ano}, ${dec(100 * lista[0][2] / r(chave, estado.ano).total)}% ${chave === 'BR' ? 'do país' : 'do estado'}`;
   $('legendaCidades').innerHTML = legenda(DIMENSOES.mod);
-  $('cidades').innerHTML = '<tr><th class="esq">Cidade</th><th>Bolsas</th><th class="esq">Presencial e EAD</th><th>% EAD</th></tr>' + lista.map(([nome, uf, total, ead]) =>
+  $('cidades').innerHTML = '<tr><th class="esq">Cidade</th><th>Bolsas</th><th class="esq">EAD e presencial</th><th>% EAD</th></tr>' + lista.map(([nome, uf, total, ead]) =>
     `<tr class="${estado.lugar === 'BH' && nome === 'Belo Horizonte' ? 'marcada' : ''}"><td class="esq">${nome} (${uf})</td><td>${num(total)}</td>
-      <td class="larga"><div class="barra"><div style="width:${100 * (total - ead) / max}%;background:var(--presencial)"></div><div style="width:${100 * ead / max}%;background:var(--ead)"></div></div></td><td>${dec(100 * ead / total)}%</td></tr>`).join('');
+      <td class="larga"><div class="barra"><div style="width:${100 * ead / max}%;background:var(--ead);border-radius:0"></div><div style="width:${100 * (total - ead) / max}%;background:var(--resto)"></div></div></td><td>${dec(100 * ead / total)}%</td></tr>`).join('');
 }
 
 const COLUNAS = ['Ano', 'Bolsas', 'Variação no ano (%)', 'Presencial', 'EAD', '% EAD', 'Integral', 'Parcial', '% integral'];
@@ -450,17 +461,23 @@ function tabela() {
 function achados() {
   $('achados').innerHTML = DADOS.descobertas.map((d, i) => {
     const max = Math.max(...d.barras.map(b => b[1]));
-    return `<article class="cartao achado c6"><div><h2>${d.titulo}</h2><strong>${d.numero}</strong><span class="medida">${d.medida}</span>
+    const tom = (rotulo, c) => {
+      const base = i === 0 ? 'var(--sobre)' : { ead: 'var(--ead)', integral: 'var(--integral)', bh: 'var(--destaque)' }[c] || 'var(--resto)';
+      const apaga = i === 0 ? rotulo !== '2020' : rotulo.endsWith('2016');  // o antes fica mais claro que o depois
+      return apaga ? `color-mix(in srgb, ${base} 50%, ${i === 0 ? 'var(--destaque)' : 'var(--cartao)'})` : base;
+    };
+    return `<article class="cartao achado c6${i === 0 ? ' pintado' : ''}"><div><h2>${d.titulo}</h2><strong>${d.numero}</strong><span class="medida">${d.medida}</span>
       <p class="texto">${d.texto}</p><button class="botao" data-ir="${i}">Ver no painel →</button></div>
-      <ul>${d.barras.map(([rotulo, valor, texto, cor]) => `<li><span>${rotulo}</span><div class="barra"><div style="width:${100 * valor / max}%;background:var(--${cor})"></div></div><b>${texto}</b></li>`).join('')}</ul></article>`;
+      <ul>${d.barras.map(([rotulo, valor, texto, cor]) => `<li><span>${rotulo}</span><div class="barra"><div style="width:${100 * valor / max}%;background:${tom(rotulo, cor)}"></div></div><b>${texto}</b></li>`).join('')}</ul></article>`;
   }).join('');
 }
 
 function desenhar() {
   const { tela, lugar, ano } = estado;
-  $('titulo').textContent = TELAS[tela];
   const fixa = tela === 'descobertas';
+  $('titulo').textContent = TELAS[tela];
   $('subtitulo').textContent = fixa ? 'O que mudou no ProUni no Brasil entre 2016 e 2020' : `${NOME(lugar)}, ${ano}`;
+  document.documentElement.style.setProperty('--medida', COR_MEDIDA[estado.metrica]);
   $('lugar').hidden = $('anos').hidden = fixa;
   document.querySelectorAll('[data-vista]').forEach(v => v.hidden = v.dataset.vista !== tela);
   document.querySelectorAll('nav button').forEach(b => b.dataset.tela === tela ? b.setAttribute('aria-current', 'page') : b.removeAttribute('aria-current'));
@@ -471,13 +488,14 @@ function desenhar() {
     achados();
   } else if (tela === 'geral') {
     indicadores();
-    $('legendaBarras').innerHTML = legenda(DIMENSOES[estado.dim]);
+    const aqui = r(lugar, ano), ini = r(lugar, 2016);
+    const [[nome]] = DIMENSOES[estado.dim], de = 100 * ini[nome] / ini.total, para = 100 * aqui[nome] / aqui.total;
+    $('tituloBarras').textContent = ano === 2016 ? `Em 2016, ${dec(de)}% das bolsas eram ${nome === 'EAD' ? 'em EAD' : 'integrais'}` : `${nome === 'EAD' ? 'EAD' : 'Bolsa integral'} foi de ${dec(de)}% para ${dec(para)}% do total`;
     $('tituloRosca').textContent = `Composição em ${ano}`;
     rosca(); maiores();
     desenho('barras', barras);
     desenho('linhas', linhas);
   } else if (tela === 'estados') {
-    $('tituloCalor').textContent = { n: 'Bolsas', ead: '% EAD', int: '% integral' }[estado.metrica] + ' por estado e ano';
     cidades();
     desenho('mapa', mapa);
     desenho('calor', calor);
@@ -526,6 +544,7 @@ $('tema').addEventListener('click', () => {
   const escuro = document.documentElement.dataset.tema !== 'escuro';
   document.documentElement.dataset.tema = escuro ? 'escuro' : '';
   $('tema').setAttribute('aria-pressed', escuro);
+  desenhar();
 });
 
 $('exportar').addEventListener('click', () => {
@@ -537,6 +556,9 @@ $('exportar').addEventListener('click', () => {
   a.click();
   URL.revokeObjectURL(a.href);
 });
+
+$('todos').addEventListener('click', () => { estado.todos = !estado.todos; desenhar(); });
+if (matchMedia('(prefers-color-scheme: dark)').matches) $('tema').click();
 
 let pendente;
 new ResizeObserver(() => { cancelAnimationFrame(pendente); pendente = requestAnimationFrame(desenhar); }).observe(document.querySelector('main'));

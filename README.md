@@ -44,7 +44,7 @@ A série completa está em [`dados/tratado/indicadores.csv`](dados/tratado/indic
 - **Estados e cidades:** mapa em blocos, mapa de calor por estado e ano e ranking de cidades.
 - **Dados:** série completa do lugar escolhido, com exportação em CSV.
 
-Há filtros por lugar e ano e tema claro ou escuro.
+Há filtros por lugar e ano e tema claro ou escuro; a página abre no tema do aparelho.
 
 ![Visão geral do dashboard, Brasil em 2020](imagens/dashboard.png)
 
