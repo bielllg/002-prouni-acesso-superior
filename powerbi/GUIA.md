@@ -1,10 +1,8 @@
-# Versão Power BI
+# Como abrir e usar o Power BI
 
-Situação: **aberto e conferido no Power BI Desktop 2.161** em 01/01/2027. As três páginas abrem, os números abaixo batem e os filtros funcionam com o mouse.
+O mesmo estudo do site, com filtro para qualquer cidade do país. Conferido no Power BI Desktop 2.161 em 01/01/2027.
 
 ![Visão geral no Power BI](../imagens/powerbi-visao-geral.png)
-
-**Decisão que o relatório apoia:** entender como modalidade e tipo de bolsa mudaram no lugar escolhido, para o público geral.
 
 ## Abrir
 
@@ -40,18 +38,15 @@ Na Visão geral, os gráficos com todos os anos ignoram o filtro de ano. A pági
 
 Em 30/12/2026, 12 medidas foram consultadas no modelo aberto, por estado e ano, e comparadas com uma recontagem dos arquivos originais: 1.740 valores, nenhuma diferença. Em 01/01/2027, a consulta foi repetida contra o HTML, sem diferença, e as 3 medidas de variação por lugar bateram com os dados tratados nos cinco anos.
 
-Se algum número divergir, pare e revise os filtros antes de continuar.
+Se algum número sair diferente, veja se ficou um filtro marcado.
 
-## Antes de dar por pronto
+## O que foi testado
 
-- [x] Os três lugares batem com a tabela acima.
-- [x] Nenhum visual mostra erro ou texto cortado; os 27 estados aparecem sem rolagem.
-- [x] Print em `imagens/`.
-- [x] Filtros com o mouse: busca por Belo Horizonte, ano 2018 e troca de página, com os números iguais aos do HTML.
-- [x] Na Visão geral, a tecla Tab segue a ordem de leitura. As outras páginas usam a mesma regra, mas não foram testadas.
-- [x] `ProUni.pbix` salvo com os dados. Se o projeto mudar, salve de novo em **Arquivo > Salvar como**.
-- Não usar **Publicar na Web**, que deixa o relatório público.
+- Os três lugares batem com a tabela acima.
+- Nenhum visual mostra erro ou texto cortado, e os 27 estados aparecem sem rolagem.
+- Filtros com o mouse: busca por Belo Horizonte, ano 2018 e troca de página, com os números iguais aos do site.
+- Teclado: na Visão geral, a tecla Tab segue a ordem de leitura. As outras páginas usam a mesma regra, mas não foram testadas.
 
 ## Alterar
 
-`src/powerbi.py` gera o projeto a partir de [`medidas.dax`](medidas.dax), [`tema.json`](tema.json) e dos dados tratados. Rodar de novo **apaga** ajustes feitos à mão no Power BI dentro de `ProUni.Report` e `ProUni.SemanticModel`.
+`src/powerbi.py` gera o projeto a partir de [`medidas.dax`](medidas.dax), [`tema.json`](tema.json) e dos dados tratados. Rodar de novo **apaga** ajustes feitos à mão no Power BI dentro de `ProUni.Report` e `ProUni.SemanticModel`. O `.pbix` não muda sozinho: salve de novo em **Arquivo > Salvar como**.

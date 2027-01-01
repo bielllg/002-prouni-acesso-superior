@@ -1,141 +1,116 @@
-# ProUni: modalidade e tipo de bolsa (2016–2020)
+# ProUni: menos bolsas, mais ensino a distância
 
-## Pergunta
+Em 2016, o ProUni concedeu 239 mil bolsas. Em 2020, foram 167 mil, **30,3% a menos**. No mesmo período, a fatia do EAD foi de 20% para 32% do total.
 
-Como a participação do EAD e das bolsas integrais e parciais concedidas pelo ProUni mudou no Brasil, em Minas Gerais e em Belo Horizonte entre 2016 e 2020?
+Este projeto mostra onde essa mudança aconteceu, usando 1,1 milhão de bolsas dos dados abertos do MEC.
 
-## Descobertas principais
+**[Abrir o dashboard](https://prouni-dashboard.vercel.app)** · **[Baixar o Power BI (.pbix)](powerbi/ProUni.pbix)**
 
-1. **Menos bolsas:** o total caiu 30,3% entre 2016 e 2020, e a maior parte da queda veio em 2020.
-2. **A queda foi no presencial:** as bolsas presenciais caíram 41,0% enquanto as de EAD cresceram 12,5%.
-3. **A fatia integral subiu, o número não:** as parciais caíram 55,9% e as integrais, 16,9%.
-4. **Belo Horizonte perdeu mais que o país:** −46,6%, contra −24,8% em Minas Gerais e −30,3% no Brasil.
+[![Tela de descobertas do dashboard](imagens/descobertas.png)](https://prouni-dashboard.vercel.app)
 
-![Tela de descobertas do dashboard](imagens/descobertas.png)
+## O que os dados mostram
 
-## Resultados
+1. **A queda foi no presencial.** As bolsas presenciais caíram 41,0%, de 191 mil para 113 mil. As de EAD cresceram 12,5%.
+2. **Mais bolsas integrais? Só na proporção.** Elas passaram de 65,8% para 78,4% do total, mas em número caíram 16,9%. A fatia cresceu porque as parciais caíram muito mais: 55,9%.
+3. **Belo Horizonte perdeu quase metade das bolsas.** A queda foi de 46,6%, contra 24,8% em Minas Gerais e 30,3% no Brasil.
+4. **O tombo foi em 2020.** Só naquele ano o total caiu 26,0%. Até 2019, a queda acumulada era de 5,7%.
 
-Entre 2016 e 2020, nos três recortes, o total de bolsas caiu e a participação do EAD e das bolsas integrais subiu.
-
-| Lugar | Bolsas 2016 → 2020 | EAD 2016 → 2020 | Integrais 2016 → 2020 |
+| Lugar | Bolsas 2016 → 2020 | Parte em EAD | Parte integral |
 | --- | --- | --- | --- |
 | Brasil | 239.262 → 166.830 | 20,0% → 32,3% | 65,8% → 78,4% |
 | Minas Gerais | 25.198 → 18.938 | 17,4% → 28,2% | 58,1% → 73,0% |
 | Belo Horizonte | 5.738 → 3.064 | 10,5% → 20,4% | 47,4% → 68,9% |
 
+Os dados mostram **o que** mudou, não **por quê**. A pandemia começou em 2020, mas este estudo não testou se ela explica a queda.
+
 ![Participação do EAD por ano](imagens/participacao-ead.png)
 
-![Participação das bolsas integrais por ano](imagens/participacao-integral.png)
-
-![Bolsas concedidas por ano](imagens/bolsas-por-ano.png)
-
-Participação não é quantidade. No Brasil, as bolsas EAD foram de 47.865 para 53.825, enquanto as presenciais caíram de 191.397 para 113.005. As integrais também caíram em número (157.406 → 130.744); a participação delas subiu porque as parciais caíram mais (81.856 → 36.086).
-
-A série completa está em [`dados/tratado/indicadores.csv`](dados/tratado/indicadores.csv). O estudo é descritivo e não explica as causas dessas mudanças.
-
-## Relatório com filtros
-
-**Veja no ar: https://prouni-dashboard.vercel.app**
-
-É o arquivo [`relatorio.html`](relatorio.html), que também abre no navegador sem internet, com quatro telas no menu lateral:
-
-- **Descobertas:** as quatro mudanças principais, cada uma com um atalho para o painel.
-- **Visão geral:** indicadores com tendência, bolsas por ano, composição, comparação entre Brasil, MG e BH e maiores estados.
-- **Estados e cidades:** mapa em blocos, mapa de calor por estado e ano e ranking de cidades.
-- **Dados:** série completa do lugar escolhido, com exportação em CSV.
-
-Há filtros por lugar e ano e tema claro ou escuro; a página abre no tema do aparelho.
-
-![Visão geral do dashboard, Brasil em 2020](imagens/dashboard.png)
-
-## Versão Power BI
-
-[`powerbi/ProUni.pbix`](powerbi/ProUni.pbix) abre direto no Power BI Desktop, já com os dados. Tem três páginas, filtros por estado, cidade e ano e medidas DAX. As medidas batem com os números do HTML em todos os estados e anos, e os filtros foram testados com o mouse. O projeto editável é o `powerbi/ProUni.pbip`, gerado por `src/powerbi.py`; veja o [guia](powerbi/GUIA.md).
-
-![Descobertas no Power BI](imagens/powerbi-descobertas.png)
-
-![Visão geral no Power BI](imagens/powerbi-visao-geral.png)
-
-## De onde vieram os dados
-
-- MEC, [Bolsas concedidas e perfil dos beneficiários do ProUni](https://dados.gov.br/dados/conjuntos-dados/mec-prouni), arquivos de 2016 a 2020.
-- Licença ODbL. Baixados em 25/12/2026.
-
-Os arquivos originais têm dados pessoais e **não** estão neste repositório.
-
-## Como rodar
-
-1. Baixe os cinco arquivos (CSV ou ZIP+CSV) pela página acima e coloque em `dados/bruto/`, sem renomear. O portal recusou o download automatizado, então o download é feito pelo navegador.
-2. Com Python 3 instalado:
-
-```bash
-pip install -r requirements.txt
-python src/tratar.py
-python src/analise.py
-python src/relatorio.py
-python src/powerbi.py
-```
-
-O site não se atualiza sozinho. Depois de gerar de novo, copie `relatorio.html` como `index.html` para uma pasta vazia chamada `prouni-dashboard` e rode nela `npx vercel deploy --prod`.
-
-Sem os arquivos originais, `python src/analise.py` roda sozinho a partir de `dados/tratado/bolsas.csv`.
-
-## O que foi feito
+## Como foi feito
 
 ```mermaid
 flowchart TD
-    A["Bolsas concedidas"] --> B["Modalidade e tipo"] --> C["Brasil, MG e BH"] --> D["Síntese"]
+    A["5 arquivos do MEC<br/>2016 a 2020, uma linha por bolsa"] --> B["Limpeza<br/>rótulos e nomes de cidades iguais em todos os anos"]
+    B --> C["Tabela só com contagens<br/>1.109.315 bolsas, sem dados pessoais"]
+    C --> D["Indicadores<br/>totais, parte em EAD e parte integral"]
+    D --> E["Site"]
+    D --> F["Power BI"]
+    E --> G{"Os dois batem com<br/>os arquivos originais?"}
+    F --> G
+    G -->|"Sim, em todos os<br/>estados e anos"| H["Publicação"]
+    classDef destaque fill:#2746d8,stroke:#2746d8,color:#ffffff
+    class G destaque
 ```
 
-```mermaid
-flowchart TD
-    A["5 arquivos anuais"] --> B["Padronização de rótulos e codificação"]
-    B --> C["Tabela agregada sem dados pessoais"]
-    C --> D["Indicadores por ano e lugar"]
-    D --> E["Conferência dos totais e gráficos"]
-```
+O que deu trabalho na limpeza:
 
-As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/DICIONARIO.md).
+- **Cada ano veio de um jeito.** Mudam os nomes das colunas, a codificação e os rótulos: "EDUCAÇÃO A DISTÂNCIA" em um ano, "EAD" em outro.
+- **2020 tem duas colunas de município.** Usar a errada dava 5.631 bolsas em Belo Horizonte. O certo, pela residência do bolsista, é 3.064.
+- **Cidades com dois nomes.** Embu das Artes, por exemplo, virava "Embu" em outros anos e a série se partia em duas.
 
-## Validação
+Todas as regras estão no [dicionário dos dados](dados/tratado/DICIONARIO.md), e as decisões e os erros, no [diário do projeto](DIARIO.md).
 
-**Contra os próprios arquivos:** o total tratado de cada ano é igual ao número de linhas preenchidas do original, e EAD + presencial e integral + parcial somam o total em todos os recortes. Uma recontagem separada, direto dos arquivos originais, deu os mesmos números do HTML e do Power BI em todos os estados e anos.
+## Dá para confiar nos números?
 
-**Contra outra fonte:** a [ABMES](https://abmes.org.br/arquivos/pesquisas/ABMESPesquisa_PROUNI2019.pdf) (associação do setor) publicou totais do Sisprouni, o sistema do MEC, até 2018.
+**Nas contas, sim.** Os arquivos originais foram recontados por um caminho separado, e o resultado foi igual ao do site e ao do Power BI em todos os estados e anos.
 
-| Ano | Este projeto | Sisprouni, via ABMES | Diferença | EAD aqui | EAD na ABMES |
+**Na fonte, em parte.** A [ABMES](https://abmes.org.br/arquivos/pesquisas/ABMESPesquisa_PROUNI2019.pdf), associação do setor, publicou até 2018 os totais do Sisprouni, o sistema do MEC:
+
+| Ano | Aqui | Sisprouni, via ABMES | Diferença | EAD aqui | EAD na ABMES |
 | --- | --- | --- | --- | --- | --- |
 | 2016 | 239.262 | 239.262 | 0 | 20,0% | 20% |
-| 2017 | 236.636 | 240.883 | −4.247 (−1,8%) | 22,1% | 25% |
-| 2018 | 241.032 | 244.117 | −3.085 (−1,3%) | 23,8% | 28% |
+| 2017 | 236.636 | 240.883 | −1,8% | 22,1% | 25% |
+| 2018 | 241.032 | 244.117 | −1,3% | 23,8% | 28% |
 | 2019 | 225.555 | não encontrado | | 29,8% | |
 | 2020 | 166.830 | não encontrado | | 32,3% | |
 
-- A diferença de 2017 e 2018 não foi explicada. As descobertas comparam 2016 com 2020 e não dependem desses dois anos.
-- Uma [dissertação da Unioeste](https://tede.unioeste.br/bitstream/tede/8204/2/Juliana%20P.%20Vasconcelos.pdf) chegou aos mesmos cinco totais e percentuais. Ela usa os mesmos dados abertos do MEC: confirma o processamento, não a fonte.
-- O [MEC informou ao Senado](https://legis.senado.leg.br/sdleg-getter/documento/download/0eebc373-4bae-4fe3-8422-c1279c1ffe8f) 2.978.686 bolsas ocupadas de 2005 a 2021. O número é compatível com os totais daqui, mas não permite conferir cada ano.
+O motivo da diferença em 2017 e 2018 não foi descoberto. Para 2020, que sustenta as descobertas, não foi encontrada fonte independente. Uma [dissertação da Unioeste](https://tede.unioeste.br/bitstream/tede/8204/2/Juliana%20P.%20Vasconcelos.pdf) chegou aos mesmos cinco totais, mas a partir destes mesmos arquivos: ela confirma a conta, não a fonte.
 
-## Limitações
+## O que estes dados não dizem
 
-- São bolsas **concedidas**, não ofertadas nem candidatos inscritos. Não dá para estimar chance de aprovação.
-- MG e BH são o local de **residência** do beneficiário, não da instituição.
-- O arquivo de 2020 informa apenas `PARCIAL`; foi assumido que equivale a `PARCIAL 50%`. É provável, mas não confirmado: a [lei da época](https://www.unisinos.br/graduacao/images/docs/2024/prouni/Lei_11096_2005.pdf) também permitia bolsas de 25%, e a [notícia da oferta de 2020](https://agenciabrasil.ebc.com.br/educacao/noticia/2020-07/inscricoes-para-o-prouni-comecam-hoje-com-quase-170-mil-bolsas) fala só em integrais e em metade do valor.
-- O CSV de 2019 tem 15.477 linhas vazias, descartadas. Não foi possível saber se faltam registros.
-- Os totais de 2019 e 2020 não têm confirmação independente, e os de 2017 e 2018 ficam abaixo dos do Sisprouni.
-- A queda de 2020 não foi investigada.
-- O dicionário oficial do MEC não foi lido: o site bloqueou o acesso automático. Ele é de dezembro de 2016, anterior ao rótulo `PARCIAL` de 2020.
+- **Chance de conseguir bolsa.** São bolsas concedidas. Não há vagas ofertadas nem candidatos.
+- **Onde a pessoa estuda.** Estado e cidade são os de residência do bolsista.
+- **Se toda bolsa parcial de 2020 é de 50%.** O arquivo daquele ano diz só `PARCIAL`. Aqui ele conta como 50%, igual aos outros anos, mas a [lei](https://www.unisinos.br/graduacao/images/docs/2024/prouni/Lei_11096_2005.pdf) também previa 25%.
+- **Se faltam registros em 2019.** O arquivo termina com 15.477 linhas vazias, que foram descartadas.
 
-## Próximos passos (pendente)
+Há um [pedido ao MEC](PEDIDO-LAI.md) escrito sobre essas dúvidas, ainda não enviado.
 
-- Enviar o [pedido ao MEC](PEDIDO-LAI.md) sobre os totais de 2016 a 2020 e o significado de `PARCIAL`. O texto está pronto.
-- Análise por curso, por habitante (IBGE) e por perfil dos beneficiários.
+## Site e Power BI
 
-## Logo
+O **site** é um arquivo só, [`relatorio.html`](relatorio.html), e funciona sem internet. Dá para escolher estado e ano, ver o mapa e o ranking de cidades e baixar a série em CSV.
 
-O logo do Prouni identifica o programa estudado. Este é um estudo independente, sem vínculo com o MEC.
+![Visão geral do dashboard, Brasil em 2020](imagens/dashboard.png)
 
-## Uso de IA
+O **Power BI** tem os mesmos números e deixa filtrar por qualquer cidade. O [guia](powerbi/GUIA.md) mostra como abrir e o que foi testado.
 
-A proposta foi elaborada com apoio de IA. Na execução, o assistente Claude escreveu os scripts, a documentação e os gráficos, com o escopo escolhido pelo autor. As conferências descritas em "Validação" estão nos próprios scripts. Durante o trabalho, uma contagem errada de Belo Horizonte em 2020 (coluna de município trocada) foi identificada e corrigida.
+![Descobertas no Power BI](imagens/powerbi-descobertas.png)
 
-A proposta original está em [PROPOSTA.md](PROPOSTA.md) e o diário de decisões em [COMO-TRABALHAR.md](COMO-TRABALHAR.md).
+## Rodar no seu computador
+
+Com Python 3 instalado, os dados tratados já bastam para refazer a análise e o site:
+
+```bash
+pip install -r requirements.txt
+python src/analise.py
+python src/relatorio.py
+```
+
+Para refazer desde o começo, baixe pelo navegador os cinco arquivos de 2016 a 2020 na [página do MEC](https://dados.gov.br/dados/conjuntos-dados/mec-prouni), coloque em `dados/bruto/` sem renomear e rode antes `python src/tratar.py`. Para gerar de novo o projeto do Power BI, rode `python src/powerbi.py`.
+
+| Pasta | O que tem |
+| --- | --- |
+| `dados/tratado/` | Contagens por ano, cidade, modalidade e tipo, com o dicionário |
+| `src/` | Limpeza, análise e geração do site e do Power BI |
+| `powerbi/` | `.pbix` pronto, projeto editável e guia |
+| `imagens/` | Gráficos e telas |
+
+## Próximos passos
+
+- Calcular bolsas por habitante, com a população do IBGE.
+- Separar por curso.
+- Enviar o pedido ao MEC e atualizar as limitações com a resposta.
+
+## Créditos
+
+- **Dados:** MEC, [Bolsas concedidas e perfil dos beneficiários do ProUni](https://dados.gov.br/dados/conjuntos-dados/mec-prouni), baixados em 25/12/2026. Licença ODbL, que vale também para as tabelas de `dados/tratado/`. Os arquivos originais têm dados pessoais e não estão aqui.
+- **Uso de IA:** escolhi o tema, o recorte e as referências visuais e revisei as versões. O assistente Claude, da Anthropic, escreveu o código e os textos e fez as conferências.
+- **Logo:** identifica o programa estudado. Este é um estudo independente, sem vínculo com o MEC.
