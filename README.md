@@ -27,19 +27,42 @@ Os dados mostram **o que** mudou, não **por quê**. A pandemia começou em 2020
 
 ## Como foi feito
 
+### Fluxograma geral
+
+Da pergunta à resposta:
+
 ```mermaid
 flowchart TD
-    A["5 arquivos do MEC<br/>2016 a 2020, uma linha por bolsa"] --> B["Limpeza<br/>rótulos e nomes de cidades iguais em todos os anos"]
-    B --> C["Tabela só com contagens<br/>1.109.315 bolsas, sem dados pessoais"]
-    C --> D["Indicadores<br/>totais, parte em EAD e parte integral"]
-    D --> E["Site"]
-    D --> F["Power BI"]
-    E --> G{"Os dois batem com<br/>os arquivos originais?"}
+    A["Pergunta<br/>O que mudou nas bolsas do ProUni?"] --> B["Dados<br/>1,1 milhão de bolsas, 2016 a 2020"]
+    B --> C["Comparação<br/>EAD e presencial, integral e parcial"]
+    C --> D["Lugares<br/>Brasil, Minas Gerais e Belo Horizonte"]
+    D --> E["Resposta<br/>30,3% menos bolsas e mais EAD"]
+    E --> F["Site e Power BI"]
+    classDef destaque fill:#2746d8,stroke:#2746d8,color:#ffffff
+    class E destaque
+```
+
+### Fluxograma técnico
+
+Dos arquivos do MEC à publicação:
+
+```mermaid
+flowchart TD
+    A["dados/bruto<br/>5 arquivos do MEC"] --> B["tratar.py<br/>padroniza rótulos e cidades, tira dados pessoais"]
+    B --> C["bolsas.csv<br/>contagem por ano, cidade, modalidade e tipo"]
+    C --> D["analise.py<br/>indicadores e descobertas"]
+    D --> E["relatorio.py<br/>site"]
+    D --> F["powerbi.py<br/>projeto do Power BI"]
+    E --> G{"Números iguais?"}
     F --> G
-    G -->|"Sim, em todos os<br/>estados e anos"| H["Publicação"]
+    A -.->|"recontagem separada"| G
+    G -->|"sim"| H["Publicação"]
+    G -->|"não"| B
     classDef destaque fill:#2746d8,stroke:#2746d8,color:#ffffff
     class G destaque
 ```
+
+As porcentagens são sempre sobre o total de bolsas do mesmo lugar e ano.
 
 O que deu trabalho na limpeza:
 
