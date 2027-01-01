@@ -3,11 +3,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dashboard ProUni 2016–2020</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232746d8'/%3E%3Cpath d='M8 24v-7M16 24V8M24 24V13' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
 <style>
   :root {
     --fundo: #f3f5fa; --cartao: #ffffff; --borda: #e6e9f2; --tinta: #161b33; --fraca: #5f6780; --trilho: #edf0f7;
     --destaque: #2746d8; --sobre: #ffffff; --resto: #a9b2c7; --sobre-resto: #161b33; --linha: #98a2ba;
-    --ead: #d16100; --integral: #0b9488; --total: var(--destaque); --parcial: var(--linha);
+    --ead: #bf5700; --integral: #0a7f75; --total: var(--destaque); --parcial: var(--linha);
     --azul: var(--destaque); --presencial: var(--resto); --br: var(--destaque); --mg: #ea7a0c; --bh: #0fa678; --uf: #161b33; --sobe: #0b7a48; --desce: #c0283d;
     --altura: clamp(160px, calc((100vh - 416px) / 2), 290px);
   }
@@ -24,7 +25,7 @@
   aside { display: flex; flex-direction: column; gap: 6px; padding: 20px 14px; background: var(--cartao); position: sticky; top: 0; height: 100vh; overflow-y: auto; }
   .marca { padding: 0 8px 16px; }
   .marca img { display: block; width: 100%; max-width: 180px; height: auto; }
-  :root[data-tema="escuro"] .marca img { padding: 8px 10px; background: #fff; border-radius: 10px; }  /* o logo tem letras pretas */
+  :root[data-tema="escuro"] .marca .claro, :root:not([data-tema="escuro"]) .marca .escuro { display: none; }
   nav { display: grid; gap: 4px; }
   nav button { display: flex; align-items: center; gap: 10px; width: 100%; padding: 10px 12px; font: inherit; font-weight: 500; text-align: left; color: var(--fraca); background: none; border: 0; border-radius: 999px; cursor: pointer; }
   nav button:hover { color: var(--tinta); background: var(--trilho); }
@@ -125,6 +126,7 @@
     nav button { width: auto; padding: 7px 10px; }
     aside .sobre { display: none; }
     .movel { display: block; margin-top: 16px; }
+    .grafico.alto:has(#mapa) { height: 390px; }
     main { padding: 14px 12px; }
     .controles { margin-left: 0; }
     .grade > * { grid-column: 1 / -1; }
@@ -145,7 +147,7 @@
 
 <div class="app">
   <aside>
-    <div class="marca"><img src="__LOGO__" alt="Prouni, Programa Universidade para Todos" width="180"></div>
+    <div class="marca"><img class="claro" src="__LOGO__" alt="Prouni, Programa Universidade para Todos" width="180"><img class="escuro" src="__LOGO_ESCURO__" alt="Prouni, Programa Universidade para Todos" width="180"></div>
     <nav aria-label="Telas">
       <button data-tela="descobertas"><svg class="icone"><use href="#i-ideia"/></svg>Descobertas</button>
       <button data-tela="geral"><svg class="icone"><use href="#i-geral"/></svg>Visão geral</button>
@@ -165,7 +167,7 @@
       <div class="controles">
         <select id="lugar" aria-label="Lugar"></select>
         <div class="abas" id="anos" role="group" aria-label="Ano"></div>
-        <button class="botao" id="tema" aria-pressed="false"><svg class="icone"><use href="#i-tema"/></svg><span>Escuro</span></button>
+        <button class="botao" id="tema"><svg class="icone"><use href="#i-tema"/></svg><span>Escuro</span></button>
       </div>
     </header>
 
@@ -250,6 +252,8 @@ const dec = v => v.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFr
 const sinal = v => v > 0 ? '+' : v < 0 ? '−' : '';
 const ufDe = l => l === 'BH' ? 'MG' : l;
 const mistura = t => `color-mix(in srgb, var(--medida) ${Math.round(10 + 90 * t)}%, var(--cartao))`;
+// a letra troca de cor onde o contraste vira: depende do tema e do tom da medida
+const tintaEm = t => t > (document.documentElement.dataset.tema === 'escuro' ? 0.6 : estado.metrica === 'n' ? 0.72 : 0.86) ? 'var(--sobre)' : 'var(--tinta)';
 const legenda = itens => itens.map(([nome, cor]) => `<span><i style="background:${cor}"></i>${nome}</span>`).join('');
 
 function r(lugar, ano) {
@@ -405,7 +409,7 @@ function mapa(w, h) {
     : `De ${formatoUF(min)} (${ord[26]}) a ${formatoUF(max)} (${ord[0]}) ${MEDIDA[estado.metrica]} em ${estado.ano}`;
   $('escala').innerHTML = `${formatoUF(min)}<span></span>${formatoUF(max)}`;
   return Object.entries(UFS).map(([uf, [nome, col, lin]]) => {
-    const v = valorUF(uf), t = f(v), x = x0 + col * lado, y = y0 + lin * lado, tinta = t > 0.72 ? 'var(--sobre)' : 'var(--tinta)';
+    const v = valorUF(uf), t = f(v), x = x0 + col * lado, y = y0 + lin * lado, tinta = tintaEm(t);
     return `<g data-uf="${uf}" tabindex="0" role="button" aria-label="${nome}: ${formatoUF(v)}" data-dica="${nome}\n${formatoUF(v)}">
       <rect x="${x + 2}" y="${y + 2}" width="${lado - 4}" height="${lado - 4}" rx="9" fill="${mistura(t)}" stroke="${uf === sel ? 'var(--tinta)' : 'none'}" stroke-width="3"/>
       <text x="${x + lado / 2}" y="${y + lado / 2 + (lado > 44 ? -2 : 4)}" text-anchor="middle" style="fill:${tinta};font-weight:700">${uf}</text>
@@ -431,7 +435,7 @@ function calor(w, h) {
         ANOS.map((a, i) => {
           const v = celula(uf, a), t = f(v);
           return `<rect x="${esq + i * larg + 1.500}" y="${y + 1}" width="${larg - 3}" height="${alt - 2}" rx="4" fill="${mistura(t)}" data-dica="${NOME(uf)}, ${a}\n${formatoUF(v)}"/>
-            <text x="${esq + i * larg + larg / 2}" y="${y + alt / 2 + 3.500}" text-anchor="middle" pointer-events="none" style="fill:${t > 0.72 ? 'var(--sobre)' : 'var(--tinta)'};font-size:${folga}px">${formatoUF(v)}</text>`;
+            <text x="${esq + i * larg + larg / 2}" y="${y + alt / 2 + 3.500}" text-anchor="middle" pointer-events="none" style="fill:${tintaEm(t)};font-size:${folga}px">${formatoUF(v)}</text>`;
         }).join('') + '</g>';
     }).join('');
 }
@@ -543,7 +547,7 @@ document.addEventListener('pointermove', ev => {
 $('tema').addEventListener('click', () => {
   const escuro = document.documentElement.dataset.tema !== 'escuro';
   document.documentElement.dataset.tema = escuro ? 'escuro' : '';
-  $('tema').setAttribute('aria-pressed', escuro);
+  $('tema').lastElementChild.textContent = escuro ? 'Claro' : 'Escuro';
   desenhar();
 });
 

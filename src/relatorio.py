@@ -11,7 +11,7 @@ from analise import ENTRADA, RAIZ, descobertas
 
 NOMES = RAIZ / "dados" / "tratado" / "municipios.csv"
 MODELO = RAIZ / "src" / "modelo.html"
-LOGO = RAIZ / "imagens" / "logo-prouni.png"
+LOGOS = {"__LOGO__": "logo-prouni.png", "__LOGO_ESCURO__": "logo-prouni-escuro.png"}
 SAIDA = RAIZ / "relatorio.html"
 ORDEM = [("Presencial", "Integral"), ("Presencial", "Parcial"), ("EAD", "Integral"), ("EAD", "Parcial")]
 CIDADES_NO_RANKING = 8
@@ -56,7 +56,8 @@ def main():
         assert sum(brasil) == sum(sum(dados["totais"][u][ano]) for u in ufs), ano
     assert sum(map(sum, dados["totais"]["BR"].values())) == sum(int(r["bolsas"]) for r in linhas)
     pagina = MODELO.read_text(encoding="utf-8")
-    pagina = pagina.replace("__LOGO__", "data:image/png;base64," + base64.b64encode(LOGO.read_bytes()).decode())
+    for marca, arquivo in LOGOS.items():
+        pagina = pagina.replace(marca, "data:image/png;base64," + base64.b64encode((RAIZ / "imagens" / arquivo).read_bytes()).decode())
     pagina = pagina.replace("__DADOS__", json.dumps(dados, ensure_ascii=False, separators=(",", ":")))
     SAIDA.write_text(pagina, encoding="utf-8")
     print(SAIDA.name, SAIDA.stat().st_size, "bytes")
