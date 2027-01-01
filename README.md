@@ -35,7 +35,9 @@ A série completa está em [`dados/tratado/indicadores.csv`](dados/tratado/indic
 
 ## Relatório com filtros
 
-Abra [`relatorio.html`](relatorio.html) no navegador, depois de baixar o repositório. É um dashboard que funciona sem internet, com quatro telas no menu lateral:
+**Veja no ar: https://prouni-dashboard.vercel.app**
+
+É o arquivo [`relatorio.html`](relatorio.html), que também abre no navegador sem internet, com quatro telas no menu lateral:
 
 - **Descobertas:** as quatro mudanças principais, cada uma com um atalho para o painel.
 - **Visão geral:** indicadores com tendência, bolsas por ano, composição, comparação entre Brasil, MG e BH e maiores estados.
@@ -73,6 +75,8 @@ python src/analise.py
 python src/relatorio.py
 python src/powerbi.py
 ```
+
+O site não se atualiza sozinho. Depois de gerar de novo, copie `relatorio.html` como `index.html` para uma pasta vazia chamada `prouni-dashboard` e rode nela `npx vercel deploy --prod`.
 
 Sem os arquivos originais, `python src/analise.py` roda sozinho a partir de `dados/tratado/bolsas.csv`.
 
@@ -124,7 +128,6 @@ As regras de tratamento estão em [`dados/tratado/DICIONARIO.md`](dados/tratado/
 ## Próximos passos (pendente)
 
 - Enviar o [pedido ao MEC](PEDIDO-LAI.md) sobre os totais de 2016 a 2020 e o significado de `PARCIAL`. O texto está pronto.
-- Publicar o relatório como site.
 - Análise por curso, por habitante (IBGE) e por perfil dos beneficiários.
 
 ## Logo
