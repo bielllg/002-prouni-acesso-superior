@@ -562,7 +562,6 @@ $('exportar').addEventListener('click', () => {
 });
 
 $('todos').addEventListener('click', () => { estado.todos = !estado.todos; desenhar(); });
-if (matchMedia('(prefers-color-scheme: dark)').matches) $('tema').click();
 
 let pendente;
 new ResizeObserver(() => { cancelAnimationFrame(pendente); pendente = requestAnimationFrame(desenhar); }).observe(document.querySelector('main'));
