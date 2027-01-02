@@ -3,6 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dashboard ProUni 2016–2020</title>
+<meta name="description" content="Bolsas do ProUni de 2016 a 2020 por estado, modalidade e tipo: queda de 30,3% no total e mais ensino a distância. Dados abertos do MEC.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232746d8'/%3E%3Cpath d='M8 24v-7M16 24V8M24 24V13' stroke='%23fff' stroke-width='5'/%3E%3C/svg%3E">
 <style>
   :root {
@@ -114,6 +115,25 @@
   .ressalva { color: var(--fraca); font-size: 12px; }
   #dica { position: fixed; z-index: 9; pointer-events: none; padding: 8px 11px; border-radius: 10px; background: var(--tinta); color: var(--cartao); font-size: 12px; white-space: pre; }
 
+  .so-leitor { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  /* entrada: a classe .anima sai sozinha no fim; quem pede menos movimento, e a impressão, veem tudo pronto */
+  @media screen and (prefers-reduced-motion: no-preference) {
+    .anima .barra, .anima .sobe, .anima .surge, .anima .rotulo, .anima .traco, .anima .rosca circle { animation: cresce .8s cubic-bezier(.16, 1, .3, 1) calc(var(--i, 0) * 45ms) backwards; }
+    .anima .barra { transform-origin: left; }
+    .anima .sobe { animation-name: sobe; transform-box: fill-box; transform-origin: bottom; }
+    .anima .surge, .anima .rotulo { animation-name: surge; animation-duration: .4s; }
+    .anima .rotulo { animation-delay: calc(350ms + var(--i, 0) * 45ms); }
+    .anima .traco { animation-name: traco; animation-duration: 1.1s; animation-timing-function: cubic-bezier(.65, 0, .35, 1); }
+    .anima .rosca circle { animation-name: arco; }
+    .espera * { animation-play-state: paused !important; }
+    .espera [data-conta] { opacity: 0; }
+  }
+  @keyframes cresce { from { transform: scaleX(0); } }
+  @keyframes sobe { from { transform: scaleY(0); } }
+  @keyframes surge { from { opacity: 0; } }
+  @keyframes traco { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+  @keyframes arco { from { stroke-dasharray: 0 390; } }
+
   @media (max-width: 1180px) { header { flex-wrap: wrap; } .controles { flex-wrap: wrap; flex: 0 1 auto; margin-left: 0; } .c3 { grid-column: span 6; } .c4, .c5, .c6, .c7, .c8 { grid-column: span 12; } }
   @media (max-width: 1400px) { .achado { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
   @media (max-width: 800px) {
@@ -147,7 +167,7 @@
 
 <div class="app">
   <aside>
-    <div class="marca"><img class="claro" src="__LOGO__" alt="Prouni, Programa Universidade para Todos" width="180"><img class="escuro" src="__LOGO_ESCURO__" alt="Prouni, Programa Universidade para Todos" width="180"></div>
+    <div class="marca"><img class="claro" src="__LOGO__" alt="Prouni, Programa Universidade para Todos" width="180" height="56"><img class="escuro" src="__LOGO_ESCURO__" alt="Prouni, Programa Universidade para Todos" width="180" height="56"></div>
     <nav aria-label="Telas">
       <button data-tela="descobertas"><svg class="icone"><use href="#i-ideia"/></svg>Descobertas</button>
       <button data-tela="geral"><svg class="icone"><use href="#i-geral"/></svg>Visão geral</button>
@@ -214,7 +234,7 @@
       </section>
       <section class="cartao c12">
         <div class="cab"><h2 id="tituloCidades"></h2><div class="legenda" id="legendaCidades"></div></div>
-        <div class="rolagem"><table id="cidades"></table></div>
+        <div class="rolagem" tabindex="0" role="region" aria-labelledby="tituloCidades"><table id="cidades"></table></div>
       </section>
     </div>
 
@@ -222,7 +242,7 @@
       <section class="cartao c12">
         <div class="cab"><h2 id="tituloTabela"></h2>
           <button class="botao" id="exportar" style="background:var(--trilho)"><svg class="icone"><use href="#i-baixar"/></svg>Exportar CSV</button></div>
-        <div class="rolagem"><table id="tabela"></table></div>
+        <div class="rolagem" tabindex="0" role="region" aria-labelledby="tituloTabela"><table id="tabela"></table></div>
       </section>
     </div>
     <div class="sobre movel"></div>
@@ -243,7 +263,7 @@ const UFS = {
 };
 const TELAS = { descobertas: 'Descobertas', geral: 'Visão geral', estados: 'Estados e cidades', dados: 'Dados' };
 const NOME = l => l === 'BR' ? 'Brasil' : l === 'BH' ? 'Belo Horizonte' : UFS[l][0];
-const estado = { tela: location.hash.slice(1) in TELAS ? location.hash.slice(1) : 'descobertas', lugar: 'BR', ano: 2020, dim: 'mod', campo: 'ead', metrica: 'n', todos: false };
+const estado = { tela: Object.hasOwn(TELAS, location.hash.slice(1)) ? location.hash.slice(1) : 'descobertas', lugar: 'BR', ano: 2020, dim: 'mod', campo: 'ead', metrica: 'n', todos: false };
 
 const $ = id => document.getElementById(id);
 const num = v => Math.round(v).toLocaleString('pt-BR');
@@ -281,7 +301,7 @@ function faisca(valores, cor) {
   const min = Math.min(...valores), faixa = Math.max(...valores) - min || 1;
   const p = valores.map((v, i) => [3 + i * 21.5, 29 - 24 * (v - min) / faixa]);
   const [x, y] = p[ANOS.indexOf(estado.ano)];
-  return `<svg class="faisca" viewBox="0 0 92 34" aria-hidden="true"><path d="M${p.join('L')}L89,34L3,34Z" fill="${cor}" opacity=".12"/>
+  return `<svg class="faisca traco" viewBox="0 0 92 34" aria-hidden="true"><path d="M${p.join('L')}L89,34L3,34Z" fill="${cor}" opacity=".12"/>
     <path d="M${p.join('L')}" fill="none" stroke="${cor}" stroke-width="2"/><circle cx="${x}" cy="${y}" r="3.500" fill="${cor}" stroke="var(--cartao)" stroke-width="1.500"/></svg>`;
 }
 
@@ -306,7 +326,7 @@ function indicadores() {
       : `<span class="variacao" style="--tom:${tom}">${dif > 0 ? '↑' : dif < 0 ? '↓' : ''} ${texto}</span>desde 2016`;
     $('k' + i).style.setProperty('--cor', cor);
     $('k' + i).innerHTML = `<div class="topo"><span>${titulo}</span><span class="selo"><svg class="icone"><use href="#${icone}"/></svg></span></div>
-      <div class="meio"><strong>${formato(valor(ano))}</strong>${faisca(ANOS.map(valor), cor)}</div><p class="nota">${nota}</p>`;
+      <div class="meio"><strong data-conta>${formato(valor(ano))}</strong>${faisca(ANOS.map(valor), cor)}</div><p class="nota">${nota}</p>`;
   });
 }
 
@@ -321,13 +341,13 @@ function barras(w, h) {
   return nomes + serie.map((s, i) => {
     const x = esq + i * faixa + (faixa - larg) / 2, hb = util * s[baixo] / max, hc = util * s[cima] / max, ativo = ANOS[i] === estado.ano;
     const parte = (v, alt, y, tinta) => alt > 18 ? `<text x="${x + larg / 2}" y="${y + alt / 2 + 4}" text-anchor="middle" style="fill:${tinta};font-size:12px;font-weight:600">${Math.round(100 * v / s.total)}%</text>` : '';
-    return `<g data-ano="${ANOS[i]}" data-dica="${ANOS[i]}\n${baixo}: ${num(s[baixo])} (${dec(100 * s[baixo] / s.total)}%)\n${cima}: ${num(s[cima])} (${dec(100 * s[cima] / s.total)}%)">
+    return `<g data-ano="${ANOS[i]}" style="--i:${2 * i}" data-dica="${ANOS[i]}\n${baixo}: ${num(s[baixo])} (${dec(100 * s[baixo] / s.total)}%)\n${cima}: ${num(s[cima])} (${dec(100 * s[cima] / s.total)}%)">
       <rect x="${esq + i * faixa + 4}" y="0" width="${faixa - 8}" height="${h}" rx="10" fill="${ativo ? 'var(--trilho)' : 'transparent'}"/>
       <clipPath id="cb${i}"><rect x="${x}" y="${base - hb - hc}" width="${larg}" height="${hb + hc}" rx="4"/><rect x="${x}" y="${base - 6}" width="${larg}" height="6"/></clipPath>
-      <g clip-path="url(#cb${i})"><rect x="${x}" y="${base - hb}" width="${larg}" height="${hb}" fill="${corBaixo}"/>
-      <rect x="${x}" y="${base - hb - hc}" width="${larg}" height="${Math.max(0, hc - 2)}" fill="${corCima}"/></g>
-      ${parte(s[baixo], hb, base - hb, 'var(--sobre)')}${parte(s[cima], hc, base - hb - hc, 'var(--sobre-resto)')}
-      <text x="${x + larg / 2}" y="${base - hb - hc - 6}" text-anchor="middle" style="font-weight:650;font-size:${w < 480 ? 11 : 12.5}px">${w < 480 && s.total >= 1e5 ? Math.round(s.total / 1000) + ' mil' : curto(s.total)}</text>
+      <g class="sobe"><g clip-path="url(#cb${i})"><rect x="${x}" y="${base - hb}" width="${larg}" height="${hb}" fill="${corBaixo}"/>
+      <rect x="${x}" y="${base - hb - hc}" width="${larg}" height="${Math.max(0, hc - 2)}" fill="${corCima}"/></g></g>
+      <g class="rotulo">${parte(s[baixo], hb, base - hb, 'var(--sobre)')}${parte(s[cima], hc, base - hb - hc, 'var(--sobre-resto)')}
+      <text x="${x + larg / 2}" y="${base - hb - hc - 6}" text-anchor="middle" style="font-weight:650;font-size:${w < 480 ? 11 : 12.5}px">${w < 480 && s.total >= 1e5 ? Math.round(s.total / 1000) + ' mil' : curto(s.total)}</text></g>
       <text class="${ativo ? '' : 'fraco'}" x="${x + larg / 2}" y="${h - 5}" text-anchor="middle" style="font-weight:${ativo ? 700 : 400}">${ANOS[i]}</text></g>`;
   }).join('');
 }
@@ -378,7 +398,7 @@ function linhas(w, h) {
     const pos = Math.max(y(f.v), anterior + 15); anterior = pos;
     return `<circle cx="${w - dir + 18}" cy="${pos}" r="4" fill="${cor(f.l)}"/><text x="${w - dir + 26}" y="${pos + 4}" style="font-weight:650">${dec(f.v)}%</text>`;
   }).join('');
-  return faixa + grade + series + valores + ANOS.map((a, i) => `<text class="${i === ia ? '' : 'fraco'}" x="${x(i)}" y="${h - 5}" text-anchor="middle">${a}</text>`).join('');
+  return faixa + grade + `<g class="traco">${series}</g><g class="rotulo" style="--i:12">${valores}</g>` + ANOS.map((a, i) => `<text class="${i === ia ? '' : 'fraco'}" x="${x(i)}" y="${h - 5}" text-anchor="middle">${a}</text>`).join('');
 }
 
 function maiores() {
@@ -387,7 +407,7 @@ function maiores() {
   const max = r(ordem[0], ano).total;
   const lista = ordem.slice(0, 5);
   if (sel !== 'BR' && !lista.includes(sel)) lista[4] = sel;
-  $('maiores').innerHTML = '<tr><th class="esq">Estado</th><th class="esq">Bolsas</th><th></th><th>EAD</th></tr>' + lista.map(uf => {
+  $('maiores').innerHTML = '<tr><th class="esq">Estado</th><th class="esq" colspan="2">Bolsas</th><th>EAD</th></tr>' + lista.map(uf => {
     const s = r(uf, ano);
     return `<tr class="${uf === sel ? 'marcada' : ''}"><td class="esq"><button data-uf="${uf}" title="${NOME(uf)}">${uf}</button></td><td class="esq">${num(s.total)}</td>
       <td class="larga"><div class="barra"><div style="width:${100 * s.total / max}%;background:var(--azul)"></div></div></td><td>${dec(s.ead)}%</td></tr>`;
@@ -410,7 +430,7 @@ function mapa(w, h) {
   $('escala').innerHTML = `${formatoUF(min)}<span></span>${formatoUF(max)}`;
   return Object.entries(UFS).map(([uf, [nome, col, lin]]) => {
     const v = valorUF(uf), t = f(v), x = x0 + col * lado, y = y0 + lin * lado, tinta = tintaEm(t);
-    return `<g data-uf="${uf}" tabindex="0" role="button" aria-label="${nome}: ${formatoUF(v)}" data-dica="${nome}\n${formatoUF(v)}">
+    return `<g class="surge" style="--i:${col + lin}" data-uf="${uf}" tabindex="0" role="button" aria-label="${nome}: ${formatoUF(v)}" data-dica="${nome}\n${formatoUF(v)}">
       <rect x="${x + 2}" y="${y + 2}" width="${lado - 4}" height="${lado - 4}" rx="9" fill="${mistura(t)}" stroke="${uf === sel ? 'var(--tinta)' : 'none'}" stroke-width="3"/>
       <text x="${x + lado / 2}" y="${y + lado / 2 + (lado > 44 ? -2 : 4)}" text-anchor="middle" style="fill:${tinta};font-weight:700">${uf}</text>
       ${lado > 44 ? `<text x="${x + lado / 2}" y="${y + lado / 2 + 13}" text-anchor="middle" style="fill:${tinta};font-size:10px">${formatoUF(v)}</text>` : ''}</g>`;
@@ -434,8 +454,8 @@ function calor(w, h) {
         <text x="0" y="${y + alt / 2 + 4}" style="font-weight:${uf === sel ? 700 : 400};font-size:${folga}px">${todas.indexOf(uf) + 1}º ${uf}</text>` +
         ANOS.map((a, i) => {
           const v = celula(uf, a), t = f(v);
-          return `<rect x="${esq + i * larg + 1.500}" y="${y + 1}" width="${larg - 3}" height="${alt - 2}" rx="4" fill="${mistura(t)}" data-dica="${NOME(uf)}, ${a}\n${formatoUF(v)}"/>
-            <text x="${esq + i * larg + larg / 2}" y="${y + alt / 2 + 3.500}" text-anchor="middle" pointer-events="none" style="fill:${tintaEm(t)};font-size:${folga}px">${formatoUF(v)}</text>`;
+          return `<g class="surge" style="--i:${2 * i + 8 * j / ordem.length}"><rect x="${esq + i * larg + 1.500}" y="${y + 1}" width="${larg - 3}" height="${alt - 2}" rx="4" fill="${mistura(t)}" data-dica="${NOME(uf)}, ${a}\n${formatoUF(v)}"/>
+            <text x="${esq + i * larg + larg / 2}" y="${y + alt / 2 + 3.500}" text-anchor="middle" pointer-events="none" style="fill:${tintaEm(t)};font-size:${folga}px">${formatoUF(v)}</text></g>`;
         }).join('') + '</g>';
     }).join('');
 }
@@ -470,9 +490,9 @@ function achados() {
       const apaga = i === 0 ? rotulo !== '2020' : rotulo.endsWith('2016');  // o antes fica mais claro que o depois
       return apaga ? `color-mix(in srgb, ${base} 50%, ${i === 0 ? 'var(--destaque)' : 'var(--cartao)'})` : base;
     };
-    return `<article class="cartao achado c6${i === 0 ? ' pintado' : ''}"><div><h2>${d.titulo}</h2><strong>${d.numero}</strong><span class="medida">${d.medida}</span>
+    return `<article class="cartao achado c6${i === 0 ? ' pintado' : ''}"><div><h2>${d.titulo}</h2><strong data-conta>${d.numero}</strong><span class="medida">${d.medida}</span>
       <p class="texto">${d.texto}</p><button class="botao" data-ir="${i}">Ver no painel →</button></div>
-      <ul>${d.barras.map(([rotulo, valor, texto, cor]) => `<li><span>${rotulo}</span><div class="barra"><div style="width:${100 * valor / max}%;background:${tom(rotulo, cor)}"></div></div><b>${texto}</b></li>`).join('')}</ul></article>`;
+      <ul>${d.barras.map(([rotulo, valor, texto, cor]) => `<li><span>${rotulo}</span><div class="barra"><div style="width:${100 * valor / max}%;background:${tom(rotulo, cor)}"></div></div><b data-conta>${texto}</b></li>`).join('')}</ul></article>`;
   }).join('');
 }
 
@@ -508,6 +528,40 @@ function desenhar() {
   }
 }
 
+// conta do zero ao valor; o leitor de tela e a busca continuam com o número certo
+const NUMERO = /\d[\d.]*(,\d+)?/g;
+function contar(cartao) {
+  const inicio = performance.now();
+  (function passo(agora) {
+    if (!cartao.classList.contains('anima')) return;
+    const t = Math.min(1, Math.max(0, agora - inicio) / 900), f = 1 - (1 - t) ** 4;
+    cartao.querySelectorAll('[data-conta]').forEach(e => {
+      const fim = e.dataset.conta ||= e.textContent;
+      if (t === 1) { e.textContent = fim; return; }
+      if (!e.firstElementChild) e.innerHTML = `<span class="so-leitor">${fim}</span><span aria-hidden="true"></span>`;
+      e.lastElementChild.textContent = fim.replace(NUMERO, (n, casas = ',') => {
+        const d = casas.length - 1;
+        return (f * n.replaceAll('.', '').replace(',', '.')).toLocaleString('pt-BR', { minimumFractionDigits: d, maximumFractionDigits: d });
+      });
+    });
+    if (t < 1) requestAnimationFrame(passo);
+  })(inicio);
+}
+const menosMovimento = matchMedia('(prefers-reduced-motion: reduce)');
+const visto = new IntersectionObserver(itens => itens.forEach(({ isIntersecting, target }) => {
+  if (!isIntersecting) return;
+  visto.unobserve(target);
+  target.classList.remove('espera');
+  contar(target);
+  setTimeout(() => target.classList.remove('anima'), 1900);
+}), { threshold: 0.2 });
+// cada cartão entra quando aparece na rolagem
+function entrar(cartoes) {
+  if (menosMovimento.matches) return;
+  cartoes.forEach(c => { c.classList.add('anima', 'espera'); visto.observe(c); });
+}
+const daTela = () => document.querySelectorAll(`[data-vista="${estado.tela}"] .cartao`);
+
 // no celular o menu fica no topo; a nota dos dados vai para o fim da página
 document.querySelector('.movel').innerHTML = document.querySelector('aside .sobre').innerHTML;
 $('anos').innerHTML = ANOS.map(a => `<button data-ano="${a}">${a}</button>`).join('');
@@ -518,7 +572,7 @@ $('lugar').addEventListener('change', ev => { estado.lugar = ev.target.value; de
 function escolher(alvo) {
   const e = alvo.closest('[data-tela], [data-ano], [data-dim], [data-campo], [data-metrica], [data-uf], [data-ir]');
   if (!e) return;
-  const d = e.dataset;
+  const d = e.dataset, antes = estado.tela;
   if (d.tela) estado.tela = d.tela;
   if (d.ir) { Object.assign(estado, DADOS.descobertas[d.ir].ir); scrollTo(0, 0); }
   if (d.ano) estado.ano = Number(d.ano);
@@ -528,6 +582,8 @@ function escolher(alvo) {
   if (d.uf) estado.lugar = estado.lugar === d.uf ? 'BR' : d.uf;
   $('dica').hidden = true;
   desenhar();
+  if (estado.tela !== antes) entrar(daTela());
+  else if (d.dim || d.campo || d.metrica) entrar([e.closest('.cartao')]);
   if (d.uf) document.querySelector(`[data-vista="${estado.tela}"] [data-uf="${d.uf}"]`)?.focus({ preventScroll: true });
 }
 document.addEventListener('click', ev => escolher(ev.target));
@@ -563,8 +619,15 @@ $('exportar').addEventListener('click', () => {
 
 $('todos').addEventListener('click', () => { estado.todos = !estado.todos; desenhar(); });
 
-let pendente;
-new ResizeObserver(() => { cancelAnimationFrame(pendente); pendente = requestAnimationFrame(desenhar); }).observe(document.querySelector('main'));
+// só redesenha se o tamanho mudou de verdade; trocar de tela muda a altura, e isso não conta
+const tamanho = () => document.querySelector('main').clientWidth + 'x' + innerHeight;
+let pendente, desenhado = tamanho();
+new ResizeObserver(() => {
+  if (tamanho() === desenhado) return;
+  desenhado = tamanho();
+  cancelAnimationFrame(pendente); pendente = requestAnimationFrame(desenhar);
+}).observe(document.querySelector('main'));
 desenhar();
+entrar(daTela());
 </script>
 </html>
